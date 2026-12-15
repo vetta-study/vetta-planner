@@ -4,6 +4,9 @@ AI-assisted MSc study planning for universities. Students build a valid, balance
 
 > **About this repository.** This is a cleaned public copy of a private production repository. The original is not public because its history contains operational data, internal documents and credentials from earlier development. This copy was exported from the latest commit as a single snapshot, with internal documents, outreach and prospect tooling, deployment automation and private business content removed, and was scanned for secrets before publication. Some scripts and tests that depended on removed files may not run as-is.
 
+## Product Demo
+https://github.com/user-attachments/assets/50b60a7a-c521-4e6c-a6b1-7f5ea2c45f6b
+
 ## What it does
 
 - **Guided setup:** pick a track and profile; mandatory courses pre-load.
