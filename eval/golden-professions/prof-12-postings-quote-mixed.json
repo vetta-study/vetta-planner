@@ -1,0 +1,3595 @@
+{
+  "id": "prof-12-postings-quote-mixed",
+  "description": "TU Delft, aerospace engineer, en. Hand-authored over prof-01's real ESCO fixtures plus job-posting fixtures matching prof-07's URL templates (rest.arbeitsagentur.de jobs/jobdetails). One provenance:'postings' skill quotes a verbatim substring of the posting description (survives the evidence.postingText.includes(quote) check); a second invents evidence text never present in the posting (demoted to ai_estimate). Only postingsCountMatches is intentionally omitted per the drift-proofing note -- maxErgebnisse-derived counts are not asserted here. Drift-proof: the verbatim substring is copied byte-for-byte from the fixture body; the invented quote can never legitimately match it.",
+  "profession": "aerospace engineer",
+  "tenant": "tudelft",
+  "locale": "en",
+  "liveExpectations": [
+    { "type": "sourceIs", "value": "agent_verified" },
+    { "type": "maxSkills", "value": 20 },
+    { "type": "routeWouldPersist" }
+  ],
+  "toolCalls": [
+    {
+      "name": "esco_search_occupation",
+      "input": {
+        "query": "aerospace engineer"
+      }
+    },
+    {
+      "name": "esco_get_occupation",
+      "input": {
+        "uri": "http://data.europa.eu/esco/occupation/d7e663b2-f042-47d8-9fda-b5b8ba30ca04"
+      }
+    },
+    {
+      "name": "job_postings_search",
+      "input": {
+        "query": "Luft- und Raumfahrt Ingenieur",
+        "size": 5
+      }
+    },
+    {
+      "name": "job_posting_details",
+      "input": {
+        "refs": [
+          "10000-1234567890-S"
+        ]
+      }
+    }
+  ],
+  "fixtures": {
+    "https://ec.europa.eu/esco/api/search?language=en&limit=5&text=aerospace%20engineer&type=occupation": {
+      "status": 200,
+      "body": {
+        "total": 371,
+        "offset": 0,
+        "limit": 5,
+        "text": "aerospace engineer",
+        "language": "en",
+        "type": [
+          "occupation"
+        ],
+        "isInScheme": null,
+        "facet": null,
+        "_links": {
+          "self": {
+            "href": "https://ec.europa.eu/esco/api/search?text=aerospace%20engineer&type=occupation&limit=5&offset=0&full=false&viewObsolete=false&language=en"
+          },
+          "next": {
+            "href": "https://ec.europa.eu/esco/api/search?text=aerospace%20engineer&type=occupation&limit=5&offset=1&full=false&viewObsolete=false&language=en"
+          }
+        },
+        "_embedded": {
+          "results": [
+            {
+              "className": "Occupation",
+              "classId": "http://data.europa.eu/esco/model#Occupation",
+              "uri": "http://data.europa.eu/esco/occupation/d7e663b2-f042-47d8-9fda-b5b8ba30ca04",
+              "searchHit": "aerospace engineering consultant",
+              "title": "aerospace engineer",
+              "preferredLabel": {
+                "de": "Ingenieur Luft- und Raumfahrttechnik/Ingenieurin Luft- und Raumfahrttechnik",
+                "no": "ingeniør, romfartssteknikk",
+                "fi": "ilmailu- ja avaruustekniikan insinööri",
+                "en-us": "aerospace engineer",
+                "pt": "Engenheiro aeroespacial/Engenheira aeroespacial",
+                "bg": "авиоинженер",
+                "lt": "aerokosminių technologijų inžinierius",
+                "hr": "inženjer/inženjerka aeronautike",
+                "lv": "aeronautikas mehānikas inženieris",
+                "fr": "ingénieur en aérospatiale/ingénieure en aérospatiale",
+                "hu": "repülőmérnök",
+                "sk": "letecký inžinier/letecká inžinierka",
+                "sl": "inženir/inženirka strojništva za aeronavtiko in astronavtiko",
+                "ga": "innealtóir aeraspáis",
+                "sv": "rymdingenjör",
+                "el": "αεροναυπηγός μηχανικός",
+                "mt": "inġinier aerospazjali",
+                "en": "aerospace engineer",
+                "is": "geimverkfræðingur",
+                "it": "ingegnere aerospaziale",
+                "es": "ingeniero aeroespacial/ingeniera aeroespacial",
+                "et": "kosmosetehnika insener",
+                "cs": "letecký inženýr pro potřeby leteckého a kosmického průmyslu/letecká inženýrka pro potřeby leteckého a kosmického průmyslu",
+                "ar": "مهندس فضاء / مهندسة فضاء",
+                "pl": "inżynier lotnictwa i kosmonautyki",
+                "da": "luftfartsingeniør",
+                "ro": "inginer aerospațial",
+                "nl": "luchtvaart- en ruimtevaartingenieur"
+              },
+              "code": "2144.1.1",
+              "isInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations",
+                "http://data.europa.eu/esco/concept-scheme/occupations"
+              ],
+              "broaderOccupation": [
+                "http://data.europa.eu/esco/occupation/579254cf-6d69-4889-9000-9c79dc568644"
+              ],
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/d7e663b2-f042-47d8-9fda-b5b8ba30ca04&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/d7e663b2-f042-47d8-9fda-b5b8ba30ca04",
+                  "title": "aerospace engineer"
+                }
+              }
+            },
+            {
+              "className": "Occupation",
+              "classId": "http://data.europa.eu/esco/model#Occupation",
+              "uri": "http://data.europa.eu/esco/occupation/1c9937fe-5eaa-4f7e-ba31-77e6e7db022c",
+              "searchHit": "aerospace engineering draughting consultant",
+              "title": "aerospace engineering drafter",
+              "preferredLabel": {
+                "de": "Zeichner Luft- und Raumfahrttechnik/Zeichnerin Luft- und Raumfahrttechnik",
+                "no": "teknisk tegner, romfartsteknikk",
+                "fi": "suunnitteluavustaja, ilmailu- ja avaruustekniikka",
+                "en-us": "aerospace engineering drafter",
+                "pt": "Projetista aeroespacial",
+                "bg": "чертожник, въздухоплаване",
+                "lt": "aerokosmoso technologijų inžinierius projektuotojas",
+                "hr": "tehnički crtač / tehnička crtačica za zrakoplovstvo",
+                "lv": "aeronautikas rasētājs",
+                "fr": "dessinateur en ingénierie aérospatiale/dessinatrice en ingénierie aérospatiale",
+                "hu": "légi-és űrjárműtervező rajzoló",
+                "sk": "kreslič/kreslička v leteckom a vesmírnom inžinierstve",
+                "sl": "tehnični risar/tehnična risarka za letalstvo",
+                "ga": "línitheoir innealtóireachta aeraspáis",
+                "sv": "ritare, rymdindustrin",
+                "el": "σχεδιαστής συστημάτων αεροδιαστημικής/σχεδιάστρια συστημάτων αεροδιαστημικής",
+                "mt": "disinjatur tekniku tal-inġinerija ajruspazjali/disinjatriċi teknika tal-inġinerija ajruspazjali",
+                "en": "aerospace engineering drafter",
+                "is": "tækniteiknari í geimverkfræði",
+                "it": "disegnatore aerospaziale/disegnatrice aerospaziale",
+                "es": "ingeniero técnico aeroespacial especializado en diseño técnico/ingeniera técnica aeroespacial especializada en diseño técnico",
+                "et": "aeronautikajoonestaja",
+                "cs": "technik konstruktér v leteckém a kosmickém průmyslu/technička konstruktérka v leteckém a kosmickém průmyslu",
+                "ar": "رسام هندسة الفضاء / رسامة هندسة الفضاء",
+                "pl": "kreślarz - lotnictwo i kosmonautyka",
+                "da": "teknisk tegner inden for luftfartsindustrien",
+                "ro": "desenator tehnic pentru industria aeronautică",
+                "nl": "tekenaar-ontwerper vliegtuigbouw"
+              },
+              "code": "3118.3.1",
+              "isInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations",
+                "http://data.europa.eu/esco/concept-scheme/occupations"
+              ],
+              "broaderOccupation": [
+                "http://data.europa.eu/esco/occupation/a4869ae9-2dfe-48cc-bd97-f803880f3407"
+              ],
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/1c9937fe-5eaa-4f7e-ba31-77e6e7db022c&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/1c9937fe-5eaa-4f7e-ba31-77e6e7db022c",
+                  "title": "aerospace engineering drafter"
+                }
+              }
+            },
+            {
+              "className": "Occupation",
+              "classId": "http://data.europa.eu/esco/model#Occupation",
+              "uri": "http://data.europa.eu/esco/occupation/05a55bb3-68d6-4ff0-83fd-46a68a45a598",
+              "searchHit": "aerospace engineering technician",
+              "title": "aerospace engineering technician",
+              "preferredLabel": {
+                "de": "Flugzeugbautechniker/Flugzeugbautechnikerin",
+                "no": "tekniker, romfartsteknikk",
+                "fi": "asiantuntija, ilmailu- ja avaruustekniikka",
+                "en-us": "aerospace engineering technician",
+                "pt": "Técnico aeroespacial/Técnica aeroespacial",
+                "bg": "техник-механик, аеронавтика",
+                "lt": "aerokosminės inžinerijos technikas",
+                "hr": "tehničar/tehničarka u zrakoplovstvu",
+                "lv": "aerokosmisko iekārtu tehniķis",
+                "fr": "technicien en ingénierie aérospatiale/technicienne en ingénierie aérospatiale",
+                "hu": "légi- és űrjárműtechnikus",
+                "sk": "technik/technička pre lietadlá a vesmírne zariadenia",
+                "sl": "tehnik/tehnica za aeronavtični inženiring",
+                "ga": "teicneoir innealtóireachta aeraspáis",
+                "sv": "tekniker, rymdindustrin",
+                "el": "τεχνολόγος αεροδιαστημικής",
+                "mt": "tekniku tal-inġinerija tal-ispazju tal-ajru",
+                "en": "aerospace engineering technician",
+                "is": "geimverkfræðitæknir",
+                "it": "tecnico aerospaziale",
+                "es": "ingeniero técnico aeroespacial/ingeniera técnica aeroespacial",
+                "et": "lennundustehnik",
+                "cs": "technik v leteckém a kosmickém průmyslu/technička v leteckém a kosmickém průmyslu",
+                "ar": "مهندس طيران الفضاء / مهندسة طيران الفضاء",
+                "pl": "technik mechanik lotnictwa i kosmonautyki",
+                "da": "luftfartstekniker",
+                "ro": "tehnician proiectant în industria aeronautică",
+                "nl": "technisch ingenieur lucht- en ruimtevaart"
+              },
+              "code": "3115.1.1",
+              "isInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations",
+                "http://data.europa.eu/esco/concept-scheme/occupations"
+              ],
+              "broaderOccupation": [
+                "http://data.europa.eu/esco/occupation/b31e404e-9af6-457d-a58a-208f612eeba3"
+              ],
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/05a55bb3-68d6-4ff0-83fd-46a68a45a598&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/05a55bb3-68d6-4ff0-83fd-46a68a45a598",
+                  "title": "aerospace engineering technician"
+                }
+              }
+            },
+            {
+              "className": "Occupation",
+              "classId": "http://data.europa.eu/esco/model#Occupation",
+              "uri": "http://data.europa.eu/esco/occupation/e6800524-eec2-4c33-af0e-6f36d1d679bc",
+              "searchHit": "instrument engineer",
+              "title": "instrumentation engineer",
+              "preferredLabel": {
+                "de": "Ingenieur Messtechnik/Ingenieurin Messtechnik",
+                "no": "instrumenteringsingeniør",
+                "fi": "insinööri, instrumentointisuunnittelu",
+                "en-us": "instrumentation engineer",
+                "pt": "Engenheiro de instrumentação/Engenheira de instrumentação",
+                "bg": "инженер, контролно-измервателни прибори и автоматика",
+                "lt": "įrenginių ir įrankių inžinierius",
+                "hr": "elektroinženjer/elektroinženjerka za mjerenja i instrumentaciju",
+                "lv": "elektronikas tehnologs",
+                "fr": "ingénieur instrumentation/ingénieure instrumentation",
+                "hu": "műszermérnök",
+                "sk": "špecialista/špecialistka na prístrojové vybavenie",
+                "sl": "inženir/inženirka elektronike za instrumentacijo",
+                "ga": "innealtóir ionstraimíochta",
+                "sv": "ingenjör, instrumentering",
+                "el": "μηχανικός συστημάτων ελέγχου και επιτήρησης",
+                "mt": "inġinier tal-istrumentazzjoni",
+                "en": "instrumentation engineer",
+                "is": "tækjanotkunarverkfræðingur",
+                "it": "ingegnere strumentista",
+                "es": "ingeniero de instrumentación/ingeniera de instrumentación",
+                "et": "mõõtetehnika insener",
+                "cs": "inženýr elektronik přístrojů, strojů a zařízení / inženýrka elektronička strojů, přístrojů a zařízení",
+                "ar": "مهندس أجهزة / مهندسة أجهزة",
+                "pl": "inżynier ds. aparatury kontrolno-pomiarowej i automatyki",
+                "da": "instrumenteringsingeniør",
+                "ro": "inginer instrumentație",
+                "nl": "instrumentatie-ingenieur"
+              },
+              "code": "2152.1.3",
+              "isInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations",
+                "http://data.europa.eu/esco/concept-scheme/occupations"
+              ],
+              "broaderOccupation": [
+                "http://data.europa.eu/esco/occupation/4d34a9ee-2653-4da0-bef7-f59294577224"
+              ],
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/e6800524-eec2-4c33-af0e-6f36d1d679bc&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/e6800524-eec2-4c33-af0e-6f36d1d679bc",
+                  "title": "instrumentation engineer"
+                }
+              }
+            },
+            {
+              "className": "Occupation",
+              "classId": "http://data.europa.eu/esco/model#Occupation",
+              "uri": "http://data.europa.eu/esco/occupation/2026adb2-62d7-4b92-9ccb-105abdebe37d",
+              "searchHit": "electromagnetic compatibility engineer",
+              "title": "electromagnetic engineer",
+              "preferredLabel": {
+                "de": "Ingenieur Elektromagnetik/Ingenieurin Elektromagnetik",
+                "no": "ingeniør, elektromagnetisme",
+                "fi": "insinööri, sähkömagnetiikka",
+                "en-us": "electromagnetic engineer",
+                "pt": "Engenheiro especialista em eletromagnetismo/Engenheira especialista em eletromagnestismo",
+                "bg": "инженер, електромагнетизъм",
+                "lt": "elektromagnetinių technologijų inžinierius",
+                "hr": "inženjer/inženjerka elektromagnetskih sustava",
+                "lv": "elektromagnētisko sistēmu inženieris",
+                "fr": "ingénieur en électromagnétisme/ingénieure en électromagnétisme",
+                "hu": "elektromágneses mérnök",
+                "sk": "špecialista/špecialistka v oblasti elektromagnetických technológií",
+                "sl": "inženir/inženirka elektromagnetike",
+                "ga": "innealtóir leictreamaighnéadach",
+                "sv": "ingenjör, elektromagnetism",
+                "el": "ηλεκτρολόγος μηχανικός με ειδίκευση στην ηλεκτρομαγνητική τεχνολογία",
+                "mt": "inġinier elettromanjetiku",
+                "en": "electromagnetic engineer",
+                "is": "rafsegulverkfræðingur",
+                "it": "ingegnere elettromagnetico",
+                "es": "ingeniero especialista en electromagnetismo/ingeniera especialista en electromagnetismo",
+                "et": "elektromagnetiliste süsteemide insener",
+                "cs": "inženýr v oboru elektromagnetiky/inženýrka v oboru elektromagnetiky",
+                "ar": "مهندس كهرومغناطيسية / مهندسة كهرومغناطيسية",
+                "pl": "inżynier ds. technologii elektromagnetycznych",
+                "da": "elektromagnetikingeniør",
+                "ro": "inginer specialist în electromagnetism",
+                "nl": "ingenieur elektromagnetische systemen"
+              },
+              "code": "2151.1.2",
+              "isInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations",
+                "http://data.europa.eu/esco/concept-scheme/occupations"
+              ],
+              "broaderOccupation": [
+                "http://data.europa.eu/esco/occupation/86ca306c-ab99-420a-9e2a-aa73c5c4de22"
+              ],
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/2026adb2-62d7-4b92-9ccb-105abdebe37d&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/2026adb2-62d7-4b92-9ccb-105abdebe37d",
+                  "title": "electromagnetic engineer"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "https://ec.europa.eu/esco/api/resource/occupation?language=en&uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2Fd7e663b2-f042-47d8-9fda-b5b8ba30ca04": {
+      "status": 200,
+      "body": {
+        "className": "Occupation",
+        "classId": "http://data.europa.eu/esco/model#Occupation",
+        "uri": "http://data.europa.eu/esco/occupation/d7e663b2-f042-47d8-9fda-b5b8ba30ca04",
+        "title": "aerospace engineer",
+        "referenceLanguage": [
+          "en"
+        ],
+        "preferredLabel": {
+          "de": "Ingenieur Luft- und Raumfahrttechnik/Ingenieurin Luft- und Raumfahrttechnik",
+          "no": "ingeniør, romfartssteknikk",
+          "en-us": "aerospace engineer",
+          "fi": "ilmailu- ja avaruustekniikan insinööri",
+          "pt": "Engenheiro aeroespacial/Engenheira aeroespacial",
+          "bg": "авиоинженер",
+          "lt": "aerokosminių technologijų inžinierius",
+          "lv": "aeronautikas mehānikas inženieris",
+          "hr": "inženjer/inženjerka aeronautike",
+          "fr": "ingénieur en aérospatiale/ingénieure en aérospatiale",
+          "hu": "repülőmérnök",
+          "sk": "letecký inžinier/letecká inžinierka",
+          "sl": "inženir/inženirka strojništva za aeronavtiko in astronavtiko",
+          "ga": "innealtóir aeraspáis",
+          "sv": "rymdingenjör",
+          "mt": "inġinier aerospazjali",
+          "el": "αεροναυπηγός μηχανικός",
+          "en": "aerospace engineer",
+          "is": "geimverkfræðingur",
+          "it": "ingegnere aerospaziale",
+          "es": "ingeniero aeroespacial/ingeniera aeroespacial",
+          "et": "kosmosetehnika insener",
+          "cs": "letecký inženýr pro potřeby leteckého a kosmického průmyslu/letecká inženýrka pro potřeby leteckého a kosmického průmyslu",
+          "ar": "مهندس فضاء / مهندسة فضاء",
+          "pl": "inżynier lotnictwa i kosmonautyki",
+          "ro": "inginer aerospațial",
+          "da": "luftfartsingeniør",
+          "nl": "luchtvaart- en ruimtevaartingenieur"
+        },
+        "alternativeLabel": {
+          "de": [
+            "Ingenieur Luft- und Raumfahrttechnik",
+            "Ingenieurin Luft- und Raumfahrttechnik",
+            "Luft- und Raumfahrtingenieur",
+            "Luft- und Raumfahrtingenieurin"
+          ],
+          "fi": [
+            "lentokoneinsinööri"
+          ],
+          "pt": [
+            "Engenheira aeroespacial",
+            "Engenheiro aeroespacial",
+            "Engenheira aeronáutica",
+            "Engenheiro aeronáutico"
+          ],
+          "bg": [
+            "самолетостроител",
+            "експерт, проектиране на ракети",
+            "инженер, бордово електронно обзавеждане",
+            "консултант, авиационно инженерство",
+            "специалистка, авиационно инженерство",
+            "авиоинженер, специалист по тестиране",
+            "инженерка, самолетна електроника",
+            "дизайнерка на космически кораби",
+            "инженер, космическа електроника",
+            "специалист, авиационно инженерство",
+            "аерокосмически инженер",
+            "специалистка по проектиране на ракети",
+            "съветник, авиационно инженерство",
+            "инженерка, строене на космически кораби",
+            "дизайнерка на ракети",
+            "инженер, самолетостроене",
+            "ръководител на експлоатацията, авиация",
+            "специалист по проектиране на ракети",
+            "експерт, аерокосмическо инженерство",
+            "консултантка, авиационно инженерство",
+            "инженерка, проектиране на космически кораби",
+            "аерокосмическа инженерка",
+            "авиоинженер-изпитател",
+            "инженер, авиационно-космическо развитие",
+            "инженер, космически оръжия",
+            "експерт, авиационно инженерство",
+            "инженерка, авиационно-космическо развитие",
+            "експерт по проектиране на ракети",
+            "инженерка, самолетни двигатели",
+            "специалистка, проектиране на ракети",
+            "инженерка, авиационни проекти",
+            "авиоинженерка",
+            "ръководителка на експлоатацията, авиация",
+            "специалистка, аерокосмическо инженерство",
+            "авиоинженерка-изпитателка",
+            "дизайнер на космически кораби",
+            "дизайнер на ракети",
+            "инженер, самолетни двигатели",
+            "съветничка, аерокосмическо инженерство",
+            "инженер, авиационни структури",
+            "дизайнер на самолети",
+            "авиоинженерка, специалистка по тестиране",
+            "инженерка, самолетостроене",
+            "инженерка по авиационно материално техническо снабдяване",
+            "консултантка, аерокосмическо инженерство",
+            "авиоинженер",
+            "дизайнерка на самолети",
+            "инженер, самолетна електроника",
+            "самолетостроителка",
+            "инженер по авиационно материално техническо снабдяване",
+            "специалист, аерокосмическо инженерство",
+            "инженерка, космическа електроника",
+            "консултант, аерокосмическо инженерство",
+            "специалист, проектиране на ракети",
+            "съветник, аерокосмическо инженерство",
+            "инженер, авиационни проекти",
+            "инженер, строене на космически кораби",
+            "инженер, проектиране на космически кораби",
+            "инженерка, бордово електронно обзавеждане",
+            "инженерка, космически оръжия",
+            "съветничка, авиационно инженерство",
+            "инженерка, авиационни структури"
+          ],
+          "mt": [
+            "konsulenta tal-inġinerija tal-ispazju tal-ajru",
+            "speċjalista tal-inġinerija tal-ispazju tal-ajru",
+            "esperta tal-inġinerija tal-ispazju tal-ajru",
+            "inġinier tal-proġetti tal-ispazju tal-ajru",
+            "inġinier tal-inġenji tal-ispazju",
+            "inġinier tal-ittestjar tal-ispazju tal-ajru",
+            "direttriċi tal-proġetti",
+            "inġinier tal-inġenji tal-ajru",
+            "disinjatriċi tal-missili",
+            "inġiniera tal-ispazju tal-ajru",
+            "inġinier tal-avjonika",
+            "konsulent tal-inġinerija tal-ispazju tal-ajru",
+            "espert tad-disinn tal-missili",
+            "inġinier astronawtiku",
+            "espert tal-inġinerija tal-ispazju tal-ajru",
+            "esperta tad-disinn tal-missili",
+            "direttur tal-proġetti",
+            "speċjalista tad-disinn tal-missili",
+            "inġinier tal-istrutturi tal-ajru",
+            "inġinier tad-disinn tal-ispazju tal-ajru",
+            "disinjatur tal-missili",
+            "inġinier tal-armi tal-ispazju tal-ajru",
+            "inġinier ajrunawtiku",
+            "inġinier tal-iżvilupp tal-ispazju tal-ajru"
+          ],
+          "el": [
+            "μηχανικός αεροναυπηγικής τεχνολογίας",
+            "αεροναυπηγός μηχανικός αεροναυτικής και αστροναυτικής",
+            "μηχανολόγος μηχναικός με ειδικότητα στην αεροναυτική και αστροναυτική"
+          ],
+          "lt": [
+            "erdvėlaivių ekspertas",
+            "raketų dizaino ekspertas",
+            "aeronavigacijos inžinierius",
+            "aeronautikos inžinierius",
+            "erdvėlaivių inžinierius",
+            "aerokosminių projektų inžinierius",
+            "aerokosminių technologijų inžinierė",
+            "avionikos inžinierius",
+            "aerokosminių technologijų specialistas",
+            "raketų dizaineris"
+          ],
+          "en": [
+            "aerospace engineers",
+            "avionics engineer",
+            "aerostructures engineer",
+            "missile design specialist",
+            "aeronautical engineer",
+            "aerospace engineering adviser",
+            "spacecraft engineer",
+            "aerospace test engineer",
+            "aerospace engineering expert",
+            "aerospace engineering consultant",
+            "missile designer",
+            "aerospace development engineer",
+            "aerostructure engineer",
+            "aerospace project engineer",
+            "aerospace design engineer",
+            "missile design expert",
+            "astronautical engineer",
+            "aerospace weapons engineer",
+            "aerospace engineering specialist"
+          ],
+          "lv": [
+            "aeronautikas inženieris",
+            "aeronautikas mehānikas inženieris",
+            "aeronautikas mehānikas inženiere"
+          ],
+          "hr": [
+            "raketni inženjer",
+            "raketna inženjerka",
+            "inženjer aeronautike",
+            "inženjerka aeronautike"
+          ],
+          "it": [
+            "esperto in aeronautica",
+            "ingegnere aeronautico",
+            "esperta in aeronautica"
+          ],
+          "fr": [
+            "ingénieure en aérospatiale",
+            "ingénieur en aérospatiale"
+          ],
+          "hu": [
+            "űrtechnológiai mérnök",
+            "repülőműszaki had- és biztonságtechnikai mérnök",
+            "rakétatervező",
+            "repülőgépmérnök",
+            "űrhajómérnök",
+            "rakétatervező mérnök",
+            "aeronautikai mérnök"
+          ],
+          "es": [
+            "ingeniero aeronáutico",
+            "ingeniera aeroespacial",
+            "ingeniera aeronáutica",
+            "ingeniero aeroespacial"
+          ],
+          "cs": [
+            "letecká mechanička pro avioniku",
+            "letecká inženýrka pro potřeby leteckého a kosmického průmyslu",
+            "letecká mechanička pro drak",
+            "letecký inženýr pro potřeby leteckého a kosmického průmyslu",
+            "letecký mechanik pro zbraňové systémy",
+            "letecký mechanik",
+            "letecký mechanik pro avioniku",
+            "letecký mechanik pro drak",
+            "letecká mechanička pro zbraňové systémy"
+          ],
+          "sk": [
+            "letecká inžinierka",
+            "letecký inžinier"
+          ],
+          "sl": [
+            "inženirka strojništva za aeronavtiko in astronavtiko",
+            "inženir strojništva za aeronavtiko in astronavtiko"
+          ],
+          "pl": [
+            "inżynier mechanik lotniczy",
+            "inżynier awionik"
+          ],
+          "ro": [
+            "inginer mecanic avioane și motoare de aviație",
+            "consilier inginer aerospațial",
+            "inginer mecanic avioane",
+            "expert inginer aerospațial",
+            "inginer specialist avionică"
+          ],
+          "da": [
+            "flyingeniør"
+          ],
+          "nl": [
+            "ontwerper vliegtuigen",
+            "aeronautisch ingenieur",
+            "vliegtuigbouwkundig ontwerper",
+            "constructeur vliegtuigbouw",
+            "ingenieur vliegtuigbouw",
+            "vliegtuigbouwkundig ingenieur in de industrie",
+            "vliegtuigbouwkundig constructeur",
+            "lucht- en ruimtevaartuigingenieur",
+            "ontwerper vliegtuigbouw",
+            "ontwerper-constructeur vliegtuigbouw",
+            "ruimtevaartingenieur",
+            "ingenieur lucht- en ruimtevaart",
+            "vliegtuigbouwkundige"
+          ]
+        },
+        "preferredTerm": {
+          "en-us": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "aerospace engineer"
+          },
+          "hu": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "repülőmérnök"
+          },
+          "it": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "ingegnere aerospaziale"
+          },
+          "hr": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "inženjer/inženjerka aeronautike"
+          },
+          "ar": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "مهندس فضاء / مهندسة فضاء"
+          },
+          "ga": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "innealtóir aeraspáis"
+          },
+          "fr": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "ingénieur en aérospatiale/ingénieure en aérospatiale"
+          },
+          "is": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "geimverkfræðingur"
+          },
+          "el": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "αεροναυπηγός μηχανικός"
+          },
+          "da": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "luftfartsingeniør"
+          },
+          "pt": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "Engenheiro aeroespacial/Engenheira aeroespacial"
+          },
+          "sl": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "inženir/inženirka strojništva za aeronavtiko in astronavtiko"
+          },
+          "sv": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "rymdingenjör"
+          },
+          "mt": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "inġinier aerospazjali"
+          },
+          "cs": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "letecký inženýr pro potřeby leteckého a kosmického průmyslu/letecká inženýrka pro potřeby leteckého a kosmického průmyslu"
+          },
+          "en": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "aerospace engineer"
+          },
+          "bg": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "авиоинженер"
+          },
+          "nl": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "luchtvaart- en ruimtevaartingenieur"
+          },
+          "et": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "kosmosetehnika insener"
+          },
+          "fi": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "ilmailu- ja avaruustekniikan insinööri"
+          },
+          "pl": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "inżynier lotnictwa i kosmonautyki"
+          },
+          "sk": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "letecký inžinier/letecká inžinierka"
+          },
+          "lv": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "aeronautikas mehānikas inženieris"
+          },
+          "ro": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "inginer aerospațial"
+          },
+          "es": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "ingeniero aeroespacial/ingeniera aeroespacial"
+          },
+          "no": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "ingeniør, romfartssteknikk"
+          },
+          "lt": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male"
+            ],
+            "label": "aerokosminių technologijų inžinierius"
+          },
+          "de": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "Ingenieur Luft- und Raumfahrttechnik/Ingenieurin Luft- und Raumfahrttechnik"
+          }
+        },
+        "alternativeTerms": {
+          "lt": [
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "erdvėlaivių ekspertas"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "raketų dizaineris"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "avionikos inžinierius"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "aerokosminių projektų inžinierius"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "raketų dizaino ekspertas"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "aeronavigacijos inžinierius"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "aeronautikos inžinierius"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "erdvėlaivių inžinierius"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "aerokosminių technologijų specialistas"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "aerokosminių technologijų inžinierė"
+            }
+          ],
+          "pt": [
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "Engenheira aeroespacial"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "Engenheiro aeronáutico"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "Engenheiro aeroespacial"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "Engenheira aeronáutica"
+            }
+          ],
+          "nl": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "lucht- en ruimtevaartuigingenieur"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "vliegtuigbouwkundig ontwerper"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "aeronautisch ingenieur"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "ontwerper-constructeur vliegtuigbouw"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "ontwerper vliegtuigen"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "vliegtuigbouwkundige"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "ruimtevaartingenieur"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "vliegtuigbouwkundig ingenieur in de industrie"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "ingenieur vliegtuigbouw"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "constructeur vliegtuigbouw"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "ingenieur lucht- en ruimtevaart"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "ontwerper vliegtuigbouw"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "vliegtuigbouwkundig constructeur"
+            }
+          ],
+          "bg": [
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "инженерка, самолетостроене"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "дизайнер на ракети"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "експерт, проектиране на ракети"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "аерокосмическа инженерка"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "специалистка по проектиране на ракети"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "инженерка, авиационни структури"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "авиоинженер, специалист по тестиране"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "дизайнерка на космически кораби"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "експерт, авиационно инженерство"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "инженерка, проектиране на космически кораби"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "специалистка, аерокосмическо инженерство"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "инженерка, строене на космически кораби"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "инженер, авиационно-космическо развитие"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "дизайнерка на ракети"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "специалистка, проектиране на ракети"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "експерт, аерокосмическо инженерство"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "инженер, проектиране на космически кораби"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "инженер, самолетни двигатели"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "консултантка, аерокосмическо инженерство"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "специалист по проектиране на ракети"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "специалистка, авиационно инженерство"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "аерокосмически инженер"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "инженер, строене на космически кораби"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "самолетостроител"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "инженерка, авиационно-космическо развитие"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "консултант, авиационно инженерство"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "съветничка, авиационно инженерство"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "съветничка, аерокосмическо инженерство"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "инженер, авиационни структури"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "авиоинженерка-изпитателка"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "дизайнер на самолети"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "инженерка, космически оръжия"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "инженер, космическа електроника"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "инженер, бордово електронно обзавеждане"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "съветник, аерокосмическо инженерство"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "специалист, проектиране на ракети"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "ръководител на експлоатацията, авиация"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "дизайнерка на самолети"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "инженерка, самолетни двигатели"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "авиоинженер"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "авиоинженерка, специалистка по тестиране"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "авиоинженер-изпитател"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "инженерка по авиационно материално техническо снабдяване"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "съветник, авиационно инженерство"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "дизайнер на космически кораби"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "самолетостроителка"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "ръководителка на експлоатацията, авиация"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "инженерка, авиационни проекти"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "авиоинженерка"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "експерт по проектиране на ракети"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "специалист, авиационно инженерство"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "инженер по авиационно материално техническо снабдяване"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "инженер, космически оръжия"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "инженерка, космическа електроника"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "специалист, аерокосмическо инженерство"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "инженер, авиационни проекти"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "консултант, аерокосмическо инженерство"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "инженер, самолетостроене"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "инженер, самолетна електроника"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "инженерка, самолетна електроника"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "консултантка, авиационно инженерство"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "инженерка, бордово електронно обзавеждане"
+            }
+          ],
+          "ro": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "inginer mecanic avioane și motoare de aviație"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "inginer mecanic avioane"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "expert inginer aerospațial"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "inginer specialist avionică"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "consilier inginer aerospațial"
+            }
+          ],
+          "lv": [
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "aeronautikas inženieris"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "aeronautikas mehānikas inženieris"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "aeronautikas mehānikas inženiere"
+            }
+          ],
+          "de": [
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "Ingenieur Luft- und Raumfahrttechnik"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "Ingenieurin Luft- und Raumfahrttechnik"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "Luft- und Raumfahrtingenieur"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "Luft- und Raumfahrtingenieurin"
+            }
+          ],
+          "mt": [
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "inġinier tal-avjonika"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "esperta tad-disinn tal-missili"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "disinjatriċi tal-missili"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "speċjalista tal-inġinerija tal-ispazju tal-ajru"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "inġinier tal-inġenji tal-ajru"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "inġinier ajrunawtiku"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "konsulenta tal-inġinerija tal-ispazju tal-ajru"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "speċjalista tad-disinn tal-missili"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "direttur tal-proġetti"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "espert tal-inġinerija tal-ispazju tal-ajru"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "inġinier astronawtiku"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "inġinier tal-ittestjar tal-ispazju tal-ajru"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "inġinier tal-istrutturi tal-ajru"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "inġinier tal-inġenji tal-ispazju"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "inġinier tal-proġetti tal-ispazju tal-ajru"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "inġinier tal-armi tal-ispazju tal-ajru"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "esperta tal-inġinerija tal-ispazju tal-ajru"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "espert tad-disinn tal-missili"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "konsulent tal-inġinerija tal-ispazju tal-ajru"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "disinjatur tal-missili"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "direttriċi tal-proġetti"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "inġinier tad-disinn tal-ispazju tal-ajru"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "inġinier tal-iżvilupp tal-ispazju tal-ajru"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "inġiniera tal-ispazju tal-ajru"
+            }
+          ],
+          "en": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "missile design specialist"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "aerospace project engineer"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "aerostructure engineer"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "aerospace design engineer"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "aerospace engineering specialist"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "missile design expert"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "aerospace weapons engineer"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "avionics engineer"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "aerospace engineering adviser"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "aerospace engineers"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "aerospace engineering expert"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "aeronautical engineer"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "aerostructures engineer"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "aerospace test engineer"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "missile designer"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "astronautical engineer"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "spacecraft engineer"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "aerospace development engineer"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "aerospace engineering consultant"
+            }
+          ],
+          "sk": [
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "letecký inžinier"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "letecká inžinierka"
+            }
+          ],
+          "pl": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "inżynier mechanik lotniczy"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "inżynier awionik"
+            }
+          ],
+          "hr": [
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "raketna inženjerka"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "inženjer aeronautike"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "raketni inženjer"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "inženjerka aeronautike"
+            }
+          ],
+          "hu": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "űrhajómérnök"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "űrtechnológiai mérnök"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "repülőműszaki had- és biztonságtechnikai mérnök"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "rakétatervező mérnök"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "aeronautikai mérnök"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "repülőgépmérnök"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "rakétatervező"
+            }
+          ],
+          "cs": [
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "letecká mechanička pro zbraňové systémy"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "letecký mechanik pro zbraňové systémy"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "letecký mechanik pro drak"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "letecký inženýr pro potřeby leteckého a kosmického průmyslu"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "letecká mechanička pro avioniku"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "letecký mechanik pro avioniku"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "letecká mechanička pro drak"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "letecká inženýrka pro potřeby leteckého a kosmického průmyslu"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "letecký mechanik"
+            }
+          ],
+          "fr": [
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "ingénieure en aérospatiale"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "ingénieur en aérospatiale"
+            }
+          ],
+          "fi": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "lentokoneinsinööri"
+            }
+          ],
+          "el": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "αεροναυπηγός μηχανικός αεροναυτικής και αστροναυτικής"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "μηχανικός αεροναυπηγικής τεχνολογίας"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "μηχανολόγος μηχναικός με ειδικότητα στην αεροναυτική και αστροναυτική"
+            }
+          ],
+          "es": [
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "ingeniera aeroespacial"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "ingeniero aeronáutico"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "ingeniera aeronáutica"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "ingeniero aeroespacial"
+            }
+          ],
+          "sl": [
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "inženirka strojništva za aeronavtiko in astronavtiko"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "inženir strojništva za aeronavtiko in astronavtiko"
+            }
+          ],
+          "it": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "ingegnere aeronautico"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "esperto in aeronautica"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "esperta in aeronautica"
+            }
+          ],
+          "da": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "flyingeniør"
+            }
+          ]
+        },
+        "description": {
+          "de": {
+            "literal": "Ingenieure Luft- und Raumfahrttechnik/Ingenieurinnen Luft- und Raumfahrttechnik entwickeln, testen und beaufsichtigen die Herstellung von Luftfahrzeugen wie Flugzeugen, Raketen und Raumfahrzeugen. Ihr Fachgebiet kann in Luftfahrt- und Raumfahrttechnik untergliedert werden.",
+            "mimetype": "plain/text"
+          },
+          "no": {
+            "literal": "Ingeniører, romfartsteknikk utvikler, tester og har tilsyn med produksjonen av flymaskiner som fly, raketter og romfartøy. Det tekniske feltet de er aktive i, kan deles i to grener: luftfartsteknikk og romfartsteknikk.",
+            "mimetype": "plain/text"
+          },
+          "fi": {
+            "literal": "Ilmailu- ja avaruustekniikan insinöörit kehittävät, testaavat ja valvovat ilma-alusten, kuten lentokoneiden, ohjusten ja avaruusalusten, valmistusta. Se tekninen ala, jolla he toimivat, voidaan jakaa kahteen osa-alueeseen: aeronautiikkaan ja astronautiikkaan.",
+            "mimetype": "plain/text"
+          },
+          "en-us": {
+            "literal": "Aerospace engineers develop, test and oversee the manufacture of flight vehicles such as aircrafts, missiles, and spacecrafts. The field of engineering they are active in, can be divided into two branches: aeronautical engineering and astronautical engineering.",
+            "mimetype": "plain/text"
+          },
+          "pt": {
+            "literal": "Os engenheiros aeroespaciais desenvolvem, testam e supervisionam o fabrico de veículos de voo, tais como aeronaves, mísseis e naves espaciais. O domínio da engenharia em que trabalham pode dividir-se em dois ramos: engenharia aeronáutica e engenharia astronáutica.",
+            "mimetype": "plain/text"
+          },
+          "bg": {
+            "literal": "Авиоинженерите разработват, изпитват и наблюдават производството на летателни превозни средства, например самолети, ракети и космически кораби. Инженерната област, в която работят, може да се раздели на два бранша: аеронавигационно инженерство и астронавтско инженерство.",
+            "mimetype": "plain/text"
+          },
+          "lt": {
+            "literal": "Aerokosminių technologijų inžinieriai kuria, tikrina ir prižiūri skrydžių transporto priemonių, kaip antai orlaivių, raketų ir erdvėlaivių, gamybą. Inžinerijos sritis, kurioje jie veikia, gali būti padalinta į dvi dalis: aviacijos inžineriją ir astronautinę inžineriją.",
+            "mimetype": "plain/text"
+          },
+          "lv": {
+            "literal": "Aeronautikas mehānikas inženieri projektē, testē un pārrauga tādu lidaparātu izgatavošanu kā lidaparāti, raķetes un kosmosa kuģi. Viņi var darboties kādā no inženierijas nozares diviem atzariem: aeronautikas inženierijā un astronautikas inženierijā.",
+            "mimetype": "plain/text"
+          },
+          "hr": {
+            "literal": "Inženjeri aeronautike razvijaju, ispituju i nadziru proizvodnju letjelica kao što su zrakoplovi, rakete i svemirske letjelice. Područje inženjerstva u kojem su aktivni može se podijeliti na dvije grane: aeronautičko inženjerstvo i astronautičko inženjerstvo.",
+            "mimetype": "plain/text"
+          },
+          "fr": {
+            "literal": "Les ingénieurs en aérospatiale/ingénieures en aérospatiale mettent au point, testent et supervisent la fabrication de véhicules aériens tels que des avions, des missiles et des véhicules spatiaux. Leur domaine d’ingénierie peut être divisé en deux banches: le génie aéronautique et le génie astronautique.",
+            "mimetype": "plain/text"
+          },
+          "hu": {
+            "literal": "A repülőmérnökök fejlesztik, tesztelik és felügyelik a légi járművek, például repülőgépek, rakéták és űrhajók gyártását. Ez a mérnöki terület két ágra osztható: repülőgép-mérnöki és asztronautikai mérnöki tevékenységek.",
+            "mimetype": "plain/text"
+          },
+          "sk": {
+            "literal": "Leteckí inžinieri vyvíjajú, testujú a dohliadajú na výrobu leteckých dopravných prostriedkov, ako sú lietadlá, riadené strely a vesmírne lode. Oblasti inžinierstva, v ktorých pôsobia, možno rozdeliť do dvoch odvetví: letecké a astronautické inžinierstvo.",
+            "mimetype": "plain/text"
+          },
+          "sl": {
+            "literal": "Inženirji/inženirke strojništva za aeronavtiko in astronavtiko razvijajo, preskušajo in nadzorujejo izdelavo letalskih vozil, kot so zrakoplovi, rakete in vesoljska plovila. Področje inženirstva, na katerem delujejo, se lahko razdeli na dve veji: aeronavtski in astronavtski inženiring.",
+            "mimetype": "plain/text"
+          },
+          "ga": {
+            "literal": "Déanann innealtóirí aeraspáis monarú feithiclí eitilte, amhail aerárthaí, diúracáin agus raftaí loingseoireachta, a fhorbairt, a thástáil agus a mhaoirsiú. Is féidir an réimse innealtóireachta ina bhfuil siad gníomhach a roinnt ar dhá bhrainse: innealtóireacht eitlíochta agus innealtóireacht spásaireachta.",
+            "mimetype": "plain/text"
+          },
+          "sv": {
+            "literal": "Rymdingenjörer utarbetar, testar och övervakar tillverkning av luftfartyg såsom flygplan, robotar och rymdfarkoster. Deras teknikområde kan delas upp i två olika grenar: luftfartsteknik och rymdteknik.",
+            "mimetype": "plain/text"
+          },
+          "mt": {
+            "literal": "Inġiniera tal-ajruspazju jiżviluppaw, jittestjaw u jissorveljaw il-manifattura ta’ vetturi tat-titjir bħal inġenji tal-ajru, missili u vetturi spazjali. Il-qasam tal-inġinerija li huma attivi fih, jista’ jinqasam f’żewġ fergħat: inġinerija ajrunawtika u inġinerija astronawtika.",
+            "mimetype": "plain/text"
+          },
+          "el": {
+            "literal": "Οι αεροναυπηγοί μηχανικοί αναπτύσσουν, δοκιμάζουν και επιβλέπουν την κατασκευή οχημάτων πτήσης, όπως τα αεροσκάφη, οι πύραυλοι και τα διαστημόπλοια. Ο τομέας της μηχανολογίας στον οποίο δραστηριοποιούνται μπορεί να διαιρεθεί σε δύο κλάδους: την αεροναυπηγική και την αστροναυτική.",
+            "mimetype": "plain/text"
+          },
+          "en": {
+            "literal": "Aerospace engineers develop, test and oversee the manufacture of flight vehicles such as aircrafts, missiles, and spacecrafts. The field of engineering they are active in, can be divided into two branches: aeronautical engineering and astronautical engineering.",
+            "mimetype": "plain/text"
+          },
+          "is": {
+            "literal": "Geimverkfræðingar þróa, prófa og hafa umsjón með framleiðslu flugtækja, t.d. loftfara, flugskeyta og geimfara. Hægt er að skipta því sviði í tvennt, flugmálaverkfræði og geimferðaverkfræði.",
+            "mimetype": "plain/text"
+          },
+          "it": {
+            "literal": "Gli ingegneri aerospaziali sviluppano, testano e supervisionano la produzione di veicoli aerei quali aeromobili, missili e veicoli spaziali. Il settore dell’ingegneria in cui operano può essere suddiviso in due rami: l’ingegneria aeronautica e l’ingegneria astronautica.",
+            "mimetype": "plain/text"
+          },
+          "es": {
+            "literal": "Los ingenieros aeroespaciales desarrollan, someten a pruebas y supervisan la fabricación de vehículos de vuelo tales como aeronaves, misiles, y naves espaciales. El ámbito de la ingeniería en el que ejercen pueden dividirse en dos ramas: la ingeniería aeronáutica y la ingeniería astronáutica.",
+            "mimetype": "plain/text"
+          },
+          "et": {
+            "literal": "Kosmosetehnika insenerid töötavad välja, katsetavad ja juhendavad selliste õhusõidukite tootmist nagu lennukid, raketid ja kosmosesõidukid. Nende tegevusvaldkonna saab jagada kaheks: lennunduse ja kosmosetehnika inseneriteenused.",
+            "mimetype": "plain/text"
+          },
+          "cs": {
+            "literal": "Letečtí inženýři pro potřeby leteckého a kosmického průmyslu vytvářejí a testují letecké dopravní prostředky, jako jsou letadla, rakety a kosmické lodě, a dohlížejí na jejich výrobu. Technický obor, ve kterém působí, lze rozdělit na dvě části: letecké inženýrství a astronautické inženýrství.",
+            "mimetype": "plain/text"
+          },
+          "ar": {
+            "literal": "يقوم مهندسو الفضاء بتطوير واختبار والإشراف على تصنيع مركبات الطيران مثل الطائرات والقذائف وطائرات الفضاء. يمكن تقسيم مجال الهندسة الذي ينشطون من خلاله إلى فرعين: الهندسة الجوية والهندسة الفلكية.",
+            "mimetype": "plain/text"
+          },
+          "pl": {
+            "literal": "Inżynierowie lotnictwa i kosmonautyki opracowują, sprawdzają i nadzorują produkcję maszyn lotniczych, takich jak statki powietrzne, pociski balistyczne i statki kosmiczne. Sektor inżynieryjny, w którym działają, można podzielić na dwie części: inżynierię lotniczą i astronautyczną.",
+            "mimetype": "plain/text"
+          },
+          "ro": {
+            "literal": "Inginerii aerospațiali dezvoltă, testează și supraveghează fabricarea de vehicule de zbor, cum ar fi aeronave, rachete și nave spațiale. Domeniul ingineriei în care își desfășoară activitatea se poate împărți în două ramuri: inginerie aeronautică și inginerie astronautică.",
+            "mimetype": "plain/text"
+          },
+          "da": {
+            "literal": "Luftfartsingeniører udvikler, tester og fører tilsyn med fremstillingen af flyfartøjer, f.eks. flyvemaskiner, missiler og rumfartøjer. Det tekniske område, de er aktive inden for, kan opdeles i to grene: luftfartsteknik og astronautik.",
+            "mimetype": "plain/text"
+          },
+          "nl": {
+            "literal": "Luchtvaart- en ruimtevaartingenieurs ontwikkelen, testen en houden toezicht op de productie van luchtvaartuigen zoals vliegtuigen, raketten en ruimtevaartuigen. Het technische vakgebied waarin ze werkzaam zijn, kan in twee takken worden verdeeld: luchtvaart en ruimtevaart.",
+            "mimetype": "plain/text"
+          }
+        },
+        "status": "released",
+        "code": "2144.1.1",
+        "codes": [
+          {
+            "datatype": "",
+            "value": "2144.1.1"
+          }
+        ],
+        "_links": {
+          "self": {
+            "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/d7e663b2-f042-47d8-9fda-b5b8ba30ca04&language=en",
+            "uri": "http://data.europa.eu/esco/occupation/d7e663b2-f042-47d8-9fda-b5b8ba30ca04",
+            "title": "aerospace engineer"
+          },
+          "isInScheme": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/taxonomy?uri=http://data.europa.eu/esco/concept-scheme/member-occupations&language=en",
+              "uri": "http://data.europa.eu/esco/concept-scheme/member-occupations",
+              "title": "ESCO member occupations"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/taxonomy?uri=http://data.europa.eu/esco/concept-scheme/occupations&language=en",
+              "uri": "http://data.europa.eu/esco/concept-scheme/occupations",
+              "title": "ESCO Occupations"
+            }
+          ],
+          "regulatedProfessionNote": {
+            "href": "https://ec.europa.eu/esco/api/resource/concept?uri=http://data.europa.eu/esco/regulated-professions/unregulated&language=en",
+            "uri": "http://data.europa.eu/esco/regulated-professions/unregulated",
+            "title": "To see if and how this occupation is regulated in EU Member States, EEA countries or Switzerland please consult the Regulated Professions Database of the Commission. Regulated Professions Database: http://ec.europa.eu/growth/single-market/services/free-movement-professionals/qualifications-recognition_en"
+          },
+          "broaderOccupation": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/579254cf-6d69-4889-9000-9c79dc568644&language=en",
+              "uri": "http://data.europa.eu/esco/occupation/579254cf-6d69-4889-9000-9c79dc568644",
+              "title": "mechanical engineer"
+            }
+          ],
+          "narrowerOccupation": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/9e47c727-5718-48f1-a567-6a4c09397a21&language=en",
+              "uri": "http://data.europa.eu/esco/occupation/9e47c727-5718-48f1-a567-6a4c09397a21",
+              "title": "aerodynamics engineer"
+            }
+          ],
+          "hasEssentialSkill": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/42b23922-1c40-4dbe-9e0c-7a568dfdf06b&language=en",
+              "uri": "http://data.europa.eu/esco/skill/42b23922-1c40-4dbe-9e0c-7a568dfdf06b",
+              "title": "adjust engineering designs",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/a1816dfd-dbdc-4499-bef3-ff81dd895b33&language=en",
+              "uri": "http://data.europa.eu/esco/skill/a1816dfd-dbdc-4499-bef3-ff81dd895b33",
+              "title": "industrial engineering",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/5dd96c59-5955-474b-8cf5-e986a5b50f1a&language=en",
+              "uri": "http://data.europa.eu/esco/skill/5dd96c59-5955-474b-8cf5-e986a5b50f1a",
+              "title": "aerospace engineering",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/f54c10e4-630d-4e50-95e9-4e9e268e8f12&language=en",
+              "uri": "http://data.europa.eu/esco/skill/f54c10e4-630d-4e50-95e9-4e9e268e8f12",
+              "title": "approve engineering design",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/541561bc-510c-4a99-881c-2d8bf5a85462&language=en",
+              "uri": "http://data.europa.eu/esco/skill/541561bc-510c-4a99-881c-2d8bf5a85462",
+              "title": "use technical drawing software",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/8d4271ca-c9fd-40b3-875f-15f78332a49e&language=en",
+              "uri": "http://data.europa.eu/esco/skill/8d4271ca-c9fd-40b3-875f-15f78332a49e",
+              "title": "quality standards",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/4fabca9a-7435-4f33-b1da-3cdb00340fdc&language=en",
+              "uri": "http://data.europa.eu/esco/skill/4fabca9a-7435-4f33-b1da-3cdb00340fdc",
+              "title": "perform scientific research",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/532bcdca-a889-4dea-8f7f-4e03d8cfd0d2&language=en",
+              "uri": "http://data.europa.eu/esco/skill/532bcdca-a889-4dea-8f7f-4e03d8cfd0d2",
+              "title": "aircraft mechanics",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/d74df140-eb69-43e2-bac9-1cafc824d702&language=en",
+              "uri": "http://data.europa.eu/esco/skill/d74df140-eb69-43e2-bac9-1cafc824d702",
+              "title": "execute feasibility study",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/12c7b323-d870-4f5b-9d7d-d9f525206d77&language=en",
+              "uri": "http://data.europa.eu/esco/skill/12c7b323-d870-4f5b-9d7d-d9f525206d77",
+              "title": "production processes",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/59ea80e1-463a-4dba-82c6-d0b6d577d532&language=en",
+              "uri": "http://data.europa.eu/esco/skill/59ea80e1-463a-4dba-82c6-d0b6d577d532",
+              "title": "technical drawings",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/334e3e49-fb02-4051-809a-f06adfdc1c40&language=en",
+              "uri": "http://data.europa.eu/esco/skill/334e3e49-fb02-4051-809a-f06adfdc1c40",
+              "title": "troubleshoot",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/209a5498-3449-4689-8ed9-bd08cab4fd78&language=en",
+              "uri": "http://data.europa.eu/esco/skill/209a5498-3449-4689-8ed9-bd08cab4fd78",
+              "title": "engineering principles",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/be566f3e-6c21-4799-a7d0-fa4abbcb71cd&language=en",
+              "uri": "http://data.europa.eu/esco/skill/be566f3e-6c21-4799-a7d0-fa4abbcb71cd",
+              "title": "ensure aircraft compliance with regulation",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/e95058a6-e139-42e7-a470-72038a606649&language=en",
+              "uri": "http://data.europa.eu/esco/skill/e95058a6-e139-42e7-a470-72038a606649",
+              "title": "assess financial viability",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/72a74f69-5cf1-43c5-99b9-62a444578919&language=en",
+              "uri": "http://data.europa.eu/esco/skill/72a74f69-5cf1-43c5-99b9-62a444578919",
+              "title": "engineering processes",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/3786b61f-f22e-48d1-af8d-ad4c354534db&language=en",
+              "uri": "http://data.europa.eu/esco/skill/3786b61f-f22e-48d1-af8d-ad4c354534db",
+              "title": "manufacturing processes",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            }
+          ],
+          "hasOptionalSkill": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/a521903b-aa32-4954-9790-961b0df1261f&language=en",
+              "uri": "http://data.europa.eu/esco/skill/a521903b-aa32-4954-9790-961b0df1261f",
+              "title": "unmanned air systems",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/c69fe106-693e-4633-8c80-9734e52700b1&language=en",
+              "uri": "http://data.europa.eu/esco/skill/c69fe106-693e-4633-8c80-9734e52700b1",
+              "title": "defense system",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/6ed67cf0-d8b9-4025-8b6e-a29a11e6b977&language=en",
+              "uri": "http://data.europa.eu/esco/skill/6ed67cf0-d8b9-4025-8b6e-a29a11e6b977",
+              "title": "build a product's physical model",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/f82e10fc-392c-429e-bcc2-0b9ce5ee886f&language=en",
+              "uri": "http://data.europa.eu/esco/skill/f82e10fc-392c-429e-bcc2-0b9ce5ee886f",
+              "title": "synthetic natural environment",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/82313e12-9d39-47d1-b7c9-78bbd6bb50e2&language=en",
+              "uri": "http://data.europa.eu/esco/skill/82313e12-9d39-47d1-b7c9-78bbd6bb50e2",
+              "title": "CAE software",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/2964011e-f828-4c6c-b98b-51e984d66365&language=en",
+              "uri": "http://data.europa.eu/esco/skill/2964011e-f828-4c6c-b98b-51e984d66365",
+              "title": "material mechanics",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/142f3f7f-f15f-412e-a5fe-f75755b5dbe0&language=en",
+              "uri": "http://data.europa.eu/esco/skill/142f3f7f-f15f-412e-a5fe-f75755b5dbe0",
+              "title": "materials science",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/80466be3-825a-456a-94ec-9c83c0007f0c&language=en",
+              "uri": "http://data.europa.eu/esco/skill/80466be3-825a-456a-94ec-9c83c0007f0c",
+              "title": "aerodynamics",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/bacbfc27-4b5d-47de-8bfd-af5fa27562a2&language=en",
+              "uri": "http://data.europa.eu/esco/skill/bacbfc27-4b5d-47de-8bfd-af5fa27562a2",
+              "title": "design prototypes",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/6b9194f0-f8bb-4b9a-96a5-2203c9c2671b&language=en",
+              "uri": "http://data.europa.eu/esco/skill/6b9194f0-f8bb-4b9a-96a5-2203c9c2671b",
+              "title": "oversee assembly operations",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/bbd57056-80e0-45bb-a2c1-658ed99a1251&language=en",
+              "uri": "http://data.europa.eu/esco/skill/bbd57056-80e0-45bb-a2c1-658ed99a1251",
+              "title": "conduct performance tests",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/87b1c959-236d-4761-b3be-b1c729497f75&language=en",
+              "uri": "http://data.europa.eu/esco/skill/87b1c959-236d-4761-b3be-b1c729497f75",
+              "title": "fluid mechanics",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/f10142ce-d522-49c3-9fd1-054fb63529d4&language=en",
+              "uri": "http://data.europa.eu/esco/skill/f10142ce-d522-49c3-9fd1-054fb63529d4",
+              "title": "develop test procedures",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/7a757fa5-9a6f-43ab-9e66-f8f4dba1ffcb&language=en",
+              "uri": "http://data.europa.eu/esco/skill/7a757fa5-9a6f-43ab-9e66-f8f4dba1ffcb",
+              "title": "use CAM software",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/f1b5800e-b763-4740-9586-3fef30568e81&language=en",
+              "uri": "http://data.europa.eu/esco/skill/f1b5800e-b763-4740-9586-3fef30568e81",
+              "title": "analyse production processes for improvement",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/783ab646-4ccd-4058-a512-152ba6c00582&language=en",
+              "uri": "http://data.europa.eu/esco/skill/783ab646-4ccd-4058-a512-152ba6c00582",
+              "title": "stealth technology",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/a8d41cca-3bc9-4d2a-ae09-436dabe86e21&language=en",
+              "uri": "http://data.europa.eu/esco/skill/a8d41cca-3bc9-4d2a-ae09-436dabe86e21",
+              "title": "draft design specifications",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/4f0e579d-ca7b-427c-ace6-9e2de3eb19c7&language=en",
+              "uri": "http://data.europa.eu/esco/skill/4f0e579d-ca7b-427c-ace6-9e2de3eb19c7",
+              "title": "apply advanced manufacturing",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/af2eb9ef-c98d-4ab2-b4dd-049cdb30e665&language=en",
+              "uri": "http://data.europa.eu/esco/skill/af2eb9ef-c98d-4ab2-b4dd-049cdb30e665",
+              "title": "guidance, navigation and control",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/feceacee-d425-4e73-821a-02dfb85084db&language=en",
+              "uri": "http://data.europa.eu/esco/skill/feceacee-d425-4e73-821a-02dfb85084db",
+              "title": "control production",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/9c071f1d-eac3-449d-b004-c14775b5a3b9&language=en",
+              "uri": "http://data.europa.eu/esco/skill/9c071f1d-eac3-449d-b004-c14775b5a3b9",
+              "title": "mechanical engineering",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/4c58528e-bdaa-43ad-8f5a-8ad0b8cd4bbb&language=en",
+              "uri": "http://data.europa.eu/esco/skill/4c58528e-bdaa-43ad-8f5a-8ad0b8cd4bbb",
+              "title": "design principles",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/328733a7-6d84-420d-a65c-2a8014fadc60&language=en",
+              "uri": "http://data.europa.eu/esco/skill/328733a7-6d84-420d-a65c-2a8014fadc60",
+              "title": "record test data",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/b34e2ba1-9080-48c9-9b42-ee9192a4d3f1&language=en",
+              "uri": "http://data.europa.eu/esco/skill/b34e2ba1-9080-48c9-9b42-ee9192a4d3f1",
+              "title": "use CAD software",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/d58ac822-ebcb-4932-935b-54ea816d4e32&language=en",
+              "uri": "http://data.europa.eu/esco/skill/d58ac822-ebcb-4932-935b-54ea816d4e32",
+              "title": "plan test flights",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/b7a03115-41c9-4167-a0b6-7e40cf0fd607&language=en",
+              "uri": "http://data.europa.eu/esco/skill/b7a03115-41c9-4167-a0b6-7e40cf0fd607",
+              "title": "manage product testing",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/53403f06-6c51-4a24-9491-d8a6200526ce&language=en",
+              "uri": "http://data.europa.eu/esco/skill/53403f06-6c51-4a24-9491-d8a6200526ce",
+              "title": "create a product's virtual model",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            }
+          ]
+        },
+        "_embedded": {
+          "ancestors": [
+            {
+              "title": "aerospace engineer",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/d7e663b2-f042-47d8-9fda-b5b8ba30ca04&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/d7e663b2-f042-47d8-9fda-b5b8ba30ca04"
+                }
+              },
+              "parents": [
+                "http://data.europa.eu/esco/occupation/579254cf-6d69-4889-9000-9c79dc568644"
+              ]
+            },
+            {
+              "title": "mechanical engineer",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/579254cf-6d69-4889-9000-9c79dc568644&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/579254cf-6d69-4889-9000-9c79dc568644"
+                }
+              },
+              "parents": [
+                "http://data.europa.eu/esco/isco/C2144"
+              ]
+            },
+            {
+              "title": "Mechanical engineers",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/isco/C2144&language=en",
+                  "uri": "http://data.europa.eu/esco/isco/C2144"
+                }
+              },
+              "parents": [
+                "http://data.europa.eu/esco/isco/C214"
+              ]
+            },
+            {
+              "title": "Engineering professionals (excluding electrotechnology)",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/isco/C214&language=en",
+                  "uri": "http://data.europa.eu/esco/isco/C214"
+                }
+              },
+              "parents": [
+                "http://data.europa.eu/esco/isco/C21"
+              ]
+            },
+            {
+              "title": "Science and engineering professionals",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/isco/C21&language=en",
+                  "uri": "http://data.europa.eu/esco/isco/C21"
+                }
+              },
+              "parents": [
+                "http://data.europa.eu/esco/isco/C2"
+              ]
+            },
+            {
+              "title": "Professionals",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/isco/C2&language=en",
+                  "uri": "http://data.europa.eu/esco/isco/C2"
+                }
+              },
+              "parents": []
+            }
+          ]
+        }
+      }
+    },
+    "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobs?size=3&was=Luft-%20und%20Raumfahrt%20Ingenieur": {
+      "status": 200,
+      "body": {
+        "stellenangebote": [
+          {
+            "beruf": "Flugsicherungstechniker/in",
+            "titel": "Ingenieur Luft- & Raumfahrt m/w/d",
+            "refnr": "14565-13741004-S",
+            "arbeitsort": {
+              "plz": "38108",
+              "ort": "Braunschweig",
+              "strasse": "null",
+              "region": "Niedersachsen",
+              "land": "Deutschland",
+              "koordinaten": {
+                "lat": 52.305053838001,
+                "lon": 10.570343175
+              }
+            },
+            "arbeitgeber": "bestwork personal GmbH",
+            "aktuelleVeroeffentlichungsdatum": "2026-05-05",
+            "modifikationsTimestamp": "2026-07-23T12:04:41.575",
+            "eintrittsdatum": "2026-07-23",
+            "kundennummerHash": "n-cTZMyYk7bu1wxOW1sO-lNO0CU-Rt-TPRnRhXWwlRk="
+          },
+          {
+            "beruf": "Ingenieur/in - Luft- und Raumfahrttechnik",
+            "titel": "Ingenieur Qualitätssicherung Luft- und Raumfahrt (m/w/d)",
+            "refnr": "10000-1205848968-S",
+            "arbeitsort": {
+              "plz": "12489",
+              "ort": "Berlin",
+              "strasse": "Albert-Einstein-Str. 12",
+              "region": "Berlin",
+              "land": "Deutschland",
+              "koordinaten": {
+                "lat": 52.42941,
+                "lon": 13.5329895
+              }
+            },
+            "arbeitgeber": "Astro- und Feinwerktechnik Adlershof GmbH",
+            "aktuelleVeroeffentlichungsdatum": "2026-03-16",
+            "modifikationsTimestamp": "2026-07-10T11:49:29.497",
+            "eintrittsdatum": "2026-08-01",
+            "kundennummerHash": "UksZUnUBKp8J6Id3s4KWrk6M9c3d7qRUr3zdMttNIjY="
+          },
+          {
+            "beruf": "Ingenieur/in - Luft- und Raumfahrttechnik",
+            "titel": "Projektkoordinator - Luft- und Raumfahrt (w/m/d)",
+            "refnr": "12362-TR-292100_616109LS-S",
+            "arbeitsort": {
+              "ort": "Lindau (Bodensee)",
+              "strasse": "null",
+              "region": "Bayern",
+              "land": "Deutschland",
+              "koordinaten": {
+                "lat": 47.572431672001,
+                "lon": 9.692130173
+              }
+            },
+            "arbeitgeber": "Brunel GmbH NL Lindau",
+            "aktuelleVeroeffentlichungsdatum": "2026-07-08",
+            "modifikationsTimestamp": "2026-07-21T07:42:12.516",
+            "eintrittsdatum": "2026-07-21",
+            "kundennummerHash": "MMXGr13Es552bq-XvLpJgxFc9uVyCLoQGmV8moiumos="
+          }
+        ],
+        "maxErgebnisse": 695,
+        "page": 1,
+        "size": 3,
+        "facetten": {
+          "verguetung": {
+            "counts": {
+              "jahr": 122,
+              "stunde": 32
+            },
+            "maxCount": 695
+          },
+          "befristung": {
+            "counts": {
+              "1": 34,
+              "2": 392,
+              "3": 269
+            },
+            "maxCount": 695
+          },
+          "externestellenboersen": {
+            "counts": {
+              "false": 688,
+              "true": 7
+            },
+            "maxCount": 695
+          },
+          "behinderung": {
+            "counts": {
+              "false": 302,
+              "true": 1
+            },
+            "maxCount": 695
+          },
+          "berufsfeld": {
+            "counts": {
+              "Bauplanung und -überwachung, Architektur": 8,
+              "Büro und Sekretariat": 1,
+              "Chemie": 4,
+              "Einkauf und Vertrieb": 16,
+              "Elektrotechnik": 95,
+              "Energietechnik": 2,
+              "Fahrzeug-, Luft-, Raumfahrt- und Schiffbautechnik": 195,
+              "Feinwerk- und Werkzeugtechnik": 5,
+              "Gesellschaftswissenschaften": 1,
+              "Getränkeherstellung": 2,
+              "Hochbau": 1,
+              "IT-Netzwerktechnik, -Administration, -Organisation": 2,
+              "IT-Systemanalyse, -Anwendungsberatung und -Vertrieb": 1,
+              "Informatik": 56,
+              "Kaufleute - Verkehr und Logistik": 10,
+              "Klempnerei, Sanitär-, Heizungs- und Klimatechnik": 2,
+              "Kunststoff- und Kautschukherstellung": 2,
+              "Maschinenbau- und Betriebstechnik": 67,
+              "Mathematik und Statistik": 1,
+              "Mechatronik und Automatisierungstechnik": 23,
+              "Medizin-, Orthopädie- und Rehatechnik": 1,
+              "Metallbearbeitung": 3,
+              "Objekt-, Personen-, Brandschutz, Arbeitssicherheit": 3,
+              "Papier- und Verpackungstechnik": 1,
+              "Personalwesen und -dienstleistung": 2,
+              "Physik": 6,
+              "Produkt- und Industriedesign": 1,
+              "Rechnungswesen, Controlling und Revision": 4,
+              "Rechtsberatung, -sprechung und -ordnung": 1,
+              "Redaktion und Journalismus": 3,
+              "Softwareentwicklung und Programmierung": 9,
+              "Technische Forschung und Entwicklung": 20,
+              "Technische Mediengestaltung": 1,
+              "Technische Produktionsplanung und -steuerung": 94,
+              "Technisches Zeichnen, Konstruktion und Modellbau": 5,
+              "Tiefbau": 1,
+              "Umweltmanagement und -beratung": 2,
+              "Umweltschutztechnik": 1,
+              "Unternehmensorganisation und -strategie": 25,
+              "Ver- und Entsorgung": 1,
+              "Vermessung und Kartografie": 1,
+              "Verwaltung": 1,
+              "Werbung und Marketing": 12,
+              "Überwachung, Wartung Verkehrsinfrastruktur": 2
+            },
+            "maxCount": 695
+          },
+          "pav": {
+            "counts": {
+              "false": 683,
+              "true": 12
+            },
+            "maxCount": 695
+          },
+          "topberuf": {
+            "counts": {
+              "Ingenieur/in - Luft- und Raumfahrttechnik": 300,
+              "Wirtschaftsingenieur/in": 129,
+              "Ingenieur/in - Maschinenbau": 143,
+              "Flugsicherungstechniker/in": 3,
+              "Ingenieur/in - Elektrotechnik": 120,
+              "Produktionsingenieur/in": 24,
+              "Ingenieur/in - Systems Engineering": 29,
+              "Techniker/in - Luftfahrttechnik/Bachelor Professional in Technik": 11,
+              "Ingenieur/in - Mechatronik": 32,
+              "Informatiker/in": 56,
+              "Werkzeugingenieur/in": 3,
+              "Berechnungsingenieur/in": 6,
+              "Ingenieurinformatiker/in": 9,
+              "Ingenieur/in - technische Informatik": 10,
+              "Arbeitsplanungsingenieur/in": 7,
+              "Ingenieur/in - Elektromobilität": 5,
+              "Projektingenieur/in": 26,
+              "Wirtschaftsinformatiker/in (Hochschule)": 23,
+              "Ingenieur/in - Angewandte Mechanik": 6,
+              "Forschungs- und Entwicklungsingenieur/in": 13
+            },
+            "scores": {
+              "Ingenieur/in - Luft- und Raumfahrttechnik": 2287539,
+              "Wirtschaftsingenieur/in": 134513,
+              "Ingenieur/in - Maschinenbau": 104035,
+              "Flugsicherungstechniker/in": 72456,
+              "Ingenieur/in - Elektrotechnik": 42008,
+              "Produktionsingenieur/in": 38001,
+              "Ingenieur/in - Systems Engineering": 34265,
+              "Techniker/in - Luftfahrttechnik/Bachelor Professional in Technik": 29083,
+              "Ingenieur/in - Mechatronik": 22057,
+              "Informatiker/in": 16446,
+              "Werkzeugingenieur/in": 15492,
+              "Berechnungsingenieur/in": 12342,
+              "Ingenieurinformatiker/in": 12260,
+              "Ingenieur/in - technische Informatik": 12123,
+              "Arbeitsplanungsingenieur/in": 11177,
+              "Ingenieur/in - Elektromobilität": 9997,
+              "Projektingenieur/in": 9593,
+              "Wirtschaftsinformatiker/in (Hochschule)": 7735,
+              "Ingenieur/in - Angewandte Mechanik": 7164,
+              "Forschungs- und Entwicklungsingenieur/in": 7145
+            },
+            "maxCount": 695
+          },
+          "arbeitsort": {
+            "counts": {
+              "Aalen, Württemberg": 2,
+              "An der Schmücke": 1,
+              "Arnstadt": 1,
+              "Aschaffenburg": 2,
+              "Aschau am Inn": 2,
+              "Augsburg, Bayern": 24,
+              "Aurich, Ostfriesland": 1,
+              "Backnang": 13,
+              "Bamberg": 1,
+              "Bayreuth": 1,
+              "Bensheim": 1,
+              "Berg, Oberfranken": 1,
+              "Berlin": 8,
+              "Bielefeld": 1,
+              "Bonn": 1,
+              "Borken, Westfalen": 1,
+              "Braunschweig": 4,
+              "Bremen": 36,
+              "Bremerhaven": 1,
+              "Böblingen": 2,
+              "Büren, Westfalen": 2,
+              "Chemnitz, Sachsen": 1,
+              "Cottbus": 1,
+              "Ditzingen": 1,
+              "Donauwörth": 97,
+              "Dresden": 10,
+              "Ebermannstadt": 1,
+              "Ehingen (Donau)": 1,
+              "Elsdorf, Rheinland": 1,
+              "Elz, Westerwald": 1,
+              "Elzach": 1,
+              "Emden, Ostfriesland": 1,
+              "Erlangen": 1,
+              "Frankfurt am Main": 13,
+              "Friedrichshafen": 6,
+              "Fronhausen, Lahn": 1,
+              "Fürstenfeldbruck": 4,
+              "Garbsen": 1,
+              "Garching bei München": 1,
+              "Germering, Oberbayern": 4,
+              "Gilching": 5,
+              "Großostheim": 1,
+              "Halle (Westfalen)": 1,
+              "Hamburg": 90,
+              "Hamm, Westfalen": 1,
+              "Hardthausen am Kocher": 5,
+              "Heilbronn, Neckar": 2,
+              "Hennigsdorf": 1,
+              "Immenstaad am Bodensee": 33,
+              "Immenstadt im Allgäu": 1,
+              "Jena": 4,
+              "Kassel, Hessen": 3,
+              "Kaufbeuren": 2,
+              "Kelberg": 1,
+              "Kiel": 5,
+              "Korntal-Münchingen": 1,
+              "Köln": 7,
+              "Königs Wusterhausen": 1,
+              "Landsberg am Lech": 1,
+              "Langenhagen, Han": 2,
+              "Laupheim": 7,
+              "Limburg an der Lahn": 3,
+              "Lindau (Bodensee)": 2,
+              "Lindenberg im Allgäu": 6,
+              "Ludwigsburg, Württemberg": 2,
+              "Ludwigsfelde": 1,
+              "Mainz am Rhein": 2,
+              "Manching": 64,
+              "Mannheim": 1,
+              "Memmingen": 1,
+              "Michelau in Oberfranken": 1,
+              "Mindelheim": 1,
+              "Mistelgau": 1,
+              "Mudersbach, Sieg": 2,
+              "München": 33,
+              "Neckarbischofsheim": 1,
+              "Nordenham": 2,
+              "Nürnberg, Mittelfranken": 22,
+              "Oberkochen": 6,
+              "Ottobrunn": 8,
+              "Penzberg": 2,
+              "Reinheim, Odenwald": 2,
+              "Rosenheim, Oberbayern": 2,
+              "Rostock": 2,
+              "Röthenbach an der Pegnitz": 2,
+              "Salzgitter": 2,
+              "Schrobenhausen": 4,
+              "Schwäbisch Hall": 2,
+              "Stade, Niederelbe": 4,
+              "Stockelsdorf": 4,
+              "Stuttgart": 18,
+              "Taufkirchen, Kreis München": 26,
+              "Ulm, Donau": 25,
+              "Varel, Jadebusen": 5,
+              "Vellmar": 3,
+              "Werne": 2,
+              "Weßling, Oberbayern": 2,
+              "Wunstorf": 5,
+              "Wörth am Main": 2,
+              "Überlingen, Bodensee": 5
+            },
+            "maxCount": 695
+          },
+          "ausbildungsart": {
+            "counts": {
+              "0": 1,
+              "2": 1
+            },
+            "maxCount": 695
+          },
+          "veroeffentlichtseit": {
+            "counts": {
+              "0": 2,
+              "1": 30,
+              "7": 114,
+              "14": 197,
+              "28": 378,
+              "alle": 695
+            },
+            "maxCount": 695
+          },
+          "weitereberufe": {
+            "counts": {
+              "AIT-Ingenieur/in": 2,
+              "Agile Scrum": 3,
+              "Arbeitssicherheit": 2,
+              "Arbeitsvorbereiter Fertigungssteuerer Produktionsplaner": 2,
+              "Arbeitsvorbereiter/in": 2,
+              "Arbeitsvorbereitung": 2,
+              "Avionikingenieur/in": 4,
+              "Berechnungsingenieur/in": 2,
+              "Beschaffungsmanager/in": 2,
+              "Betriebswirt": 2,
+              "Betriebswirt/in": 6,
+              "Betriebswirtschaft": 3,
+              "Certifying Staff": 2,
+              "Configuration Manager": 2,
+              "Configuration Manager/in": 3,
+              "Contract Manager": 2,
+              "Contract Manager/in": 2,
+              "Controlling": 2,
+              "Design Engineering": 2,
+              "Einkauf": 2,
+              "Electrical Design Engineer": 2,
+              "Elektrotechnik": 7,
+              "Elektrotechniker/in": 2,
+              "Engineering": 3,
+              "Entwicklung": 2,
+              "Entwicklungsingenieur/in": 7,
+              "Entwicklungsingenieur/in Elektrotechnik": 3,
+              "Feinmechanik": 2,
+              "Fertigung": 2,
+              "Fertigung/Produktion": 2,
+              "Fertigungsingenieur/in": 4,
+              "Fertigungsplaner/in": 3,
+              "Fertigungsplanung": 2,
+              "Fluggerätmechaniker/in": 2,
+              "Flugzeugbau": 7,
+              "Flugzeugsysteme": 2,
+              "Forschung und Entwicklung": 2,
+              "Forschungs- und Entwicklungsingenieur/in": 2,
+              "IT / Informationssysteme": 4,
+              "IT-Asset-Manager/in": 2,
+              "IT-Betriebsmanager/in": 4,
+              "IT-Infrastrukturmanager/in": 6,
+              "IT-Netzwerkadministrator/in": 5,
+              "IT-Projektleiter/in": 6,
+              "IT-Servicemanager/in": 2,
+              "IT-Systemadministrator/in": 4,
+              "Industrialisierungsingenieur/in": 4,
+              "Industriemechaniker/in": 3,
+              "Industriemeister": 2,
+              "Informatik": 2,
+              "Informatiker/in": 3,
+              "Ingenieur Luft- und Raumfahrttechnik": 3,
+              "Ingenieur/in": 4,
+              "Ingenieur/in - Bauphysik (Studienberuf)": 2,
+              "Ingenieur/in - Elektrotechnik": 2,
+              "Ingenieur/in - Informatik": 2,
+              "Ingenieur/in - Luft- und Raumfahrttechnik": 2,
+              "Ingenieur/in - Produktionstechnik": 2,
+              "Ingenieurwesen": 7,
+              "Integrationsingenieur/in": 3,
+              "Interface Management": 4,
+              "Jigs & Tools": 2,
+              "Kaufmännische/r Projektmanager/in": 2,
+              "Konstruktionsingenieur/in": 5,
+              "Kundenservice": 2,
+              "Lean Management": 2,
+              "Lean Manager/in": 2,
+              "Lieferantenmanagement": 2,
+              "Logistik": 2,
+              "Logistikanalyst/in": 2,
+              "Logistikmanager/in": 3,
+              "Luft und Raumfahrt": 2,
+              "Luft- und Raumfahrt": 20,
+              "Manufacturing Engineer": 7,
+              "Manufacturing Engineering": 6,
+              "Maschinenbau": 4,
+              "Mechatronik": 3,
+              "Mechatroniker/in": 4,
+              "Meister Techniker": 4,
+              "Network Operations Engineer": 5,
+              "Network Security Engineer Connectivity": 4,
+              "Produktionsplaner/in": 4,
+              "Projektcontroller/in": 3,
+              "Projektmanagement": 16,
+              "Projektmanager": 3,
+              "Projektmanager/in": 10,
+              "Prozessingenieur/in": 6,
+              "Prozessmanagement": 6,
+              "Prozessmanager/in": 9,
+              "Qualitätsingenieur/in": 3,
+              "Qualitätsmanager/in": 6,
+              "Softwareentwickler/in": 5,
+              "Softwareingenieur/in": 3,
+              "Strukturingenieur/in": 3,
+              "Systemdesign": 3,
+              "Systemingenieur/in": 5,
+              "Testingenieur": 3,
+              "Testingenieur/in": 4,
+              "Wirtschaftsingenieur/in": 5,
+              "technische Dokumentation": 4
+            },
+            "maxCount": 695
+          },
+          "schulbildung": {
+            "counts": {
+              "0": 30,
+              "2": 1,
+              "5": 1
+            },
+            "maxCount": 695
+          },
+          "arbeitsort_plz": {
+            "counts": {
+              "10117": 1,
+              "10553": 1,
+              "12489": 4,
+              "13156": 1,
+              "14974": 1,
+              "15711": 1,
+              "18057": 1,
+              "18069": 1,
+              "20095": 3,
+              "20097": 1,
+              "21129": 65,
+              "21680": 2,
+              "21682": 1,
+              "22335": 13,
+              "22761": 5,
+              "23617": 2,
+              "24103": 2,
+              "24107": 2,
+              "24118": 1,
+              "26135": 1,
+              "26316": 5,
+              "26605": 1,
+              "26725": 1,
+              "26954": 2,
+              "27572": 1,
+              "28195": 3,
+              "28197": 8,
+              "28199": 11,
+              "28205": 2,
+              "28359": 6,
+              "29345": 1,
+              "30827": 1,
+              "30855": 2,
+              "31515": 5,
+              "33142": 2,
+              "33415": 1,
+              "33609": 1,
+              "33790": 1,
+              "34117": 1,
+              "34127": 1,
+              "34246": 3,
+              "35112": 1,
+              "35576": 1,
+              "38108": 3,
+              "38126": 1,
+              "38239": 1,
+              "41472": 1,
+              "50189": 1,
+              "50829": 1,
+              "53175": 1,
+              "53539": 1,
+              "53721": 1,
+              "57555": 2,
+              "59368": 2,
+              "60306": 1,
+              "60439": 2,
+              "63762": 1,
+              "63939": 2,
+              "64354": 2,
+              "64625": 1,
+              "65555": 3,
+              "65604": 1,
+              "66386": 1,
+              "70173": 2,
+              "70174": 1,
+              "70178": 1,
+              "70376": 3,
+              "70565": 2,
+              "70569": 3,
+              "70597": 1,
+              "70825": 1,
+              "71034": 1,
+              "71254": 1,
+              "71522": 11,
+              "71634": 1,
+              "73447": 5,
+              "74074": 1,
+              "74239": 5,
+              "74523": 2,
+              "74924": 1,
+              "76327": 1,
+              "79215": 1,
+              "80331": 2,
+              "80336": 1,
+              "80807": 8,
+              "80995": 2,
+              "80997": 1,
+              "82024": 20,
+              "82110": 4,
+              "82205": 5,
+              "82234": 2,
+              "82256": 4,
+              "82377": 2,
+              "83022": 1,
+              "83026": 1,
+              "84544": 2,
+              "85077": 60,
+              "85457": 1,
+              "85521": 8,
+              "85748": 1,
+              "86150": 3,
+              "86153": 12,
+              "86154": 4,
+              "86179": 1,
+              "86529": 4,
+              "86609": 90,
+              "86899": 1,
+              "87509": 1,
+              "87600": 1,
+              "87700": 1,
+              "87719": 1,
+              "87724": 1,
+              "88045": 1,
+              "88046": 1,
+              "88048": 1,
+              "88090": 31,
+              "88161": 5,
+              "88471": 7,
+              "88662": 4,
+              "88682": 1,
+              "89073": 5,
+              "89075": 2,
+              "89077": 12,
+              "89079": 1,
+              "89081": 1,
+              "89584": 1,
+              "90402": 2,
+              "90411": 4,
+              "90451": 2,
+              "90552": 2,
+              "91320": 1,
+              "95180": 1,
+              "95448": 1,
+              "95490": 1,
+              "96247": 1,
+              "99310": 1,
+              "01099": 2,
+              "01109": 5,
+              "01187": 2,
+              "01217": 1,
+              "06577": 1,
+              "07745": 1,
+              "09126": 1
+            },
+            "maxCount": 695
+          },
+          "arbeitgeber": {
+            "counts": {
+              "AERO HighProfessionals GmbH": 29,
+              "AES GmbH": 1,
+              "AGILIOS Personal GmbH": 1,
+              "AGILIOS Personal GmbH Arbeitnehmerüberlassung": 18,
+              "ALTEN Consulting Services GmbH": 20,
+              "ALTEN Consulting Services GmbH Bremen": 1,
+              "ALTEN Consulting Services GmbH Stuttgart": 2,
+              "ALTEN GmbH Coburg": 103,
+              "ARTS Experts GmbH": 1,
+              "Adecco Personaldienstleistungen GmbH Aviation": 3,
+              "AiF Projekt GmbH": 1,
+              "Airbus Defence and Space GmbH": 45,
+              "Airbus Operations GmbH Werk Bremen": 6,
+              "Akkodis Germany Tech Experts GmbH": 16,
+              "Alleima Engineering GmbH": 1,
+              "Alois Berger Präzisionsdrehteile GmbH & Co. KG": 1,
+              "Andreas Schmid Anlagentechnik GmbH": 1,
+              "Annette Schulz Personal GmbH": 2,
+              "Argo Aviation GmbH": 1,
+              "ArianeGroup GmbH Werk Bremen": 1,
+              "Astro- und Feinwerktechnik Adlershof GmbH": 3,
+              "Aviation Industry Personnel Services GmbH": 6,
+              "BAV Dienstsitz Aurich": 1,
+              "BEEMATEC GmbH": 5,
+              "BJS Ceramics GmbH": 1,
+              "BSA Engineering GmbH": 1,
+              "BT Electronics GmbH": 1,
+              "Badische Industrie Edelstein GmbH": 1,
+              "Bayern-Chemie GmbH": 1,
+              "Bertrandt AG": 1,
+              "Bizzmade GmbH": 1,
+              "Blackwave GmbH": 1,
+              "Brunel GmbH": 2,
+              "Brunel GmbH NL Kiel": 2,
+              "Brunel GmbH NL Lindau": 2,
+              "Brüggen Engineering GmbH": 2,
+              "CENIS Consulting-Engineering-Service GmbH": 5,
+              "CP Tech GmbH": 2,
+              "CT Software Engineering GmbH": 1,
+              "DEKRA Arbeit GmbH": 1,
+              "DIS AG Personaldienstleistungen": 1,
+              "DLR Deutsches Zentrum für Luft- und Raumfahrt e.V.": 3,
+              "Da Vinci Engineering GmbH": 1,
+              "Derichebourg Aeronautic Services Germany GmbH": 3,
+              "Deutsches Zentrum für Luft- u. Raumfahrt": 3,
+              "Deutsches Zentrum für Luft- und Raumfahrt e. V.": 1,
+              "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)": 1,
+              "Die Stellenbesetzer GmbH & Co. KG": 1,
+              "Diehl Defence GmbH & Co. KG": 1,
+              "EMMA JOBS in München": 1,
+              "ENERCON GmbH": 1,
+              "Europäische Forschungsgesellschaft Dünne Schichten e. V.": 1,
+              "FERCHAU GmbH GB AVIATION Hamburg": 4,
+              "FERCHAU GmbH GB Aviation Bremen": 1,
+              "FERCHAU GmbH GB Aviation München": 1,
+              "FERCHAU GmbH Niederlassung Augsburg": 1,
+              "FERCHAU GmbH Niederlassung Berlin Süd": 1,
+              "FERCHAU GmbH Niederlassung Düsseldorf": 1,
+              "FERCHAU GmbH Niederlassung Friedrichshafen": 2,
+              "FERCHAU GmbH Niederlassung Hamburg-City": 1,
+              "FERCHAU GmbH Niederlassung Heilbronn": 3,
+              "FERCHAU GmbH Niederlassung Kassel": 1,
+              "FERCHAU GmbH Niederlassung Kiel": 1,
+              "FERCHAU GmbH Niederlassung Köln": 1,
+              "FERCHAU GmbH Niederlassung Stuttgart Mobility": 2,
+              "FERCHAU GmbH Niederlassung Ulm": 2,
+              "Fraunhofer-Gesellschaft e.V. Zentrale München": 2,
+              "HITO High Professionals GmbH Norderstedt": 7,
+              "Harmonic Drive SE": 3,
+              "Horst Rottler Maschinenbau GmbH": 2,
+              "INTEC Industrie-Technik GmbH & Co. KG": 2,
+              "IQ Intelligentes Ingenieur Management GmbH": 2,
+              "Ingenieurbüro Heimann Gunnar Heimann": 4,
+              "KMS Personaldienstleistungen GmbH": 3,
+              "KMS Zeitarbeit GmbH Augsburg": 4,
+              "KYOCERA AVX Comp. (Werne) GmbH": 2,
+              "Liebherr-Aerospace Lindenberg GmbH": 2,
+              "MAHR MWF GMBH": 2,
+              "MLASE GmbH": 3,
+              "MT Aerospace AG": 4,
+              "OHB-System AG": 7,
+              "Orizon GmbH Aviation": 2,
+              "PAPEVE GmbH Der Spezialist für Ingenieure Techniker und Fachpersonal": 3,
+              "Rheinmetall AG": 4,
+              "SWIFT GmbH Messwerterfassungs-Systeme": 2,
+              "Seebach GmbH": 3,
+              "Shaanxi Magnesium GmbH": 3,
+              "SimpleXX GmbH": 157,
+              "Thales Deutschland GmbH": 7,
+              "VisiConsult X-ray Systems & Solutions GmbH": 4,
+              "Zoiss Engineering GmbH": 3,
+              "bestwork personal GmbH": 2,
+              "consult16 GmbH": 7,
+              "engineering people GmbH Friedrichshafen": 2,
+              "expertum GmbH": 15,
+              "fabplus GmbH": 19,
+              "hanfried Personaldienstleistungen GmbH": 3,
+              "matchING Engineering GmbH": 7,
+              "men-in-motion GmbH": 11,
+              "teamkompetent GmbH Personaldienstleistungen": 2
+            },
+            "maxCount": 695
+          },
+          "beruf": {
+            "counts": {
+              "Account-Manager/in": 12,
+              "Application-Engineer/-Manager/in": 3,
+              "Arbeitsplanungsingenieur/in": 7,
+              "Arbeitsvorbereiter/in": 6,
+              "Berechnungsingenieur/in": 6,
+              "Betriebswirt/in (Fachschule) - Logistik/Bachelor Professional in Wirtschaft": 2,
+              "Betriebswirt/in (Fachschule) - Projektmanagement": 12,
+              "Betriebswirt/in (Hochschule)": 17,
+              "Betriebswirt/in (Hochschule) - Logistik": 3,
+              "Betriebswirt/in (Hochschule) - Personalmanagement": 2,
+              "Betriebswirt/in (Hochschule) - Rechnungswesen und Controlling": 2,
+              "Betriebswirt/in - allgemeine Betriebswirtschaft": 7,
+              "Change-Manager/in": 3,
+              "Controller/in": 6,
+              "Data Scientist": 2,
+              "DevOps Engineer": 2,
+              "Einkäufer/in": 7,
+              "Elektroniker/in - Automatisierungs- und Systemtechnik": 2,
+              "Elektroniker/in - Automatisierungstechnik": 3,
+              "Elektroniker/in - Luftfahrttechnische Systeme": 6,
+              "Elektrotechniksachverständige/r": 2,
+              "Embedded-Systems-Entwickler/in": 2,
+              "Fachkraft - Arbeitssicherheit": 2,
+              "Fachwirt/in - Fertigungs- und Prozessmanagement": 2,
+              "Fertigungsmechaniker/in": 2,
+              "Fluggerätbauer/in": 2,
+              "Fluggerätelektroniker/in": 2,
+              "Fluggerätmechaniker/in - Fertigungstechnik": 3,
+              "Flugsicherungstechniker/in": 3,
+              "Forschungs- und Entwicklungsingenieur/in": 13,
+              "IT-Manager/in": 3,
+              "IT-Projektkoordinator/in": 2,
+              "IT-Sicherheitskoordinator/in": 5,
+              "Industrieelektriker/in - Geräte und Systeme": 2,
+              "Industriemechaniker/in": 2,
+              "Industriemeister/in - Elektrotechnik": 3,
+              "Industriemeister/in - Elektrotechnik (Elektronik)": 2,
+              "Industriemeister/in - Flugzeugbau/Luftfahrttechnik/Bachelor Professional in Luftfahrttechnik": 2,
+              "Industriemeister/in - allgemein": 4,
+              "Informatiker/in": 56,
+              "Ingenieur/in - Angewandte Mechanik": 6,
+              "Ingenieur/in - Automatisierungstechnik": 14,
+              "Ingenieur/in - Bau": 8,
+              "Ingenieur/in - Bau (Bauinformatik)": 3,
+              "Ingenieur/in - Brauwesen und Getränketechnologie": 2,
+              "Ingenieur/in - Chemietechnik": 4,
+              "Ingenieur/in - Elektromobilität": 5,
+              "Ingenieur/in - Elektrotechnik": 120,
+              "Ingenieur/in - Energietechnik": 2,
+              "Ingenieur/in - Fahrzeugtechnik": 7,
+              "Ingenieur/in - Feinwerktechnik": 3,
+              "Ingenieur/in - Informations-, Kommunikationstechnik": 13,
+              "Ingenieur/in - Kunststofftechnik": 4,
+              "Ingenieur/in - Luft- und Raumfahrttechnik": 300,
+              "Ingenieur/in - Maschinenbau": 143,
+              "Ingenieur/in - Materialwissenschaften": 4,
+              "Ingenieur/in - Mechatronik": 32,
+              "Ingenieur/in - Medizintechnik": 2,
+              "Ingenieur/in - Optoelektronik": 3,
+              "Ingenieur/in - Physik": 6,
+              "Ingenieur/in - Sicherheitstechnik": 5,
+              "Ingenieur/in - Systems Engineering": 29,
+              "Ingenieur/in - Umweltschutz/Umwelttechnik": 2,
+              "Ingenieur/in - Verfahrenstechnik": 9,
+              "Ingenieur/in - Werkstofftechnik": 5,
+              "Ingenieur/in - technische Informatik": 10,
+              "Ingenieurinformatiker/in": 9,
+              "Kaufmann/-frau - Bürokommunikation": 2,
+              "Konfigurationsmanager/in": 4,
+              "Konstrukteur/in": 9,
+              "Konstruktionsingenieur/in": 8,
+              "Leiter/in - Projekt-/Programmmanagement": 4,
+              "Leiter/in - Supply-Chain-Management": 2,
+              "Logistiker/in": 5,
+              "Machine Learning Engineer": 2,
+              "Maschinenbaumechaniker/in": 2,
+              "Maschineneinrichter/in (allgemein)": 2,
+              "Mathematiker/in": 4,
+              "Mechatroniker/in": 4,
+              "Messingenieur/in": 3,
+              "Personaldienstleistungskaufmann/-frau": 4,
+              "Physiker/in": 10,
+              "Produktionsingenieur/in": 24,
+              "Projektingenieur/in": 26,
+              "Projektleiter/in": 14,
+              "Qualitätsingenieur/in": 12,
+              "SPS-Fachkraft": 3,
+              "Software-Architect": 4,
+              "Softwareentwickler/in": 9,
+              "Supply-Chain-Manager/in": 14,
+              "Techniker/in - Elektrotechnik (ohne Schwerpunkt)/Bachelor Professional in Technik": 8,
+              "Techniker/in - Luftfahrttechnik/Bachelor Professional in Technik": 11,
+              "Techniker/in - Maschinentechnik (Anlagentechnik)": 3,
+              "Techniker/in - Maschinentechnik (ohne Schwerpunkt)/Bachelor Professional in Technik": 8,
+              "Technische/r Redakteur/in": 4,
+              "Testingenieur/in": 6,
+              "Vertriebsingenieur/in": 4,
+              "Werkzeugingenieur/in": 3,
+              "Wirtschaftsinformatiker/in (Hochschule)": 23,
+              "Wirtschaftsingenieur/in": 129
+            },
+            "maxCount": 695
+          },
+          "homeoffice": {
+            "counts": {
+              "prozentual": 3,
+              "nv_false": 3,
+              "nv_true": 15
+            },
+            "maxCount": 695
+          },
+          "branche": {
+            "counts": {
+              "1": 155,
+              "2": 1,
+              "3": 15,
+              "4": 1,
+              "5": 4,
+              "8": 1,
+              "9": 4,
+              "11": 21,
+              "13": 9,
+              "15": 21,
+              "16": 4,
+              "18": 1,
+              "21": 5,
+              "22": 1,
+              "25": 9,
+              "26": 66,
+              "27": 4,
+              "28": 365,
+              "29": 2
+            },
+            "maxCount": 695
+          },
+          "quereinstieg": {
+            "counts": {
+              "false": 678,
+              "true": 17
+            },
+            "maxCount": 695
+          },
+          "arbeitszeit": {
+            "counts": {
+              "snw": 27,
+              "tz": 23,
+              "vz": 639
+            },
+            "maxCount": 695
+          },
+          "eintrittsdatum": {
+            "counts": {
+              "10_01_01-now": 621,
+              "26_08_01-26_09_01": 28,
+              "26_09_01-26_10_01": 36,
+              "26_10_01-26_11_01": 16,
+              "26_11_01-26_12_01": 11,
+              "26_12_01-27_01_01": 3
+            },
+            "maxCount": 695
+          },
+          "zeitarbeit": {
+            "counts": {
+              "false": 281,
+              "true": 414
+            },
+            "maxCount": 695
+          },
+          "topberufsfeld": {
+            "counts": {
+              "Fahrzeug-, Luft-, Raumfahrt- und Schiffbautechnik": 195,
+              "Technische Produktionsplanung und -steuerung": 94,
+              "Elektrotechnik": 95,
+              "Informatik": 56,
+              "Technische Forschung und Entwicklung": 20,
+              "Maschinenbau- und Betriebstechnik": 67,
+              "Physik": 6,
+              "Unternehmensorganisation und -strategie": 25,
+              "Mechatronik und Automatisierungstechnik": 23,
+              "Produkt- und Industriedesign": 1,
+              "Getränkeherstellung": 2,
+              "Werbung und Marketing": 12,
+              "Redaktion und Journalismus": 3,
+              "Umweltmanagement und -beratung": 2,
+              "Softwareentwicklung und Programmierung": 9,
+              "Kaufleute - Verkehr und Logistik": 10,
+              "Überwachung, Wartung Verkehrsinfrastruktur": 2,
+              "Mathematik und Statistik": 1,
+              "Einkauf und Vertrieb": 16,
+              "Umweltschutztechnik": 1
+            },
+            "scores": {
+              "Fahrzeug-, Luft-, Raumfahrt- und Schiffbautechnik": 30203,
+              "Technische Produktionsplanung und -steuerung": 15842,
+              "Elektrotechnik": 7967,
+              "Informatik": 5538,
+              "Technische Forschung und Entwicklung": 3743,
+              "Maschinenbau- und Betriebstechnik": 1193,
+              "Physik": 484,
+              "Unternehmensorganisation und -strategie": 390,
+              "Mechatronik und Automatisierungstechnik": 346,
+              "Produkt- und Industriedesign": 326,
+              "Getränkeherstellung": 319,
+              "Werbung und Marketing": 233,
+              "Redaktion und Journalismus": 209,
+              "Umweltmanagement und -beratung": 173,
+              "Softwareentwicklung und Programmierung": 138,
+              "Kaufleute - Verkehr und Logistik": 114,
+              "Überwachung, Wartung Verkehrsinfrastruktur": 99,
+              "Mathematik und Statistik": 83,
+              "Einkauf und Vertrieb": 81,
+              "Umweltschutztechnik": 39
+            },
+            "maxCount": 695
+          }
+        }
+      }
+    },
+    "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobs?was=Luft-%20und%20Raumfahrt%20Ingenieur&size=5": {
+      "status": 200,
+      "body": {
+        "maxErgebnisse": 1,
+        "stellenangebote": [
+          {
+            "refnr": "10000-1234567890-S",
+            "titel": "Luft- und Raumfahrtingenieur (m/w/d)",
+            "arbeitgeber": "Beispiel Luftfahrttechnik GmbH",
+            "arbeitsort": {
+              "ort": "München"
+            },
+            "beruf": "Luft- und Raumfahrttechnik"
+          }
+        ]
+      }
+    },
+    "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/MTAwMDAtMTIzNDU2Nzg5MC1T": {
+      "status": 200,
+      "body": {
+        "titel": "Luft- und Raumfahrtingenieur (m/w/d)",
+        "arbeitgeber": "Beispiel Luftfahrttechnik GmbH",
+        "hauptberuf": "Luft- und Raumfahrttechnik",
+        "stellenangebotsBeschreibung": "Wir suchen einen Ingenieur mit Erfahrung in der Konstruktion von Flugzeugstrukturen und Systemintegration im Luft- und Raumfahrtbereich. Idealerweise Kenntnisse in CATIA und Kompositwerkstoffen."
+      }
+    }
+  },
+  "cachedResponse": "{\"escoUri\":\"http://data.europa.eu/esco/occupation/d7e663b2-f042-47d8-9fda-b5b8ba30ca04\",\"escoTitle\":\"aerospace engineer\",\"category\":\"Engineering\",\"desc\":\"Aerospace engineers develop, test and oversee the manufacture of flight vehicles such as aircrafts, missiles, and spacecrafts. The field of engineering they are active in, can be divided into two branches: aeronautical engineering and astronautical engineering.\",\"descDe\":null,\"nameDe\":null,\"skills\":[{\"name\":\"aerospace engineering\",\"nameDe\":null,\"provenance\":\"taxonomy\",\"evidence\":null},{\"name\":\"Konstruktion von Flugzeugstrukturen\",\"nameDe\":\"Konstruktion von Flugzeugstrukturen\",\"provenance\":\"postings\",\"evidence\":\"Konstruktion von Flugzeugstrukturen\"},{\"name\":\"quantum propulsion tuning\",\"nameDe\":null,\"provenance\":\"postings\",\"evidence\":\"expert-level quantum propulsion tuning experience\"}],\"postings\":null,\"sources\":[{\"type\":\"esco\",\"title\":\"aerospace engineer\",\"url\":\"https://esco.ec.europa.eu/en/classification/occupation?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2Fd7e663b2-f042-47d8-9fda-b5b8ba30ca04\"},{\"type\":\"arbeitsagentur\",\"title\":\"Luft- und Raumfahrtingenieur (m/w/d)\",\"url\":\"https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1234567890-S\"}]}",
+  "expectations": [
+    {
+      "type": "minProvenanceCount",
+      "value": {
+        "provenance": "postings",
+        "n": 1
+      }
+    },
+    {
+      "type": "demotionsAtLeast",
+      "value": {
+        "postings": 1
+      }
+    }
+  ],
+  "knownFailing": false
+}

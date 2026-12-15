@@ -1,0 +1,71 @@
+{
+  "id": "tud-15-preexisting-block-served",
+  "description": "SP/SE track, real live-catalogue compulsory set (incl. the AE4870A(Q3)->AE4870B(Q2) immovable prereq pair and zero PPD credits yet, a pre-existing ppd_low blocking gap this round's candidate pool cannot close). Regression for the 2026-08-07/2026-09-07 tudelft incidents: a valid, unrelated suggestion must still be served (suggestionOk) even though the plan as a whole stays blocking-incomplete — see api/_lib/agentHandler.js's repairEmptyIncomplete/repairDefective split. Note: prereq ordering itself is advisory-only in runValidation/verifySuggestions (never `blocking`), so it is NOT what makes this plan incomplete here — ppd_low is the genuine blocking finding, kept unresolvable this round by omitting any ppd-category course from allCourses.",
+  "tenant": "tudelft",
+  "tenantId": null,
+  "plan": [
+    { "course": { "code": "AE4202", "name": "CFD for Aerospace Engineers", "ec": 3, "quarters": [1], "span": 1, "type": "core", "category": null, "prereqs": [], "tags": [], "tracks": ["AWE", "FPP", "SP"] }, "assignedQ": 1, "displayType": "core", "compulsory": true },
+    { "course": { "code": "AE4302", "name": "Avionics and Operations", "ec": 3, "quarters": [1], "span": 1, "type": "core", "category": null, "prereqs": [], "tags": [], "tracks": ["CO", "SP"] }, "assignedQ": 1, "displayType": "core", "compulsory": true },
+    { "course": { "code": "AE4870A", "name": "Rocket Motion", "ec": 3, "quarters": [3], "span": 1, "type": "profile", "category": null, "prereqs": [], "tags": [], "tracks": ["ASM", "SP"], "profiles": ["SFS", "SE", "SF"] }, "assignedQ": 3, "displayType": "profile", "compulsory": true },
+    { "course": { "code": "AE4870B", "name": "Re-Entry Systems", "ec": 3, "quarters": [2], "span": 1, "type": "profile", "category": null, "prereqs": ["AE4870A"], "tags": [], "tracks": ["ASM", "SP"], "profiles": ["SFS", "SE", "SF"] }, "assignedQ": 2, "displayType": "profile", "compulsory": true },
+    { "course": { "code": "AE4874-I", "name": "Fundamentals of Astrodynamics", "ec": 4, "quarters": [1], "span": 1, "type": "core", "category": null, "prereqs": [], "tags": [], "tracks": ["SP"] }, "assignedQ": 1, "displayType": "core", "compulsory": true },
+    { "course": { "code": "AE4890-11", "name": "Planetary Exploration", "ec": 4, "quarters": [1], "span": 1, "type": "core", "category": null, "prereqs": [], "tags": [], "tracks": ["SP"] }, "assignedQ": 1, "displayType": "core", "compulsory": true },
+    { "course": { "code": "AE4896", "name": "Space Instrumentation", "ec": 4, "quarters": [1], "span": 1, "type": "core", "category": null, "prereqs": [], "tags": [], "tracks": ["SP"] }, "assignedQ": 1, "displayType": "core", "compulsory": true },
+    { "course": { "code": "AE4ASM003", "name": "Linear Modelling (incl. F.E.M)", "ec": 3, "quarters": [1], "span": 1, "type": "core", "category": null, "prereqs": [], "tags": [], "tracks": ["ASM", "SP"] }, "assignedQ": 1, "displayType": "core", "compulsory": true },
+    { "course": { "code": "AE4S12-23", "name": "Space Systems Engineering", "ec": 4, "quarters": [1], "span": 1, "type": "core", "category": null, "prereqs": [], "tags": [], "tracks": ["SP"] }, "assignedQ": 1, "displayType": "core", "compulsory": true },
+    { "course": { "code": "WM0324LR", "name": "Ethics and Engineering for AE", "ec": 3, "quarters": [2, 3], "span": 1, "type": "core", "category": null, "prereqs": [], "tags": [], "tracks": ["ASM", "AWE", "CO", "FPP", "SP"] }, "assignedQ": 2, "displayType": "core", "compulsory": true }
+  ],
+  "rulesConfig": {
+    "minTotalEC": 60,
+    "maxTotalEC": 65,
+    "ppdMin": 4,
+    "ppdMax": 12,
+    "quarterLabel": "Q"
+  },
+  "allCourses": [
+    { "code": "AE4202", "name": "CFD for Aerospace Engineers", "ec": 3, "quarters": [1], "span": 1, "type": "core", "category": null, "prereqs": [], "tags": [], "tracks": ["AWE", "FPP", "SP"] },
+    { "code": "AE4302", "name": "Avionics and Operations", "ec": 3, "quarters": [1], "span": 1, "type": "core", "category": null, "prereqs": [], "tags": [], "tracks": ["CO", "SP"] },
+    { "code": "AE4870A", "name": "Rocket Motion", "ec": 3, "quarters": [3], "span": 1, "type": "profile", "category": null, "prereqs": [], "tags": [], "tracks": ["ASM", "SP"], "profiles": ["SFS", "SE", "SF"] },
+    { "code": "AE4870B", "name": "Re-Entry Systems", "ec": 3, "quarters": [2], "span": 1, "type": "profile", "category": null, "prereqs": ["AE4870A"], "tags": [], "tracks": ["ASM", "SP"], "profiles": ["SFS", "SE", "SF"] },
+    { "code": "AE4874-I", "name": "Fundamentals of Astrodynamics", "ec": 4, "quarters": [1], "span": 1, "type": "core", "category": null, "prereqs": [], "tags": [], "tracks": ["SP"] },
+    { "code": "AE4890-11", "name": "Planetary Exploration", "ec": 4, "quarters": [1], "span": 1, "type": "core", "category": null, "prereqs": [], "tags": [], "tracks": ["SP"] },
+    { "code": "AE4896", "name": "Space Instrumentation", "ec": 4, "quarters": [1], "span": 1, "type": "core", "category": null, "prereqs": [], "tags": [], "tracks": ["SP"] },
+    { "code": "AE4ASM003", "name": "Linear Modelling (incl. F.E.M)", "ec": 3, "quarters": [1], "span": 1, "type": "core", "category": null, "prereqs": [], "tags": [], "tracks": ["ASM", "SP"] },
+    { "code": "AE4S12-23", "name": "Space Systems Engineering", "ec": 4, "quarters": [1], "span": 1, "type": "core", "category": null, "prereqs": [], "tags": [], "tracks": ["SP"] },
+    { "code": "WM0324LR", "name": "Ethics and Engineering for AE", "ec": 3, "quarters": [2, 3], "span": 1, "type": "core", "category": null, "prereqs": [], "tags": [], "tracks": ["ASM", "AWE", "CO", "FPP", "SP"] },
+    {
+      "code": "AE1109",
+      "name": "Autonomous Systems",
+      "ec": 5,
+      "quarters": [3],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": ["ML", "controls"]
+    }
+  ],
+  "intent": {
+    "trackCode": "SP",
+    "profileCode": "SE",
+    "interests": "autonomous systems, controls",
+    "ambitions": "",
+    "skills": "",
+    "trackName": "Space Engineering",
+    "profileName": "Space Engineering"
+  },
+  "track": "SP",
+  "profile": "SE",
+  "promptOpts": {
+    "tenantName": "TU Delft",
+    "trackName": "Space Engineering",
+    "profileName": "Space Engineering"
+  },
+  "cachedResponse": "{\"reasoning\":\"AE1109 matches the autonomous systems/controls interest and fits Q3, which still has headroom (Q1 is already packed with compulsory courses). Note: your plan still needs PPD credits, which aren't among the electives available right now.\",\"courses\":[{\"code\":\"AE1109\",\"reason\":\"Matches autonomous systems/controls interest, fits Q3\"}],\"remove\":[]}",
+  "expectations": [
+    { "type": "suggestionUsable" },
+    { "type": "mustIncludeCode", "value": "AE1109" },
+    { "type": "noUnknownCodes" },
+    { "type": "maxEC", "value": 65 }
+  ]
+}

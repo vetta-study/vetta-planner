@@ -1,0 +1,74 @@
+{
+  "serverRulesConfig": {
+    "y1Only": false,
+    "maxTotalEC": 120,
+    "minTotalEC": 120,
+    "quarterLabel": "Sem",
+    "maxTotalECHard": 124,
+    "categoryMinimums": [
+      {
+        "min": 60,
+        "label": "Master's modules",
+        "category": "mastermodule"
+      },
+      {
+        "min": 9,
+        "label": "Supplementary modules",
+        "category": "ergaenzungen"
+      },
+      {
+        "min": 8,
+        "label": "Lab courses",
+        "category": "hochschulpraktika"
+      },
+      {
+        "max": 11,
+        "min": 11,
+        "label": "Research practice",
+        "category": "forschungspraxis"
+      },
+      {
+        "min": 2,
+        "label": "Key skills",
+        "category": "schluesselkompetenzen"
+      }
+    ],
+    "quarterOverloadEC": 35,
+    "quarterUnderloadEC": 25
+  },
+  "atRiskRules": {
+    "minTotalEC": 120,
+    "maxTotalEC": 124
+  },
+  "termLabels": [
+    "WS (Sem 1)",
+    "SS (Sem 2)",
+    "WS (Sem 3)",
+    "SS (Sem 4)"
+  ],
+  "quarterLabel": "Sem",
+  "categoryLabels": {
+    "mastermodule": "Master's modules",
+    "ergaenzungen": "Supplementary modules",
+    "hochschulpraktika": "Lab courses",
+    "forschungspraxis": "Research practice",
+    "schluesselkompetenzen": "Key skills",
+    "thesis": "Thesis"
+  },
+  "categoryColors": {
+    "mastermodule": "#00A6D6",
+    "ergaenzungen": "#6C3FA0",
+    "hochschulpraktika": "#B45309",
+    "forschungspraxis": "#5B21B6",
+    "schluesselkompetenzen": "#0D7377",
+    "thesis": "#92400E"
+  },
+  "categoryPillLabels": {
+    "mastermodule": "Master's modules",
+    "ergaenzungen": "Supplementary modules",
+    "hochschulpraktika": "Lab courses",
+    "forschungspraxis": "Research practice",
+    "schluesselkompetenzen": "Key skills",
+    "thesis": "Thesis"
+  }
+}

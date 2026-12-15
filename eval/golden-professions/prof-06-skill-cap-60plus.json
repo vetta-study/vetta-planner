@@ -1,0 +1,2890 @@
+{
+  "id": "prof-06-skill-cap-60plus",
+  "description": "TU Delft, 'registered nurse', en. Broad occupation whose ESCO record lists 60+ combined essential+optional skills -- the exact v0.13.0.0 regression (bump-1->2 retry commit ce3030f) this suite exists to catch: an uncapped skills array can exceed the 4096-token final-turn budget and fail to parse. Pins that maxSkills stays <=20 even when the taxonomy offers far more.",
+  "profession": "registered nurse",
+  "tenant": "tudelft",
+  "locale": "en",
+  "fixtures": {
+    "https://ec.europa.eu/esco/api/search?language=en&limit=5&text=registered%20nurse&type=occupation": {
+      "status": 200,
+      "body": {
+        "total": 42,
+        "offset": 0,
+        "limit": 5,
+        "text": "registered nurse",
+        "language": "en",
+        "type": [
+          "occupation"
+        ],
+        "isInScheme": null,
+        "facet": null,
+        "_links": {
+          "self": {
+            "href": "https://ec.europa.eu/esco/api/search?text=registered%20nurse&type=occupation&limit=5&offset=0&full=false&viewObsolete=false&language=en"
+          },
+          "next": {
+            "href": "https://ec.europa.eu/esco/api/search?text=registered%20nurse&type=occupation&limit=5&offset=1&full=false&viewObsolete=false&language=en"
+          }
+        },
+        "_embedded": {
+          "results": [
+            {
+              "className": "Occupation",
+              "classId": "http://data.europa.eu/esco/model#Occupation",
+              "uri": "http://data.europa.eu/esco/occupation/d38c2107-98f2-47b7-8bb4-f69750d51082",
+              "searchHit": "Healthcare assistants work together in a team with registered nurses within the occupational fields of nursing, care and maintenance of people of all age-groups in all diverse acute care settings as well as in primary care environments.",
+              "title": "healthcare assistant",
+              "preferredLabel": {
+                "de": "Pflegehelfer/Pflegehelferin",
+                "no": "hjelpepleier",
+                "fi": "lähihoitaja",
+                "en-us": "healthcare assistant",
+                "pt": "Assistente de cuidados de saúde",
+                "bg": "санитар/санитарка",
+                "lt": "slaugytojo padėjėjas",
+                "hr": "djelatnik/djelatnica za zdravstvenu i socijalnu skrb u ustanovama",
+                "lv": "sanitārs",
+                "fr": "aide-soignant en institution/aide-soignante en institution",
+                "hu": "ápolási asszisztens",
+                "sk": "asistent/asistentka zdravotnej starostlivosti",
+                "sl": "bolničar/bolničarka",
+                "ga": "cúntóir cúraim sláinte",
+                "sv": "undersköterska, vård- och specialavdelning och mottagning",
+                "el": "βοηθός νοσηλευτής/βοηθός νοσηλεύτρια",
+                "mt": "assistent tal-kura tas-saħħa/assistenta tal-kura tas-saħħa",
+                "en": "healthcare assistant",
+                "is": "aðstoðarmaður í heilsugæslu",
+                "it": "operatore socio-sanitario/operatrice socio-sanitaria",
+                "es": "técnico de atención sociosanitaria/técnica de atención sociosanitaria",
+                "et": "hooldaja tervishoiuasutustes",
+                "cs": "asistent zdravotní péče/asistentka zdravotní péče",
+                "ar": "مساعد العناية الصحية / مساعدة العناية الصحية",
+                "pl": "opiekun medyczny",
+                "da": "social- og sundhedsassistent",
+                "ro": "infirmier/infirmieră",
+                "nl": "zorghulp"
+              },
+              "isTopConceptInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations"
+              ],
+              "code": "5321.1",
+              "isInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations",
+                "http://data.europa.eu/esco/concept-scheme/occupations"
+              ],
+              "broaderIscoGroup": [
+                "http://data.europa.eu/esco/isco/C5321"
+              ],
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/d38c2107-98f2-47b7-8bb4-f69750d51082&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/d38c2107-98f2-47b7-8bb4-f69750d51082",
+                  "title": "healthcare assistant"
+                }
+              }
+            },
+            {
+              "className": "Occupation",
+              "classId": "http://data.europa.eu/esco/model#Occupation",
+              "uri": "http://data.europa.eu/esco/occupation/8d3e8aaa-791b-4c75-a465-f3f827028f50",
+              "searchHit": "healthcare nurse",
+              "title": "nurse responsible for general care",
+              "preferredLabel": {
+                "de": "Krankenpfleger Allgemeine Krankenpflege/Krankenschwester Allgemeine Krankenpflege",
+                "no": "sykepleier",
+                "fi": "sairaanhoitaja",
+                "en-us": "nurse responsible for general care",
+                "pt": "Enfermeiro de cuidados gerais/Enfermeira de cuidados gerais",
+                "bg": "медицинска сестра с общ профил",
+                "lt": "bendrosios praktikos slaugytojas",
+                "hr": "medicinski tehničar / medicinska sestra opće njege",
+                "lv": "vispārējās aprūpes māsa",
+                "fr": "infirmier de soins généraux/infirmière de soins généraux",
+                "hu": "betegápoló",
+                "sk": "zdravotný brat zodpovedný za všeobecnú starostlivosť/sestra zodpovedná za všeobecnú starostlivosť",
+                "sl": "medicinska sestra/zdravstveni tehnik za splošno zdravstveno nego",
+                "ga": "altra cúraim ginearálta",
+                "sv": "sjuksköterska, grundutbildad",
+                "el": "νοσηλευτής γενικής περίθαλψης/νοσηλεύτρια γενικής περίθαλψης",
+                "mt": "infermier responsabbli mill-kura ġenerali/infermiera responsabbli mill-kura ġenerali",
+                "en": "nurse responsible for general care",
+                "is": "hjúkrunarfræðingur sem sér um almenna hjúkrun",
+                "it": "infermiere generalista/infermiera generalista",
+                "es": "enfermero responsable de cuidados generales/enfermera responsable de cuidados generales",
+                "et": "õde",
+                "cs": "všeobecná sestra",
+                "ar": "ممرض مسؤول عن الرعاية العامة / ممرضة مسؤولة عن الرعاية العامة",
+                "pl": "pielęgniarz/pielęgniarka praktyki ogólnej",
+                "da": "sygeplejerske",
+                "ro": "asistent medical generalist/asistentă medicală generalistă",
+                "nl": "algemeen verpleegkundige"
+              },
+              "isTopConceptInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations"
+              ],
+              "code": "2221.2",
+              "isInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations",
+                "http://data.europa.eu/esco/concept-scheme/occupations"
+              ],
+              "broaderIscoGroup": [
+                "http://data.europa.eu/esco/isco/C2221"
+              ],
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/8d3e8aaa-791b-4c75-a465-f3f827028f50&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/8d3e8aaa-791b-4c75-a465-f3f827028f50",
+                  "title": "nurse responsible for general care"
+                }
+              }
+            },
+            {
+              "className": "Occupation",
+              "classId": "http://data.europa.eu/esco/model#Occupation",
+              "uri": "http://data.europa.eu/esco/occupation/18e14e61-495b-44cc-a7c6-df4c625934ba",
+              "searchHit": "vascular nurse",
+              "title": "specialist nurse",
+              "preferredLabel": {
+                "de": "Fachkrankenpfleger/Fachkrankenschwester",
+                "no": "spesialsykepleier",
+                "fi": "erikoissairaanhoitaja",
+                "en-us": "specialist nurse",
+                "pt": "Enfermeiro especialista/Enfermeira especialista",
+                "bg": "специализирана медицинска сестра",
+                "lt": "slaugytojas specialistas",
+                "hr": "medicinski tehničar specijalist / medicinska sestra specijalistica",
+                "lv": "medmāsa speciāliste",
+                "fr": "infirmier spécialiste/infirmière spécialiste",
+                "hu": "szakápoló",
+                "sk": "zdravotný brat špecialista/zdravotná sestra špecialistka",
+                "sl": "specializirani zdravstveni tehnik/specializirana medicinska sestra",
+                "ga": "altra is speisialtóir",
+                "sv": "specialistsjuksköterska",
+                "el": "ειδικευμένος νοσηλευτής/ειδικευμένη νοσηλεύτρια",
+                "mt": "infermier speċjalista/infermiera speċjalista",
+                "en": "specialist nurse",
+                "is": "sérhæfðir hjúkrunarfræðingar",
+                "it": "infermiere specialista/infermiera specialista",
+                "es": "enfermero especialista/enfermera especialista",
+                "et": "eriõde",
+                "cs": "všeobecná sestra se specializací",
+                "ar": "ممرض متخصص / ممرضة متخصصة",
+                "pl": "pielęgniarz - specjalista/pielęgniarka – specjalista",
+                "da": "specialsygeplejerske",
+                "ro": "asistent medical specializat/asistentă medicală specializată",
+                "nl": "gespecialiseerd verpleegkundige"
+              },
+              "isTopConceptInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations"
+              ],
+              "code": "2221.3",
+              "isInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations",
+                "http://data.europa.eu/esco/concept-scheme/occupations"
+              ],
+              "broaderIscoGroup": [
+                "http://data.europa.eu/esco/isco/C2221"
+              ],
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/18e14e61-495b-44cc-a7c6-df4c625934ba&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/18e14e61-495b-44cc-a7c6-df4c625934ba",
+                  "title": "specialist nurse"
+                }
+              }
+            },
+            {
+              "className": "Occupation",
+              "classId": "http://data.europa.eu/esco/model#Occupation",
+              "uri": "http://data.europa.eu/esco/occupation/87d0795a-d41f-47ee-979f-0ab7d73836e7",
+              "searchHit": "nursing assistant",
+              "title": "nurse assistant",
+              "preferredLabel": {
+                "de": "Gesundheits- und Krankenpfleger/Gesundheits- und Krankenschwester",
+                "no": "pleiemedhjelper",
+                "fi": "sairaanhoitaja, avustava hoito- ja hoivatyö",
+                "en-us": "nurse assistant",
+                "pt": "Assistente de enfermagem",
+                "bg": "помощник-медицинска сестра/помощник-медицински брат",
+                "lt": "slaugytojas asistentas",
+                "hr": "pomoćnik njegovatelja / pomoćnica njegovatelja",
+                "lv": "māsas palīgs",
+                "fr": "aide-soignant/aide-soignante",
+                "hu": "segédápoló/segédápolónő",
+                "sk": "asistent/asistentka v ošetrovateľstve",
+                "sl": "tehnik/tehnica zdravstvene nege",
+                "ga": "altra cúnta",
+                "sv": "sjuksköterska, grundutbildad",
+                "el": "βοηθός νοσοκόμου",
+                "mt": "assistent infermier/assistenta infermiera",
+                "en": "nurse assistant",
+                "is": "sjúkraliði",
+                "it": "assistente infermiere/assistente infermiera",
+                "es": "auxiliar de enfermería",
+                "et": "põetaja",
+                "cs": "pomocná sestra",
+                "ar": "مساعد ممرض / مساعدة ممرض",
+                "pl": "asystent pielęgniarski / asystentka pielęgniarska",
+                "da": "sygehjælper",
+                "ro": "soră medicală",
+                "nl": "verpleeghulp"
+              },
+              "code": "5321.1.1",
+              "isInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations",
+                "http://data.europa.eu/esco/concept-scheme/occupations"
+              ],
+              "broaderOccupation": [
+                "http://data.europa.eu/esco/occupation/d38c2107-98f2-47b7-8bb4-f69750d51082"
+              ],
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/87d0795a-d41f-47ee-979f-0ab7d73836e7&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/87d0795a-d41f-47ee-979f-0ab7d73836e7",
+                  "title": "nurse assistant"
+                }
+              }
+            },
+            {
+              "className": "Occupation",
+              "classId": "http://data.europa.eu/esco/model#Occupation",
+              "uri": "http://data.europa.eu/esco/occupation/24f1eb3a-e99c-4c38-9bda-ba2ba6bf9fa4",
+              "searchHit": "veterinary nursing specialist",
+              "title": "veterinary nurse",
+              "preferredLabel": {
+                "de": "Tierpfleger mit Schwerpunkt Forschung und Klinik/Tierpflegerin mit Schwerpunkt Forschung und Klinik",
+                "no": "veterinærsykepleier",
+                "fi": "eläinsairaanhoitaja",
+                "en-us": "veterinary nurse",
+                "pt": "Enfermeiro veterinário/Enfermeira veterinária",
+                "bg": "ветеринарна медицинска сестра",
+                "lt": "veterinarijos sanitaras",
+                "hr": "veterinarski bolničar / veterinarska bolničarka",
+                "lv": "veterinārārsta asistents",
+                "fr": "infirmier vétérinaire/infirmière vétérinaire",
+                "hu": "állatorvosi asszisztens",
+                "sk": "veterinárna sestra",
+                "sl": "bolničar/bolničarka v veterinarstvu",
+                "ga": "altra tréidliachta",
+                "sv": "djursjukskötare",
+                "el": "νοσηλευτής ζώων/νοσηλεύτρια ζώων",
+                "mt": "infermier veterinarju/infermiera veterinarja",
+                "en": "veterinary nurse",
+                "is": "dýrahjúkrunarfræðingur",
+                "it": "infermiere dello studio veterinario/infermiera dello studio veterinario",
+                "es": "asistente de atención veterinaria",
+                "et": "veterinaarõde",
+                "cs": "veterinární zdravotní bratr/veterinární zdravotní sestra",
+                "ar": "ممرض بيطري / ممرضة بيطرية",
+                "pl": "pielęgniarz weterynaryjny / pielęgniarka weterynaryjna",
+                "da": "veterinærsygeplejerske",
+                "ro": "asistent veterinar",
+                "nl": "dierenverpleegkundige"
+              },
+              "code": "3240.2.4",
+              "isInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations",
+                "http://data.europa.eu/esco/concept-scheme/occupations"
+              ],
+              "broaderOccupation": [
+                "http://data.europa.eu/esco/occupation/99ebf2c2-1811-4c77-b2e6-7008cba29ea0"
+              ],
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/24f1eb3a-e99c-4c38-9bda-ba2ba6bf9fa4&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/24f1eb3a-e99c-4c38-9bda-ba2ba6bf9fa4",
+                  "title": "veterinary nurse"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "https://ec.europa.eu/esco/api/resource/occupation?language=en&uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2F8d3e8aaa-791b-4c75-a465-f3f827028f50": {
+      "status": 200,
+      "body": {
+        "className": "Occupation",
+        "classId": "http://data.europa.eu/esco/model#Occupation",
+        "uri": "http://data.europa.eu/esco/occupation/8d3e8aaa-791b-4c75-a465-f3f827028f50",
+        "title": "nurse responsible for general care",
+        "referenceLanguage": [
+          "en"
+        ],
+        "preferredLabel": {
+          "no": "sykepleier",
+          "de": "Krankenpfleger Allgemeine Krankenpflege/Krankenschwester Allgemeine Krankenpflege",
+          "fi": "sairaanhoitaja",
+          "en-us": "nurse responsible for general care",
+          "pt": "Enfermeiro de cuidados gerais/Enfermeira de cuidados gerais",
+          "bg": "медицинска сестра с общ профил",
+          "lt": "bendrosios praktikos slaugytojas",
+          "hr": "medicinski tehničar / medicinska sestra opće njege",
+          "lv": "vispārējās aprūpes māsa",
+          "fr": "infirmier de soins généraux/infirmière de soins généraux",
+          "hu": "betegápoló",
+          "sk": "zdravotný brat zodpovedný za všeobecnú starostlivosť/sestra zodpovedná za všeobecnú starostlivosť",
+          "sl": "medicinska sestra/zdravstveni tehnik za splošno zdravstveno nego",
+          "ga": "altra cúraim ginearálta",
+          "sv": "sjuksköterska, grundutbildad",
+          "el": "νοσηλευτής γενικής περίθαλψης/νοσηλεύτρια γενικής περίθαλψης",
+          "mt": "infermier responsabbli mill-kura ġenerali/infermiera responsabbli mill-kura ġenerali",
+          "en": "nurse responsible for general care",
+          "is": "hjúkrunarfræðingur sem sér um almenna hjúkrun",
+          "it": "infermiere generalista/infermiera generalista",
+          "es": "enfermero responsable de cuidados generales/enfermera responsable de cuidados generales",
+          "et": "õde",
+          "cs": "všeobecná sestra",
+          "ar": "ممرض مسؤول عن الرعاية العامة / ممرضة مسؤولة عن الرعاية العامة",
+          "pl": "pielęgniarz/pielęgniarka praktyki ogólnej",
+          "da": "sygeplejerske",
+          "ro": "asistent medical generalist/asistentă medicală generalistă",
+          "nl": "algemeen verpleegkundige"
+        },
+        "alternativeLabel": {
+          "de": [
+            "Krankenschwester Allgemeine Krankenpflege",
+            "Krankenpfleger Allgemeine Krankenpflege"
+          ],
+          "fi": [
+            "yleissairaanhoitaja",
+            "yleissairaanhoidosta vastaava sairaanhoitaja"
+          ],
+          "pt": [
+            "Enfermeiro de cuidados gerais",
+            "Enfermeiro generalista",
+            "Enfermeira generalista",
+            "Enfermeira de cuidados gerais"
+          ],
+          "bg": [
+            "медицински брат, болнична хигиена (превенция и контрол на инфекциите)",
+            "медицински брат, обществено здравеопазване",
+            "медицински брат, специализант",
+            "медицинска сестра с общ профил",
+            "медицински брат, домашни грижи",
+            "медицинска сестра, спешна медицинска помощ",
+            "медицински брат, консултант по кърмене и здравословно и диетично хранене",
+            "медицинска сестра, специализантка",
+            "медицински брат за социални дейности",
+            "медицински брат с общ профил",
+            "медицински брат",
+            "медицински брат, психиатрични грижи",
+            "медицинска сестра, психиатрични грижи",
+            "медицински брат, анестезиология и интензивни грижи",
+            "медицински брат, спешна медицинска помощ",
+            "медицински брат, операционна и превързочна техника",
+            "медицинска сестра, обществено здравеопазване",
+            "медицинска сестра, анестезиология и интензивни грижи",
+            "медицинска сестра, операционна и превързочна техника",
+            "медицинска сестра, първични здравни грижи",
+            "медицински брат, първични здравни грижи",
+            "медицинска сестра",
+            "медицинска сестра, домашни грижи",
+            "медицинска сестра, консултантка по кърмене и здравословно и диетично хранене",
+            "медицинска сестра за социални дейности",
+            "медицинска сестра, болнична хигиена (превенция и контрол на инфекциите)"
+          ],
+          "el": [
+            "νοσηλεύτρια γενικής περίθαλψης",
+            "νοσηλευτής γενικής περίθαλψης",
+            "γενικός νοσοκόμος",
+            "γενική νοσοκόμα"
+          ],
+          "mt": [
+            "carer",
+            "infermier tal-adulti",
+            "carer tas-saħħa",
+            "infermiera tal-kura tas-saħħa",
+            "infermier ta’ persuni b’diżabbiltà relatata mat-tagħlim",
+            "infermiera tas-saħħa mentali",
+            "infermiera ta’ persuni b’diżabbiltà relatata mat-tagħlim",
+            "infermiera responsabbli għall-kura ġenerali",
+            "infermier prattikant",
+            "infermier responsabbli għall-kura ġenerali",
+            "infermiera tal-adulti",
+            "infermier tas-saħħa mentali",
+            "infermiera tas-sala operatorja",
+            "infermiera prattikanta",
+            "infermier tat-tfal",
+            "infermiera tat-tfal",
+            "infermier tal-kura tas-saħħa",
+            "infermier distrettwali",
+            "infermiera distrettwali",
+            "infermier tas-sala operatorja"
+          ],
+          "lt": [
+            "slaugytojas",
+            "psichinių ligonių slaugytojas",
+            "bendrosios praktikos slaugytoja",
+            "vaikų slaugytojas",
+            "suaugusiųjų slaugytojas"
+          ],
+          "en": [
+            "district nurse",
+            "healthcare nurse",
+            "learning disability nurse",
+            "community staff nurse",
+            "adult nurse",
+            "children's nurse",
+            "children's community nurse",
+            "practice nurse",
+            "ward sister",
+            "mental health nurse",
+            "ward nurse",
+            "healthcarer"
+          ],
+          "lv": [
+            "bērnu aprūpes māsa",
+            "bērnu māsa"
+          ],
+          "hr": [
+            "medicinska sestra opće njege",
+            "medicinska sestra praktičar",
+            "medicinski tehničar praktičar",
+            "medicinski tehničar opće njege"
+          ],
+          "it": [
+            "infermiere responsabile dell'assistenza generale",
+            "infermiere generalista",
+            "infermiera generalista",
+            "infermiera responsabile dell'assistenza generale"
+          ],
+          "fr": [
+            "infirmier en soins généraux",
+            "infirmier en soins généraux/infirmière en soins généraux",
+            "infirmière de soins généraux",
+            "infirmier de soins généraux",
+            "infirmière en soins généraux"
+          ],
+          "hu": [
+            "védőnő",
+            "beteggondozó",
+            "nővér",
+            "csecsemő- és gyermekápoló",
+            "körzeti nővér",
+            "osztályvezető nővér",
+            "gyermekápoló",
+            "osztályvezető főnővér",
+            "felnőtt szakápoló"
+          ],
+          "es": [
+            "enfermera responsable de cuidados generales",
+            "enfermero responsable de cuidados generales"
+          ],
+          "cs": [
+            "dětská sestra",
+            "zdravotní sestra"
+          ],
+          "sk": [
+            "sestra zodpovedná za všeobecnú starostlivosť",
+            "zdravotný brat zodpovedný za všeobecnú starostlivosť"
+          ],
+          "sl": [
+            "medicinska sestra za splošno zdravstveno nego",
+            "zdravstveni tehnik za splošno zdravstveno nego"
+          ],
+          "pl": [
+            "pielęgniarz praktyki ogólnej",
+            "pielęgniarka praktyki ogólnej"
+          ],
+          "da": [
+            "børnesundhedsplejerske",
+            "sundhedsplejerske"
+          ],
+          "ro": [
+            "asistentă medicală generalistă",
+            "asistent medical generalist"
+          ],
+          "nl": [
+            "verpleegkundige algemene zorg",
+            "basisverpleegkundige",
+            "verpleger algemene zorg",
+            "verpleegster algemene zorg"
+          ]
+        },
+        "preferredTerm": {
+          "de": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "Krankenpfleger Allgemeine Krankenpflege/Krankenschwester Allgemeine Krankenpflege"
+          },
+          "hu": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "betegápoló"
+          },
+          "bg": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "медицинска сестра с общ профил"
+          },
+          "pt": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "Enfermeiro de cuidados gerais/Enfermeira de cuidados gerais"
+          },
+          "fi": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "sairaanhoitaja"
+          },
+          "it": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "infermiere generalista/infermiera generalista"
+          },
+          "nl": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "algemeen verpleegkundige"
+          },
+          "ar": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "ممرض مسؤول عن الرعاية العامة / ممرضة مسؤولة عن الرعاية العامة"
+          },
+          "ga": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "altra cúraim ginearálta"
+          },
+          "pl": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "pielęgniarz/pielęgniarka praktyki ogólnej"
+          },
+          "et": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "õde"
+          },
+          "mt": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "infermier responsabbli mill-kura ġenerali/infermiera responsabbli mill-kura ġenerali"
+          },
+          "es": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "enfermero responsable de cuidados generales/enfermera responsable de cuidados generales"
+          },
+          "hr": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "medicinski tehničar / medicinska sestra opće njege"
+          },
+          "sl": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "medicinska sestra/zdravstveni tehnik za splošno zdravstveno nego"
+          },
+          "en-us": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "nurse responsible for general care"
+          },
+          "lt": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male"
+            ],
+            "label": "bendrosios praktikos slaugytojas"
+          },
+          "sv": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "sjuksköterska, grundutbildad"
+          },
+          "en": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "nurse responsible for general care"
+          },
+          "fr": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "infirmier de soins généraux/infirmière de soins généraux"
+          },
+          "is": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "hjúkrunarfræðingur sem sér um almenna hjúkrun"
+          },
+          "cs": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "všeobecná sestra"
+          },
+          "ro": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "asistent medical generalist/asistentă medicală generalistă"
+          },
+          "no": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "sykepleier"
+          },
+          "lv": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "vispārējās aprūpes māsa"
+          },
+          "el": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "νοσηλευτής γενικής περίθαλψης/νοσηλεύτρια γενικής περίθαλψης"
+          },
+          "sk": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "zdravotný brat zodpovedný za všeobecnú starostlivosť/sestra zodpovedná za všeobecnú starostlivosť"
+          },
+          "da": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "sygeplejerske"
+          }
+        },
+        "alternativeTerms": {
+          "bg": [
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "медицински брат, обществено здравеопазване"
+            },
+            {
+              "roles": [
+                "neutral",
+                "female"
+              ],
+              "label": "медицинска сестра"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "медицински брат, консултант по кърмене и здравословно и диетично хранене"
+            },
+            {
+              "roles": [
+                "neutral",
+                "female"
+              ],
+              "label": "медицинска сестра, анестезиология и интензивни грижи"
+            },
+            {
+              "roles": [
+                "neutral",
+                "female"
+              ],
+              "label": "медицинска сестра, операционна и превързочна техника"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "медицински брат"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "медицински брат, домашни грижи"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "медицински брат, спешна медицинска помощ"
+            },
+            {
+              "roles": [
+                "neutral",
+                "female"
+              ],
+              "label": "медицинска сестра, домашни грижи"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "медицински брат, специализант"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "медицински брат, операционна и превързочна техника"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "медицински брат, първични здравни грижи"
+            },
+            {
+              "roles": [
+                "neutral",
+                "female"
+              ],
+              "label": "медицинска сестра за социални дейности"
+            },
+            {
+              "roles": [
+                "neutral",
+                "female"
+              ],
+              "label": "медицинска сестра, първични здравни грижи"
+            },
+            {
+              "roles": [
+                "neutral",
+                "female"
+              ],
+              "label": "медицинска сестра, спешна медицинска помощ"
+            },
+            {
+              "roles": [
+                "neutral",
+                "female"
+              ],
+              "label": "медицинска сестра, обществено здравеопазване"
+            },
+            {
+              "roles": [
+                "neutral",
+                "female"
+              ],
+              "label": "медицинска сестра, психиатрични грижи"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "медицински брат, психиатрични грижи"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "медицински брат за социални дейности"
+            },
+            {
+              "roles": [
+                "neutral",
+                "female"
+              ],
+              "label": "медицинска сестра с общ профил"
+            },
+            {
+              "roles": [
+                "neutral",
+                "female"
+              ],
+              "label": "медицинска сестра, специализантка"
+            },
+            {
+              "roles": [
+                "neutral",
+                "female"
+              ],
+              "label": "медицинска сестра, болнична хигиена (превенция и контрол на инфекциите)"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "медицински брат, болнична хигиена (превенция и контрол на инфекциите)"
+            },
+            {
+              "roles": [
+                "neutral",
+                "female"
+              ],
+              "label": "медицинска сестра, консултантка по кърмене и здравословно и диетично хранене"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "медицински брат, анестезиология и интензивни грижи"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "медицински брат с общ профил"
+            }
+          ],
+          "it": [
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "infermiere responsabile dell'assistenza generale"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "infermiera generalista"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "infermiera responsabile dell'assistenza generale"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "infermiere generalista"
+            }
+          ],
+          "pt": [
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "Enfermeira generalista"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "Enfermeiro de cuidados gerais"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "Enfermeira de cuidados gerais"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "Enfermeiro generalista"
+            }
+          ],
+          "sk": [
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "sestra zodpovedná za všeobecnú starostlivosť"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "zdravotný brat zodpovedný za všeobecnú starostlivosť"
+            }
+          ],
+          "fi": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "yleissairaanhoitaja"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "yleissairaanhoidosta vastaava sairaanhoitaja"
+            }
+          ],
+          "mt": [
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "infermiera tas-sala operatorja"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "infermier prattikant"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "infermier tas-saħħa mentali"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "carer tas-saħħa"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "infermiera tat-tfal"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "infermiera responsabbli għall-kura ġenerali"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "infermier tas-sala operatorja"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "infermiera ta’ persuni b’diżabbiltà relatata mat-tagħlim"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "infermier responsabbli għall-kura ġenerali"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "carer"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "infermier tal-kura tas-saħħa"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "infermiera distrettwali"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "infermiera tal-adulti"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "infermiera tal-kura tas-saħħa"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "infermiera tas-saħħa mentali"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "infermier tat-tfal"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "infermiera prattikanta"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "infermier distrettwali"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "infermier tal-adulti"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "infermier ta’ persuni b’diżabbiltà relatata mat-tagħlim"
+            }
+          ],
+          "en": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "children's community nurse"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "learning disability nurse"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "community staff nurse"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "ward nurse"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "practice nurse"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "healthcare nurse"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "children's nurse"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "adult nurse"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "healthcarer"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "ward sister"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "mental health nurse"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "district nurse"
+            }
+          ],
+          "hu": [
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "körzeti nővér"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "osztályvezető nővér"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "beteggondozó"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "védőnő"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "nővér"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "felnőtt szakápoló"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "osztályvezető főnővér"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "gyermekápoló"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "csecsemő- és gyermekápoló"
+            }
+          ],
+          "pl": [
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "pielęgniarz praktyki ogólnej"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "pielęgniarka praktyki ogólnej"
+            }
+          ],
+          "fr": [
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "infirmier en soins généraux"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "infirmière de soins généraux"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "infirmier en soins généraux/infirmière en soins généraux"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "infirmière en soins généraux"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "infirmier de soins généraux"
+            }
+          ],
+          "sl": [
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "zdravstveni tehnik za splošno zdravstveno nego"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "medicinska sestra za splošno zdravstveno nego"
+            }
+          ],
+          "hr": [
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "medicinski tehničar opće njege"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "medicinska sestra praktičar"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "medicinska sestra opće njege"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "medicinski tehničar praktičar"
+            }
+          ],
+          "cs": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "zdravotní sestra"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "dětská sestra"
+            }
+          ],
+          "lt": [
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "psichinių ligonių slaugytojas"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "slaugytojas"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "suaugusiųjų slaugytojas"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "bendrosios praktikos slaugytoja"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "vaikų slaugytojas"
+            }
+          ],
+          "ro": [
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "asistentă medicală generalistă"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "asistent medical generalist"
+            }
+          ],
+          "el": [
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "γενικός νοσοκόμος"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "γενική νοσοκόμα"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "νοσηλεύτρια γενικής περίθαλψης"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "νοσηλευτής γενικής περίθαλψης"
+            }
+          ],
+          "de": [
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "Krankenschwester Allgemeine Krankenpflege"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "Krankenpfleger Allgemeine Krankenpflege"
+            }
+          ],
+          "nl": [
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "verpleger algemene zorg"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "verpleegster algemene zorg"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "verpleegkundige algemene zorg"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "basisverpleegkundige"
+            }
+          ],
+          "da": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "sundhedsplejerske"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "børnesundhedsplejerske"
+            }
+          ],
+          "es": [
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "enfermero responsable de cuidados generales"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "enfermera responsable de cuidados generales"
+            }
+          ],
+          "lv": [
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "bērnu māsa"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "bērnu aprūpes māsa"
+            }
+          ]
+        },
+        "description": {
+          "no": {
+            "literal": "Sykepleiere har ansvaret for å fremme og gjenopprette pasienters helse ved å gi fysisk og psykisk støtte til pasienter, venner og familier. De har også tilsyn med tilordnede teammedlemmer.",
+            "mimetype": "plain/text"
+          },
+          "de": {
+            "literal": "Krankenpfleger Allgemeine Krankenpflege/Krankenschwestern Allgemeine Krankenpflege fördern die Patientengesundheit und stellen sie wieder her, indem sie die Patientinnen und Patienten und deren Angehörige körperlich und psychologisch unterstützen. Sie beaufsichtigen zudem die zugewiesenen Teammitglieder.",
+            "mimetype": "plain/text"
+          },
+          "en-us": {
+            "literal": "Nurses responsible for general care are in charge of promoting and restoring patients` health by providing physical and psychological support to patients, friends, and families. They also supervise assigned team members.",
+            "mimetype": "plain/text"
+          },
+          "fi": {
+            "literal": "Yleissairaanhoidosta vastaavat sairaanhoitajat ovat vastuussa potilaiden terveyden edistämisestä ja palautumisesta. He antavat potilaille, ystäville ja perheille fyysistä ja psykologista tukea. He myös valvovat työryhmän tiettyjä työntekijöitä.",
+            "mimetype": "plain/text"
+          },
+          "pt": {
+            "literal": "Os enfermeiros de cuidados gerais são responsáveis pela promoção e recuperação da saúde dos doentes, prestando apoio físico e psicológico aos doentes, amigos e famílias. Supervisionam também os membros da equipa designados.",
+            "mimetype": "plain/text"
+          },
+          "bg": {
+            "literal": "Медицинските сестри с общ профил отговарят за насърчаването и възстановяването на здравето на пациентите като предоставят физическа и психологическа подкрепа на тях, приятелите им и семействата им. Освен това упражняват надзор над назначените членове на екипа им.",
+            "mimetype": "plain/text"
+          },
+          "lt": {
+            "literal": "Bendrosios praktikos slaugytojai yra atsakingi už pacientų sveikatos skatinimą ir atkūrimą, teikiant fizinę ir psichologinę pagalbą pacientams, draugams ir šeimos nariams. Jie taip pat prižiūri paskirtus komandos narius.",
+            "mimetype": "plain/text"
+          },
+          "hr": {
+            "literal": "Medicinski tehničari / medicinske sestre opće njege zaduženi su za promicanje i obnavljanje zdravlja pacijenata pružanjem fizičke i psihološke pomoći pacijentima, prijateljima i obiteljima. Nadziru i dodijeljene članove timova.",
+            "mimetype": "plain/text"
+          },
+          "lv": {
+            "literal": "Vispārējās aprūpes māsas ir atbildīgas par pacientu veselības aprūpi un tās atjaunošanu, sniedzot fizisku un psiholoģisku atbalstu pacientiem, viņu draugiem un ģimenes locekļiem. Viņas arī uzrauga norīkotos komandas locekļus.",
+            "mimetype": "plain/text"
+          },
+          "fr": {
+            "literal": "Les infirmiers de soins généraux/infirmières de soins généraux sont chargé-e-s de promouvoir et de restaurer la santé des patients en apportant un soutien physique et psychologique aux patients, aux amis et aux familles. Ils/elles supervisent également les membres de l’équipe assignés.",
+            "mimetype": "plain/text"
+          },
+          "hu": {
+            "literal": "A betegápolók felelősek a betegek egészségének javításáért és helyreállításáért, a betegeknek, barátoknak és családoknak nyújtott fizikai és pszichológiai támogatás révén. A kijelölt csoporttagokat is felügyelik.",
+            "mimetype": "plain/text"
+          },
+          "sk": {
+            "literal": "Zdravotné sestry zodpovedné za všeobecnú starostlivosť sú zodpovedné za podporu a obnovu zdravia pacientov poskytovaním fyzickej a psychologickej podpory pacientom, priateľom a rodinám. Dohliadajú aj na členov priradených členov tímu.",
+            "mimetype": "plain/text"
+          },
+          "sl": {
+            "literal": "Medicinske sestre/zdravstveni tehniki za splošno zdravstveno nego spodbujajo zdravljenje in pomagajo ljudem ozdraveti z zagotavljanjem fizične in psihološke podpore pacientom, prijateljem in družinam. Nadzorujejo tudi dodeljene člane skupine.",
+            "mimetype": "plain/text"
+          },
+          "ga": {
+            "literal": "Tá sé de chúram ar altraí atá freagrach as cúram ginearálta sláinte othar a chur chun cinn agus a athbhunú trí thacaíocht fhisiciúil agus shíceolaíoch a thabhairt d’othair, do chairde agus do theaghlaigh. Déanann siad maoirseacht ar bhaill foirne a shanntar freisin.",
+            "mimetype": "plain/text"
+          },
+          "sv": {
+            "literal": "Grundutbildade sjuksköterskor ansvarar för att främja och återställa patienters hälsa genom att tillhandahålla fysiskt och psykologiskt stöd till patienter och deras vänner och anhöriga. De övervakar även underordnade teammedlemmar.",
+            "mimetype": "plain/text"
+          },
+          "el": {
+            "literal": "Οι νοσηλευτές γενικής περίθαλψης είναι υπεύθυνοι για την προώθηση και την αποκατάσταση της υγείας των ασθενών μέσω της παροχής φυσικής και ψυχολογικής υποστήριξης σε ασθενείς, φίλους και οικογένειες. Επιβλέπουν επίσης τα μέλη της ομάδας τους.",
+            "mimetype": "plain/text"
+          },
+          "mt": {
+            "literal": "L-infirmiera responsabbli mill-kura ġenerali huma responsabbli mill-promozzjoni u r-restawr tas-saħħa tal-pazjenti billi jipprovdu appoġġ fiżiku u psikoloġiku lill-pazjenti, lill-ħbieb u lill-familji. Huma jissorveljaw ukoll lill-membri tat-tim assenjat.",
+            "mimetype": "plain/text"
+          },
+          "en": {
+            "literal": "Nurses responsible for general care are in charge of promoting and restoring patients` health by providing physical and psychological support to patients, friends, and families. They also supervise assigned team members.",
+            "mimetype": "plain/text"
+          },
+          "is": {
+            "literal": "Hjúkrunarfræðingar í almennri hjúkrun ber ábyrgð á að efla og endurheimta heilbrigði sjúklinga með því að veita sjúklingum, vinum og fjölskyldum líkamlegan og sálrænan stuðning. Þeir leiðbeina einnig starfsfólki.",
+            "mimetype": "plain/text"
+          },
+          "it": {
+            "literal": "Gli infermieri generalisti sono incaricati di promuovere e ripristinare la salute dei pazienti fornendo sostegno fisico e psicologico a pazienti, amici e famiglie. Inoltre, si occupano della supervisione dei membri dell’équipe assegnata.",
+            "mimetype": "plain/text"
+          },
+          "es": {
+            "literal": "Los enfermeros responsables de cuidados generales se encargan de promover y ayudar a recobrar la salud a los pacientes proporcionando apoyo físico y psicológico a pacientes y a las amistades y los familiares de estos. También supervisan a los miembros de su equipo.",
+            "mimetype": "plain/text"
+          },
+          "et": {
+            "literal": "Õed vastutavad patsientide tervise edendamise ja taastamise eest, pakkudes füüsilist ja psühholoogilist tuge patsientidele, sõpradele ja peredele. Nad juhendavad ka meeskonnaliikmeid.",
+            "mimetype": "plain/text"
+          },
+          "cs": {
+            "literal": "Všeobecné sestry jsou odpovědné za podporu a obnovu zdraví pacientů poskytováním fyzické a psychologické podpory pacientům a jejich přátelům a rodinám. Vykonávají rovněž dohled nad přidělenými členy týmu.",
+            "mimetype": "plain/text"
+          },
+          "ar": {
+            "literal": "الممرضون المسئولون عن الرعاية العامة مسؤولون عن تحسين صحة المرضى وتعافيهم من خلال تقديم الدعم البدني والنفسي للمرضى والأصدقاء والعائلات. كما يشرفون على أعضاء الفريق المكلفين.",
+            "mimetype": "plain/text"
+          },
+          "pl": {
+            "literal": "Pielęgniarze praktyki ogólnej zajmują się promowaniem i przywracaniem zdrowia pacjentów poprzez udzielanie fizycznego i psychologicznego wsparcia pacjentom, przyjaciołom i rodzinom. Nadzorują również przydzielony zespół członków.",
+            "mimetype": "plain/text"
+          },
+          "ro": {
+            "literal": "Asistenții medicali generaliști răspund de promovarea și restabilirea sănătății pacienților, oferind sprijin fizic și psihologic pacienților, prietenilor și familiilor. De asemenea, supraveghează membrii desemnați ai echipei.",
+            "mimetype": "plain/text"
+          },
+          "da": {
+            "literal": "Sygeplejersker med ansvar for generel pleje er ansvarlige for at fremme og restituere patienters helbred ved at yde fysisk og psykologisk støtte til patienter, venner og pårørende. De superviserer også anviste medarbejdere.",
+            "mimetype": "plain/text"
+          },
+          "nl": {
+            "literal": "Verantwoordelijk algemeen ziekenverplegers zijn verantwoordelijk voor het bevorderen en herstellen van de gezondheid van patiënten door fysieke en psychologische steun te bieden aan patiënten, vrienden en families. Zij houden ook toezicht op de aangewezen teamleden.",
+            "mimetype": "plain/text"
+          }
+        },
+        "status": "released",
+        "code": "2221.2",
+        "codes": [
+          {
+            "datatype": "",
+            "value": "2221.2"
+          }
+        ],
+        "_links": {
+          "self": {
+            "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/8d3e8aaa-791b-4c75-a465-f3f827028f50&language=en",
+            "uri": "http://data.europa.eu/esco/occupation/8d3e8aaa-791b-4c75-a465-f3f827028f50",
+            "title": "nurse responsible for general care"
+          },
+          "isTopConceptInScheme": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/taxonomy?uri=http://data.europa.eu/esco/concept-scheme/member-occupations&language=en",
+              "uri": "http://data.europa.eu/esco/concept-scheme/member-occupations",
+              "title": "ESCO member occupations"
+            }
+          ],
+          "isInScheme": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/taxonomy?uri=http://data.europa.eu/esco/concept-scheme/member-occupations&language=en",
+              "uri": "http://data.europa.eu/esco/concept-scheme/member-occupations",
+              "title": "ESCO member occupations"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/taxonomy?uri=http://data.europa.eu/esco/concept-scheme/occupations&language=en",
+              "uri": "http://data.europa.eu/esco/concept-scheme/occupations",
+              "title": "ESCO Occupations"
+            }
+          ],
+          "regulatedProfessionNote": {
+            "href": "https://ec.europa.eu/esco/api/resource/concept?uri=http://data.europa.eu/esco/regulated-professions/regulated&language=en",
+            "uri": "http://data.europa.eu/esco/regulated-professions/regulated",
+            "title": "This occupation is covered by the Directive 2005/36/EC (and its amendments) on the recognition of professional qualifications. Further information on free movement of professionals. To see if and how this occupation is regulated in EU Member States, EEA countries or Switzerland please consult the Regulated Professions Database of the Commission. Regulated Professions Database: http://ec.europa.eu/growth/single-market/services/free-movement-professionals/qualifications-recognition_en"
+          },
+          "broaderIscoGroup": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/concept?uri=http://data.europa.eu/esco/isco/C2221&language=en",
+              "uri": "http://data.europa.eu/esco/isco/C2221",
+              "title": "Nursing professionals",
+              "code": "2221"
+            }
+          ],
+          "hasEssentialSkill": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/16636767-c215-4cf0-b126-e144fea20926&language=en",
+              "uri": "http://data.europa.eu/esco/skill/16636767-c215-4cf0-b126-e144fea20926",
+              "title": "use e-health and mobile health technologies",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/1023ac61-250f-4eef-b7a9-238cf071685f&language=en",
+              "uri": "http://data.europa.eu/esco/skill/1023ac61-250f-4eef-b7a9-238cf071685f",
+              "title": "provide professional care in nursing",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/8232979d-6aa4-40c9-a12b-5152a52a76b8&language=en",
+              "uri": "http://data.europa.eu/esco/skill/8232979d-6aa4-40c9-a12b-5152a52a76b8",
+              "title": "advise on healthcare users' informed consent",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/ae965e49-06f1-442f-87bf-e48fc1e1d8b6&language=en",
+              "uri": "http://data.europa.eu/esco/skill/ae965e49-06f1-442f-87bf-e48fc1e1d8b6",
+              "title": "analyse the care quality",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/5cc97a45-69fc-4f37-a973-402d5ac561ac&language=en",
+              "uri": "http://data.europa.eu/esco/skill/5cc97a45-69fc-4f37-a973-402d5ac561ac",
+              "title": "initiate life preserving measures",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/a32e7fb1-af9e-4c09-8ea7-72b7442e9cda&language=en",
+              "uri": "http://data.europa.eu/esco/skill/a32e7fb1-af9e-4c09-8ea7-72b7442e9cda",
+              "title": "solve problems in healthcare",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/f90d4810-8bac-4e5e-b870-3e35a4138ff7&language=en",
+              "uri": "http://data.europa.eu/esco/skill/f90d4810-8bac-4e5e-b870-3e35a4138ff7",
+              "title": "accept own accountability",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/bfe4f330-d595-48c7-ab3c-f309471d6953&language=en",
+              "uri": "http://data.europa.eu/esco/skill/bfe4f330-d595-48c7-ab3c-f309471d6953",
+              "title": "psychology",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/0b5aaee4-c948-4853-bf8d-b9cd6c4917ee&language=en",
+              "uri": "http://data.europa.eu/esco/skill/0b5aaee4-c948-4853-bf8d-b9cd6c4917ee",
+              "title": "inform policy makers on health-related challenges",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/aa238394-8126-4ada-be2f-9dfe065cf314&language=en",
+              "uri": "http://data.europa.eu/esco/skill/aa238394-8126-4ada-be2f-9dfe065cf314",
+              "title": "adhere to organisational guidelines",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/e98a5096-de98-46d2-88c8-951f4029c038&language=en",
+              "uri": "http://data.europa.eu/esco/skill/e98a5096-de98-46d2-88c8-951f4029c038",
+              "title": "evaluate nursing care",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/f9f258e3-4728-4107-9e08-293d5d2ef65e&language=en",
+              "uri": "http://data.europa.eu/esco/skill/f9f258e3-4728-4107-9e08-293d5d2ef65e",
+              "title": "psychiatry",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/bc7a6b88-a279-4b6e-ac5e-21666bc51dae&language=en",
+              "uri": "http://data.europa.eu/esco/skill/bc7a6b88-a279-4b6e-ac5e-21666bc51dae",
+              "title": "innovation in nursing",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/27a638bc-6362-45f8-afce-5596a606269b&language=en",
+              "uri": "http://data.europa.eu/esco/skill/27a638bc-6362-45f8-afce-5596a606269b",
+              "title": "impact of social contexts on health",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/646d871b-4503-4dc8-a076-06d7085e4cde&language=en",
+              "uri": "http://data.europa.eu/esco/skill/646d871b-4503-4dc8-a076-06d7085e4cde",
+              "title": "promote human rights",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/d15ce60f-ddab-41ce-ba56-398451b77b60&language=en",
+              "uri": "http://data.europa.eu/esco/skill/d15ce60f-ddab-41ce-ba56-398451b77b60",
+              "title": "have computer literacy",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/5ff6f551-f2a4-4cef-a72d-e81116155a43&language=en",
+              "uri": "http://data.europa.eu/esco/skill/5ff6f551-f2a4-4cef-a72d-e81116155a43",
+              "title": "newborn care",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/b00e948c-19be-4951-8cff-60f88f1046e9&language=en",
+              "uri": "http://data.europa.eu/esco/skill/b00e948c-19be-4951-8cff-60f88f1046e9",
+              "title": "delegate activities",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/cf6ca1fc-f2be-4deb-bb35-1fffe4099023&language=en",
+              "uri": "http://data.europa.eu/esco/skill/cf6ca1fc-f2be-4deb-bb35-1fffe4099023",
+              "title": "leadership in nursing",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/097098fc-6d89-44e9-9305-98ac5c0a78ac&language=en",
+              "uri": "http://data.europa.eu/esco/skill/097098fc-6d89-44e9-9305-98ac5c0a78ac",
+              "title": "educate on the prevention of illness",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/8881a9c2-bd07-4954-bf27-c1f8acca9af0&language=en",
+              "uri": "http://data.europa.eu/esco/skill/8881a9c2-bd07-4954-bf27-c1f8acca9af0",
+              "title": "sociology",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/d3eccb86-f02d-4950-bfbd-20b9510774a1&language=en",
+              "uri": "http://data.europa.eu/esco/skill/d3eccb86-f02d-4950-bfbd-20b9510774a1",
+              "title": "apply organisational techniques",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/f7464f30-662b-4177-85a0-3df9693e9e58&language=en",
+              "uri": "http://data.europa.eu/esco/skill/f7464f30-662b-4177-85a0-3df9693e9e58",
+              "title": "first aid",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/ce0d6a42-59c1-433e-ab62-adfc969c46bb&language=en",
+              "uri": "http://data.europa.eu/esco/skill/ce0d6a42-59c1-433e-ab62-adfc969c46bb",
+              "title": "ensure safety of healthcare users",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/572c3e87-61ed-4271-9c95-148837deae5e&language=en",
+              "uri": "http://data.europa.eu/esco/skill/572c3e87-61ed-4271-9c95-148837deae5e",
+              "title": "citizen involvement in healthcare",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/c65aa043-98da-4136-9877-494e72d9e4cf&language=en",
+              "uri": "http://data.europa.eu/esco/skill/c65aa043-98da-4136-9877-494e72d9e4cf",
+              "title": "interact with healthcare users",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/a17286c5-238d-4f0b-bc24-29e9121345de&language=en",
+              "uri": "http://data.europa.eu/esco/skill/a17286c5-238d-4f0b-bc24-29e9121345de",
+              "title": "listen actively",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/b9f16465-56a9-426b-a047-0f9f1f95ec92&language=en",
+              "uri": "http://data.europa.eu/esco/skill/b9f16465-56a9-426b-a047-0f9f1f95ec92",
+              "title": "address problems critically",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/54411e8e-d62f-46d8-b87b-fce23f8e3bc8&language=en",
+              "uri": "http://data.europa.eu/esco/skill/54411e8e-d62f-46d8-b87b-fce23f8e3bc8",
+              "title": "disability care",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/d429b19a-132f-44d3-971b-bb0ccd94f979&language=en",
+              "uri": "http://data.europa.eu/esco/skill/d429b19a-132f-44d3-971b-bb0ccd94f979",
+              "title": "nursing science",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/6c3e28d6-e3cc-4b25-a5da-a0dce043cf17&language=en",
+              "uri": "http://data.europa.eu/esco/skill/6c3e28d6-e3cc-4b25-a5da-a0dce043cf17",
+              "title": "manage information in health care",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/9b9244b4-6f62-4834-839b-19e9eba0a407&language=en",
+              "uri": "http://data.europa.eu/esco/skill/9b9244b4-6f62-4834-839b-19e9eba0a407",
+              "title": "acute care",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/6d13053b-ee35-492c-8976-8178420df398&language=en",
+              "uri": "http://data.europa.eu/esco/skill/6d13053b-ee35-492c-8976-8178420df398",
+              "title": "infection control",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/9c1e94ad-6c81-4fce-bc16-f7cf2e730cf0&language=en",
+              "uri": "http://data.europa.eu/esco/skill/9c1e94ad-6c81-4fce-bc16-f7cf2e730cf0",
+              "title": "primary care",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/c82f9319-cf46-4257-a8ce-542d0a7fed8f&language=en",
+              "uri": "http://data.europa.eu/esco/skill/c82f9319-cf46-4257-a8ce-542d0a7fed8f",
+              "title": "provide treatment strategies for challenges to human health",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/e6bf6e73-230a-434c-97b2-a0c042a8b7ac&language=en",
+              "uri": "http://data.europa.eu/esco/skill/e6bf6e73-230a-434c-97b2-a0c042a8b7ac",
+              "title": "apply sustainability principles in health care",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/0450eaee-1a00-4622-8f4e-5356fce816d2&language=en",
+              "uri": "http://data.europa.eu/esco/skill/0450eaee-1a00-4622-8f4e-5356fce816d2",
+              "title": "hygiene in a health care setting",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/79c012c7-4b09-497e-8152-e73e5d1d3384&language=en",
+              "uri": "http://data.europa.eu/esco/skill/79c012c7-4b09-497e-8152-e73e5d1d3384",
+              "title": "adapt leadership styles in healthcare",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/ed3f3dba-3a35-4ed5-b113-67f4d10ef4c8&language=en",
+              "uri": "http://data.europa.eu/esco/skill/ed3f3dba-3a35-4ed5-b113-67f4d10ef4c8",
+              "title": "scientific research methodology",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/46003629-a579-4d0a-b3ea-80ef890699d6&language=en",
+              "uri": "http://data.europa.eu/esco/skill/46003629-a579-4d0a-b3ea-80ef890699d6",
+              "title": "diagnose nursing care",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/b55f61a4-5f9e-4741-ba95-9ac04b64119b&language=en",
+              "uri": "http://data.europa.eu/esco/skill/b55f61a4-5f9e-4741-ba95-9ac04b64119b",
+              "title": "work in a multicultural environment in health care",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/508f3b4c-799a-4742-b3ae-75f2ff11153d&language=en",
+              "uri": "http://data.europa.eu/esco/skill/508f3b4c-799a-4742-b3ae-75f2ff11153d",
+              "title": "surgery",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/9570e84e-6699-4c9f-9a12-7bc82d53a231&language=en",
+              "uri": "http://data.europa.eu/esco/skill/9570e84e-6699-4c9f-9a12-7bc82d53a231",
+              "title": "public health",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/db8a9ba7-96ad-4c53-b552-d4f1570dfefb&language=en",
+              "uri": "http://data.europa.eu/esco/skill/db8a9ba7-96ad-4c53-b552-d4f1570dfefb",
+              "title": "pathology",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/9ec4252d-cbe8-4134-88fa-549dee1883f3&language=en",
+              "uri": "http://data.europa.eu/esco/skill/9ec4252d-cbe8-4134-88fa-549dee1883f3",
+              "title": "human anatomy",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/8671290a-ab17-42c2-9114-adcb741e7257&language=en",
+              "uri": "http://data.europa.eu/esco/skill/8671290a-ab17-42c2-9114-adcb741e7257",
+              "title": "paediatrics",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/6acf652c-33b2-4e28-8f79-1e553f255229&language=en",
+              "uri": "http://data.europa.eu/esco/skill/6acf652c-33b2-4e28-8f79-1e553f255229",
+              "title": "plan nursing care",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/8b3aefd2-5021-418f-b069-828fb7abc598&language=en",
+              "uri": "http://data.europa.eu/esco/skill/8b3aefd2-5021-418f-b069-828fb7abc598",
+              "title": "nursing principles",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/049c8caf-dd12-45fc-9bfa-b64051f32a19&language=en",
+              "uri": "http://data.europa.eu/esco/skill/049c8caf-dd12-45fc-9bfa-b64051f32a19",
+              "title": "respond to changing situations in health care",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/1d4b74b0-1a48-48ec-a3cd-26cca0c212a3&language=en",
+              "uri": "http://data.europa.eu/esco/skill/1d4b74b0-1a48-48ec-a3cd-26cca0c212a3",
+              "title": "biological chemistry",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/4f7b14d8-f09c-49f7-abae-231e8c210e07&language=en",
+              "uri": "http://data.europa.eu/esco/skill/4f7b14d8-f09c-49f7-abae-231e8c210e07",
+              "title": "general medicine",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/98eb1f3b-3480-416b-bd4b-811946f7e347&language=en",
+              "uri": "http://data.europa.eu/esco/skill/98eb1f3b-3480-416b-bd4b-811946f7e347",
+              "title": "comply with quality standards related to healthcare practice",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/1709f408-9965-489b-9805-8e1e5d9e483b&language=en",
+              "uri": "http://data.europa.eu/esco/skill/1709f408-9965-489b-9805-8e1e5d9e483b",
+              "title": "health care legislation",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/7110bf9f-b245-4adc-9159-5081013fd64d&language=en",
+              "uri": "http://data.europa.eu/esco/skill/7110bf9f-b245-4adc-9159-5081013fd64d",
+              "title": "communicate effectively in healthcare",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/7a63f944-6948-4ae4-9c1f-d08e492535c9&language=en",
+              "uri": "http://data.europa.eu/esco/skill/7a63f944-6948-4ae4-9c1f-d08e492535c9",
+              "title": "apply person-centred care",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/a28e8141-89ee-4b24-a3bb-1aebcc56c72d&language=en",
+              "uri": "http://data.europa.eu/esco/skill/a28e8141-89ee-4b24-a3bb-1aebcc56c72d",
+              "title": "apply nursing care in long-term care",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/13724e7d-b946-4773-915e-9621340237bc&language=en",
+              "uri": "http://data.europa.eu/esco/skill/13724e7d-b946-4773-915e-9621340237bc",
+              "title": "contribute to continuity of health care",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/52047630-b880-4939-bb19-6700187af031&language=en",
+              "uri": "http://data.europa.eu/esco/skill/52047630-b880-4939-bb19-6700187af031",
+              "title": "adolescence medicine",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/b729d6bc-326b-46cd-aa63-ea280024b116&language=en",
+              "uri": "http://data.europa.eu/esco/skill/b729d6bc-326b-46cd-aa63-ea280024b116",
+              "title": "evidence-based nursing care",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/51e53aff-6f8a-42ca-9cb9-47335130f4d7&language=en",
+              "uri": "http://data.europa.eu/esco/skill/51e53aff-6f8a-42ca-9cb9-47335130f4d7",
+              "title": "human physiology",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/8bd49d04-ab2f-4333-b5d9-12d716e4e2f6&language=en",
+              "uri": "http://data.europa.eu/esco/skill/8bd49d04-ab2f-4333-b5d9-12d716e4e2f6",
+              "title": "resuscitation",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/441707bb-9ad3-406c-9975-a6bec96f537b&language=en",
+              "uri": "http://data.europa.eu/esco/skill/441707bb-9ad3-406c-9975-a6bec96f537b",
+              "title": "empower individuals, families and groups",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/eba85523-6ad2-4cd9-9b27-a0b6a39b8cfa&language=en",
+              "uri": "http://data.europa.eu/esco/skill/eba85523-6ad2-4cd9-9b27-a0b6a39b8cfa",
+              "title": "work in multidisciplinary health teams",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/8168333b-8257-48f6-82c5-6b5128c21ecc&language=en",
+              "uri": "http://data.europa.eu/esco/skill/8168333b-8257-48f6-82c5-6b5128c21ecc",
+              "title": "person centred care",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/c5a80bb0-31e6-4de0-868c-00a0f9b88b47&language=en",
+              "uri": "http://data.europa.eu/esco/skill/c5a80bb0-31e6-4de0-868c-00a0f9b88b47",
+              "title": "palliative care",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/8e0bfbba-6e9d-48e0-b152-2cc949e5022a&language=en",
+              "uri": "http://data.europa.eu/esco/skill/8e0bfbba-6e9d-48e0-b152-2cc949e5022a",
+              "title": "implement scientific decision making in healthcare",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/60b2dd49-c677-4f47-816e-aff3b577e113&language=en",
+              "uri": "http://data.europa.eu/esco/skill/60b2dd49-c677-4f47-816e-aff3b577e113",
+              "title": "provide health education",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/71480db1-a706-47f9-952f-bdc5036e3df3&language=en",
+              "uri": "http://data.europa.eu/esco/skill/71480db1-a706-47f9-952f-bdc5036e3df3",
+              "title": "coordinate care",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/51e79cb4-fab3-404c-88f3-cd4a1bd5879e&language=en",
+              "uri": "http://data.europa.eu/esco/skill/51e79cb4-fab3-404c-88f3-cd4a1bd5879e",
+              "title": "deal with emergency care situations",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/a117f32c-662b-4dd9-b739-1230dd04cb60&language=en",
+              "uri": "http://data.europa.eu/esco/skill/a117f32c-662b-4dd9-b739-1230dd04cb60",
+              "title": "pedagogy",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/60c544c9-0815-479c-bcec-93c7891815ea&language=en",
+              "uri": "http://data.europa.eu/esco/skill/60c544c9-0815-479c-bcec-93c7891815ea",
+              "title": "pharmacology",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/1b3370df-c280-470c-ac35-951f42ca8b19&language=en",
+              "uri": "http://data.europa.eu/esco/skill/1b3370df-c280-470c-ac35-951f42ca8b19",
+              "title": "promote a positive image of nursing",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/2d6904db-9e16-42a5-bc12-c5acb8bfab18&language=en",
+              "uri": "http://data.europa.eu/esco/skill/2d6904db-9e16-42a5-bc12-c5acb8bfab18",
+              "title": "safe management of medicines",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/bcd2ce08-ba12-4d66-865f-f4ba36419707&language=en",
+              "uri": "http://data.europa.eu/esco/skill/bcd2ce08-ba12-4d66-865f-f4ba36419707",
+              "title": "promote inclusion",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/516e324b-03fc-4d3b-9986-e46e9834cd43&language=en",
+              "uri": "http://data.europa.eu/esco/skill/516e324b-03fc-4d3b-9986-e46e9834cd43",
+              "title": "implement fundamentals of nursing",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/2b1ce548-4e16-45fb-bfb2-f3141c8efe8d&language=en",
+              "uri": "http://data.europa.eu/esco/skill/2b1ce548-4e16-45fb-bfb2-f3141c8efe8d",
+              "title": "patient autonomy",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/f98e06f5-a09a-4356-b6a8-d55a7d3c5356&language=en",
+              "uri": "http://data.europa.eu/esco/skill/f98e06f5-a09a-4356-b6a8-d55a7d3c5356",
+              "title": "implement nursing care",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/a8d24a95-47b3-4f88-92e7-06600bcd3612&language=en",
+              "uri": "http://data.europa.eu/esco/skill/a8d24a95-47b3-4f88-92e7-06600bcd3612",
+              "title": "manage personal professional development",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/f190355a-cea5-4cd0-b6cd-a5c3d9a14985&language=en",
+              "uri": "http://data.europa.eu/esco/skill/f190355a-cea5-4cd0-b6cd-a5c3d9a14985",
+              "title": "dietetics",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/9fcf9918-fdef-49c3-aedc-518eb1e7e1f5&language=en",
+              "uri": "http://data.europa.eu/esco/skill/9fcf9918-fdef-49c3-aedc-518eb1e7e1f5",
+              "title": "comply with legislation related to health care",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/78de3e5f-e3ea-4da2-aa09-3704d03ba622&language=en",
+              "uri": "http://data.europa.eu/esco/skill/78de3e5f-e3ea-4da2-aa09-3704d03ba622",
+              "title": "advise on healthy lifestyles",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/a49fdda1-abd1-40e0-a824-3c545d98f32e&language=en",
+              "uri": "http://data.europa.eu/esco/skill/a49fdda1-abd1-40e0-a824-3c545d98f32e",
+              "title": "apply health sciences",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/e18a6a3c-4f26-4141-8c72-4b4f01d77914&language=en",
+              "uri": "http://data.europa.eu/esco/skill/e18a6a3c-4f26-4141-8c72-4b4f01d77914",
+              "title": "apply context specific clinical competences",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/a46743b7-ff8c-49b6-99f7-7fa5bc241771&language=en",
+              "uri": "http://data.europa.eu/esco/skill/a46743b7-ff8c-49b6-99f7-7fa5bc241771",
+              "title": "use electronic health records in nursing",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/4be3c34e-47ba-4881-ac74-8bd244e0b04c&language=en",
+              "uri": "http://data.europa.eu/esco/skill/4be3c34e-47ba-4881-ac74-8bd244e0b04c",
+              "title": "participate in health personnel training",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/76395873-7fe2-4f9a-b4b6-9932f8cbd0b4&language=en",
+              "uri": "http://data.europa.eu/esco/skill/76395873-7fe2-4f9a-b4b6-9932f8cbd0b4",
+              "title": "follow clinical guidelines",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/52c19dc8-651f-4095-98fe-dcb2799d702e&language=en",
+              "uri": "http://data.europa.eu/esco/skill/52c19dc8-651f-4095-98fe-dcb2799d702e",
+              "title": "geriatrics",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/2475cd27-8d6c-4318-a364-21395b23acba&language=en",
+              "uri": "http://data.europa.eu/esco/skill/2475cd27-8d6c-4318-a364-21395b23acba",
+              "title": "empathise with the healthcare user",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/6063652e-22c4-472e-bb96-6e5ec1e7c5de&language=en",
+              "uri": "http://data.europa.eu/esco/skill/6063652e-22c4-472e-bb96-6e5ec1e7c5de",
+              "title": "provide nursing advice on healthcare",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/d93f9e29-9740-4231-8486-13d377b99f05&language=en",
+              "uri": "http://data.europa.eu/esco/skill/d93f9e29-9740-4231-8486-13d377b99f05",
+              "title": "develop a collaborative therapeutic relationship",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            }
+          ],
+          "hasOptionalSkill": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/e724205b-6b9a-45b4-b629-cd32a6c80b4f&language=en",
+              "uri": "http://data.europa.eu/esco/skill/e724205b-6b9a-45b4-b629-cd32a6c80b4f",
+              "title": "employ foreign languages in care",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/8eab4e4f-03f8-4a66-a830-ec4e5db43253&language=en",
+              "uri": "http://data.europa.eu/esco/skill/8eab4e4f-03f8-4a66-a830-ec4e5db43253",
+              "title": "prescribe medication",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/ef1e6c93-2a90-4abf-951b-a8ae283d368d&language=en",
+              "uri": "http://data.europa.eu/esco/skill/ef1e6c93-2a90-4abf-951b-a8ae283d368d",
+              "title": "carry out nurse-led discharge",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/cc69175e-c35d-4494-8844-e71385ccce4a&language=en",
+              "uri": "http://data.europa.eu/esco/skill/cc69175e-c35d-4494-8844-e71385ccce4a",
+              "title": "employ foreign languages for health-related research",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/bdcf429c-5ccf-4c3d-bb61-4c987573a35e&language=en",
+              "uri": "http://data.europa.eu/esco/skill/bdcf429c-5ccf-4c3d-bb61-4c987573a35e",
+              "title": "show entrepreneurial spirit",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            }
+          ]
+        },
+        "_embedded": {
+          "ancestors": [
+            {
+              "title": "nurse responsible for general care",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/8d3e8aaa-791b-4c75-a465-f3f827028f50&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/8d3e8aaa-791b-4c75-a465-f3f827028f50"
+                }
+              },
+              "parents": [
+                "http://data.europa.eu/esco/isco/C2221"
+              ]
+            },
+            {
+              "title": "Nursing professionals",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/isco/C2221&language=en",
+                  "uri": "http://data.europa.eu/esco/isco/C2221"
+                }
+              },
+              "parents": [
+                "http://data.europa.eu/esco/isco/C222"
+              ]
+            },
+            {
+              "title": "Nursing and midwifery professionals",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/isco/C222&language=en",
+                  "uri": "http://data.europa.eu/esco/isco/C222"
+                }
+              },
+              "parents": [
+                "http://data.europa.eu/esco/isco/C22"
+              ]
+            },
+            {
+              "title": "Health professionals",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/isco/C22&language=en",
+                  "uri": "http://data.europa.eu/esco/isco/C22"
+                }
+              },
+              "parents": [
+                "http://data.europa.eu/esco/isco/C2"
+              ]
+            },
+            {
+              "title": "Professionals",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/isco/C2&language=en",
+                  "uri": "http://data.europa.eu/esco/isco/C2"
+                }
+              },
+              "parents": []
+            }
+          ]
+        }
+      }
+    },
+    "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobs?size=3&was=Krankenpfleger%20Allgemeine%20Krankenpflege": {
+      "status": 200,
+      "body": {
+        "stellenangebote": [
+          {
+            "beruf": "Pflegefachmann/-frau (Gesundheits- und Krankenpflege)",
+            "titel": "Pflegefachfrau/Pflegefachmann (m/w/d) / Gesundheits- und Krankenpfleger*in (m/w/d)",
+            "refnr": "10001-1003389866-S",
+            "arbeitsort": {
+              "plz": "76532",
+              "ort": "Baden-Baden",
+              "strasse": "Flugstraße 7",
+              "region": "Baden-Württemberg",
+              "land": "Deutschland",
+              "koordinaten": {
+                "lat": 48.792447,
+                "lon": 8.1905175
+              }
+            },
+            "arbeitgeber": "Landratsamt Rastatt",
+            "aktuelleVeroeffentlichungsdatum": "2026-07-15",
+            "modifikationsTimestamp": "2026-07-17T17:20:48.025",
+            "eintrittsdatum": "2026-09-01",
+            "kundennummerHash": "SdwTCf6zxkrsmGBkO-hc87aOOAlu4h84Hjz9OCngMnU="
+          },
+          {
+            "beruf": "Gesundheits- und Krankenpfleger/in",
+            "titel": "Gesundheits- und Krankenpfleger (m/w/d)",
+            "refnr": "10000-1204194826-S",
+            "arbeitsort": {
+              "plz": "30173",
+              "ort": "Hannover",
+              "strasse": "Janusz-Korczak-Allee 12",
+              "region": "Niedersachsen",
+              "land": "Deutschland",
+              "koordinaten": {
+                "lat": 52.36018,
+                "lon": 9.7776739
+              }
+            },
+            "arbeitgeber": "Hannoversche Kinderheil- anstalt",
+            "aktuelleVeroeffentlichungsdatum": "2025-10-22",
+            "modifikationsTimestamp": "2026-07-22T08:19:24.407",
+            "eintrittsdatum": "2026-07-22",
+            "kundennummerHash": "puFYzfVUoUlKr4r-W9TuZyeSBV2k6o3NE8aVuae8tEk="
+          },
+          {
+            "beruf": "Pflegefachmann/-frau (Gesundheits- und Krankenpflege)",
+            "titel": "Gesundheits- und Krankenpfleger*in (w/m/d) oder Pflegefachfrau/-mann (w/m/d) für die Urologie",
+            "refnr": "18280-j146S3017-9875-S",
+            "arbeitsort": {
+              "plz": "37075",
+              "ort": "Göttingen",
+              "strasse": "null",
+              "region": "Niedersachsen",
+              "land": "Deutschland",
+              "koordinaten": {
+                "lat": 51.5467818,
+                "lon": 9.9576319
+              }
+            },
+            "arbeitgeber": "Universitätsmedizin Göttingen",
+            "aktuelleVeroeffentlichungsdatum": "2026-07-03",
+            "modifikationsTimestamp": "2026-07-06T06:05:34.958",
+            "eintrittsdatum": "2026-07-06",
+            "kundennummerHash": "WsQlpvNVwRg_vNrsuxHODVR2d6LfeXXRZscnzVB8Jkc="
+          }
+        ],
+        "maxErgebnisse": 117,
+        "page": 1,
+        "size": 3,
+        "facetten": {
+          "verguetung": {
+            "counts": {
+              "jahr": 5,
+              "stunde": 4
+            },
+            "maxCount": 117
+          },
+          "befristung": {
+            "counts": {
+              "1": 2,
+              "2": 75,
+              "3": 40
+            },
+            "maxCount": 117
+          },
+          "externestellenboersen": {
+            "counts": {
+              "false": 117
+            },
+            "maxCount": 117
+          },
+          "behinderung": {
+            "counts": {
+              "false": 42
+            },
+            "maxCount": 117
+          },
+          "pav": {
+            "counts": {
+              "false": 112,
+              "true": 5
+            },
+            "maxCount": 117
+          },
+          "berufsfeld": {
+            "counts": {
+              "Altenpflege": 39,
+              "Arzt- und Praxishilfe": 4,
+              "Ernährungs- und Gesundheitsberatung": 1,
+              "Krankenpflege, Rettungsdienst und Geburtshilfe": 72,
+              "Lehrtätigkeit berufsbildender Fächer und betriebliche Ausbildung": 1
+            },
+            "maxCount": 117
+          },
+          "topberuf": {
+            "counts": {
+              "Pflegefachmann/-frau (Gesundheits- und Krankenpflege)": 71,
+              "Gesundheits- und Krankenpfleger/in": 81,
+              "Krankenschwester/-pfleger": 32,
+              "Gesundheits- und Kinderkrankenpfleger/in": 22,
+              "Altenpfleger/in": 40,
+              "Pflegefachmann/-frau (Altenpflege)": 25,
+              "Fachkrankenpfleger/in - Intensivpflege/Anästhesie": 4,
+              "Pflegefachmann/-frau (Ausbildung)": 9,
+              "Medizinische/r Fachangestellte/r": 6
+            },
+            "scores": {
+              "Pflegefachmann/-frau (Gesundheits- und Krankenpflege)": 584441,
+              "Gesundheits- und Krankenpfleger/in": 427231,
+              "Krankenschwester/-pfleger": 239730,
+              "Gesundheits- und Kinderkrankenpfleger/in": 233151,
+              "Altenpfleger/in": 86005,
+              "Pflegefachmann/-frau (Altenpflege)": 51368,
+              "Fachkrankenpfleger/in - Intensivpflege/Anästhesie": 9113,
+              "Pflegefachmann/-frau (Ausbildung)": 6022,
+              "Medizinische/r Fachangestellte/r": 2246
+            },
+            "maxCount": 117
+          },
+          "arbeitsort": {
+            "counts": {
+              "Altdorf bei Nürnberg": 1,
+              "Arnstadt": 1,
+              "Augsburg, Bayern": 2,
+              "Bad Abbach": 1,
+              "Bad Berleburg": 1,
+              "Bad Driburg": 1,
+              "Bad Lausick": 1,
+              "Bad Schmiedeberg": 1,
+              "Bad Tölz": 1,
+              "Baden-Baden": 1,
+              "Bayreuth": 7,
+              "Bellenberg, Schwaben": 1,
+              "Bergen auf Rügen": 1,
+              "Berlin": 3,
+              "Bochum": 1,
+              "Bonn": 1,
+              "Bottrop": 1,
+              "Braunschweig": 1,
+              "Bremervörde": 3,
+              "Burglengenfeld": 1,
+              "Burkau": 1,
+              "Crailsheim": 1,
+              "Crimmitschau": 1,
+              "Dortmund": 2,
+              "Dresden": 6,
+              "Düren, Rheinland": 1,
+              "Elchingen, Donau": 1,
+              "Elstra": 1,
+              "Erding": 1,
+              "Erlenbach am Main": 1,
+              "Essen, Ruhr": 2,
+              "Ettringen, Wertach": 1,
+              "Freital": 1,
+              "Freudenstadt": 2,
+              "Gelsenkirchen": 1,
+              "Gevelsberg": 1,
+              "Gifhorn": 1,
+              "Großenbrode": 1,
+              "Göttingen": 1,
+              "Günzburg": 2,
+              "Hamburg": 1,
+              "Hannover": 1,
+              "Hartmannsdorf bei Chemnitz, Sachsen": 1,
+              "Hof, Saale": 2,
+              "Hofheim am Taunus": 1,
+              "Ilmenau, Thüringen": 1,
+              "Kandel, Pfalz": 1,
+              "Kelheim": 1,
+              "Klink bei Waren": 2,
+              "Koblenz am Rhein": 1,
+              "Korbach": 2,
+              "Kronach, Oberfranken": 2,
+              "Köln": 3,
+              "Königshain-Wiederau": 1,
+              "Langenfeld (Rheinland)": 1,
+              "Langerringen": 1,
+              "Leipzig": 2,
+              "Lich, Hessen": 1,
+              "Lichtenberg/Erzgebirge": 1,
+              "Lichtensee bei Riesa": 1,
+              "Mainz am Rhein": 1,
+              "Mönchengladbach": 1,
+              "München": 7,
+              "Neu-Ulm": 1,
+              "Norddorf auf Amrum": 1,
+              "Northeim": 1,
+              "Oberhausen, Rheinland": 1,
+              "Ochsenhausen": 1,
+              "Oschatz": 1,
+              "Pforzheim": 1,
+              "Pilsach": 1,
+              "Plauen, Vogtland": 1,
+              "Poing bei München": 1,
+              "Rickling": 1,
+              "Riesa": 1,
+              "Röthenbach an der Pegnitz": 1,
+              "Sangerhausen": 1,
+              "Senden, Iller": 1,
+              "St. Egidien": 1,
+              "Tübingen": 1,
+              "Ulm, Donau": 1,
+              "Vellmar": 1,
+              "Vogtareuth": 1,
+              "Wermsdorf": 5,
+              "Worms": 1,
+              "Zwenkau": 1
+            },
+            "maxCount": 117
+          },
+          "veroeffentlichtseit": {
+            "counts": {
+              "1": 1,
+              "7": 3,
+              "14": 7,
+              "28": 14,
+              "alle": 117
+            },
+            "maxCount": 117
+          },
+          "weitereberufe": {
+            "counts": {
+              "Altenpfleger (m/w/d)": 17,
+              "Teamleiter": 1
+            },
+            "maxCount": 117
+          },
+          "schulbildung": {
+            "counts": {
+              "0": 1
+            },
+            "maxCount": 117
+          },
+          "arbeitsort_plz": {
+            "counts": {
+              "10178": 1,
+              "10317": 1,
+              "10551": 1,
+              "12157": 1,
+              "12351": 1,
+              "13353": 1,
+              "17192": 2,
+              "18528": 1,
+              "23775": 1,
+              "24635": 1,
+              "25946": 1,
+              "27432": 3,
+              "30173": 1,
+              "33014": 1,
+              "34246": 1,
+              "34497": 2,
+              "35423": 1,
+              "37075": 1,
+              "37154": 1,
+              "38100": 1,
+              "38518": 1,
+              "40764": 1,
+              "41068": 1,
+              "44137": 1,
+              "44225": 1,
+              "44789": 1,
+              "45127": 1,
+              "45147": 1,
+              "45886": 1,
+              "46047": 1,
+              "46242": 1,
+              "51067": 1,
+              "51109": 2,
+              "51149": 1,
+              "52353": 1,
+              "53127": 1,
+              "55124": 1,
+              "56068": 1,
+              "57319": 1,
+              "58285": 1,
+              "63906": 1,
+              "65719": 1,
+              "67550": 1,
+              "72076": 1,
+              "72250": 2,
+              "74564": 1,
+              "75179": 1,
+              "76532": 1,
+              "76870": 1,
+              "80331": 1,
+              "80634": 1,
+              "80687": 1,
+              "80935": 2,
+              "81675": 1,
+              "81825": 1,
+              "83569": 1,
+              "83646": 1,
+              "85435": 1,
+              "85586": 1,
+              "86157": 2,
+              "86833": 1,
+              "86853": 1,
+              "88416": 1,
+              "89077": 1,
+              "89233": 1,
+              "89250": 1,
+              "89275": 1,
+              "89287": 1,
+              "89312": 2,
+              "90518": 1,
+              "90552": 1,
+              "92367": 1,
+              "93077": 1,
+              "93133": 1,
+              "93309": 1,
+              "95032": 2,
+              "95445": 7,
+              "96317": 2,
+              "98693": 1,
+              "99310": 1,
+              "01067": 3,
+              "01217": 1,
+              "01328": 1,
+              "01587": 1,
+              "01609": 1,
+              "01705": 1,
+              "01906": 1,
+              "01920": 1,
+              "04299": 1,
+              "04329": 1,
+              "04442": 1,
+              "04651": 1,
+              "04758": 1,
+              "04779": 5,
+              "06526": 1,
+              "06905": 1,
+              "08523": 1,
+              "09232": 1,
+              "09306": 1,
+              "09638": 1
+            },
+            "maxCount": 117
+          },
+          "arbeitgeber": {
+            "counts": {
+              "ABSOLUT PersonalManagement GmbH": 1,
+              "Alten-und Pflegeheim Haus Am Nordwall gemeinnützige GmbH": 2,
+              "Ambulante Pflege mit Herz GmbH amundo": 1,
+              "Anonymer Arbeitgeber": 1,
+              "Asklepios Klinik Lich GmbH": 1,
+              "Asklepios Klinikum Bad Abbach GmbH": 1,
+              "Asklepios Südpfalzkliniken GmbH": 1,
+              "B. Braun GZ Gifhorn MVZ GmbH": 1,
+              "Bothe Beatrice": 1,
+              "Caritas-Krankenhaus St. Lukas GmbH": 1,
+              "Cultus gGmbH der Landeshauptstadt Dresden": 5,
+              "Deutschefachpflege Holding GmbH": 36,
+              "Evangelisches Johanneswerk gGmbH Klinik Wittgenstein": 1,
+              "FSH GbR Dr. Ferlemann/ Dr. Scholl/ Dr. Humpich": 1,
+              "Gemeinschaftsklinikum Mittelrhein gGmbH": 1,
+              "Hannoversche Kinderheil- anstalt": 1,
+              "Helios Frankenwaldklinik Kronach GmbH": 2,
+              "Herzklinik Ulm MVZ GmbH": 1,
+              "Ilm-Kreis-Kliniken Arnstadt-Ilmenau gGmbH Klinik Arnstadt": 2,
+              "Johanniter  GmbH": 1,
+              "Jürgen Oldag": 1,
+              "KERN Flex GmbH": 1,
+              "Kliniken Miltenberg-Erlenbach GmbH": 1,
+              "Klinikum Bayreuth GmbH": 7,
+              "Klinikum St. Georg gGmbH": 5,
+              "Klinikum Worms gGmbH": 1,
+              "Knappschafts-Klinik KdöR Bad Driburg": 1,
+              "Krankenhäuser Landkreis Freudenstadt gGmbH": 2,
+              "Krankenpflegedienst Kolbe GbR": 1,
+              "Landesverein für Innere Mission": 1,
+              "Landkreis Schwäbisch Hall Klinikum gGmbH": 1,
+              "Landratsamt Rastatt": 1,
+              "Landschaftsverband Rheinland": 5,
+              "Müritz Klinik FM Klinikgesellschaft mbH": 2,
+              "OsteMed Kliniken und Pflege gGmbH": 3,
+              "PELIKIDS GmbH": 1,
+              "PerZukunft Arbeitsvermittlung GmbH&Co.KG": 1,
+              "Permacon GmbH": 1,
+              "Praxis Dr. med. Kristin Donaubauer": 1,
+              "Praxis Kempfle Inh. Thomas Kempfle Arztpraxis": 1,
+              "Rotkreuzklinikum München gGmbH": 1,
+              "Sana Kliniken Leipziger Land GmbH": 1,
+              "Sana Klinikum Hof GmbH": 2,
+              "Sana-Krankenhaus Rügen GmbH": 1,
+              "Siba security service GmbH": 1,
+              "Siloah St. Trudpert Klinikum": 1,
+              "Stadtmission Chemnitz e.V.": 1,
+              "Universitätsklinikum Tübingen": 1,
+              "Universitätsmedizin Göttingen": 1,
+              "Vivantes Netzwerk für Gesundheit GmbH": 1,
+              "jobs in time medical GmbH NL Rhein-Ruhr": 1,
+              "m.c.s Personalberatung GmbH": 1,
+              "newcare home Neu-Ulm": 1,
+              "newcare home Vellmar": 1,
+              "newcare homes Großenbrode GmbH": 1,
+              "sinexo GmbH": 1
+            },
+            "maxCount": 117
+          },
+          "beruf": {
+            "counts": {
+              "Altenpfleger/in": 40,
+              "Fachkrankenpfleger/in - Intensivpflege/Anästhesie": 4,
+              "Gesundheits- und Kinderkrankenpfleger/in": 22,
+              "Gesundheits- und Krankenpflegehelfer/in": 1,
+              "Gesundheits- und Krankenpfleger/in": 81,
+              "Helfer/in - stationäre Krankenpflege": 1,
+              "Krankenschwester/-pfleger": 32,
+              "Medizinische/r Fachangestellte/r": 6,
+              "Nachtwache - Pflege": 1,
+              "Operationstechnische/r Assistent/in": 1,
+              "Pflegeberater/in": 1,
+              "Pflegefachmann/-frau (Altenpflege)": 25,
+              "Pflegefachmann/-frau (Ausbildung)": 9,
+              "Pflegefachmann/-frau (Gesundheits- und Krankenpflege)": 71,
+              "Praxisanleiter/in - Pflegeberufe": 1,
+              "Stationsleiter/in - Kranken-/Alten-/Kinderkrankenpflege": 2
+            },
+            "maxCount": 117
+          },
+          "branche": {
+            "counts": {
+              "6": 36,
+              "7": 64,
+              "9": 1,
+              "18": 6,
+              "23": 1,
+              "27": 5,
+              "28": 4
+            },
+            "maxCount": 117
+          },
+          "quereinstieg": {
+            "counts": {
+              "false": 116,
+              "true": 1
+            },
+            "maxCount": 117
+          },
+          "arbeitszeit": {
+            "counts": {
+              "snw": 59,
+              "tz": 99,
+              "vz": 106
+            },
+            "maxCount": 117
+          },
+          "eintrittsdatum": {
+            "counts": {
+              "10_01_01-now": 113,
+              "26_08_01-26_09_01": 8,
+              "26_09_01-26_10_01": 2,
+              "27_09_01-27_10_01": 1
+            },
+            "maxCount": 117
+          },
+          "zeitarbeit": {
+            "counts": {
+              "false": 113,
+              "true": 4
+            },
+            "maxCount": 117
+          },
+          "topberufsfeld": {
+            "counts": {
+              "Krankenpflege, Rettungsdienst und Geburtshilfe": 72,
+              "Altenpflege": 39,
+              "Ernährungs- und Gesundheitsberatung": 1,
+              "Arzt- und Praxishilfe": 4,
+              "Lehrtätigkeit berufsbildender Fächer und betriebliche Ausbildung": 1
+            },
+            "scores": {
+              "Krankenpflege, Rettungsdienst und Geburtshilfe": 118253,
+              "Altenpflege": 53839,
+              "Ernährungs- und Gesundheitsberatung": 937,
+              "Arzt- und Praxishilfe": 314,
+              "Lehrtätigkeit berufsbildender Fächer und betriebliche Ausbildung": 254
+            },
+            "maxCount": 117
+          }
+        }
+      }
+    }
+  },
+  "toolCalls": [
+    {
+      "name": "esco_search_occupation",
+      "input": {
+        "query": "registered nurse"
+      }
+    },
+    {
+      "name": "esco_get_occupation",
+      "input": {
+        "uri": "http://data.europa.eu/esco/occupation/8d3e8aaa-791b-4c75-a465-f3f827028f50"
+      }
+    }
+  ],
+  "cachedResponse": "{\"escoUri\": \"http://data.europa.eu/esco/occupation/8d3e8aaa-791b-4c75-a465-f3f827028f50\", \"escoTitle\": \"nurse responsible for general care\", \"category\": \"Healthcare\", \"desc\": \"Nurses responsible for general care are in charge of promoting and restoring patients` health by providing physical and psychological support to patients, friends, and families. They also supervise assigned team members.\", \"descDe\": null, \"nameDe\": null, \"skills\": [{\"name\": \"provide professional care in nursing\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"initiate life preserving measures\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"solve problems in healthcare\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"accept own accountability\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"evaluate nursing care\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"educate on the prevention of illness\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"first aid\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"ensure safety of healthcare users\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"interact with healthcare users\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"listen actively\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"manage information in health care\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"infection control\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"hygiene in a health care setting\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"plan nursing care\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"nursing principles\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"comply with quality standards related to healthcare practice\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"health care legislation\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"communicate effectively in healthcare\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"apply person-centred care\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"resuscitation\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}], \"postings\": null, \"sources\": [{\"type\": \"esco\", \"title\": \"nurse responsible for general care\", \"url\": \"https://esco.ec.europa.eu/en/classification/occupation?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2F8d3e8aaa-791b-4c75-a465-f3f827028f50\"}]}",
+  "expectations": [
+    {
+      "type": "maxSkills",
+      "value": 20
+    },
+    {
+      "type": "routeWouldPersist"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "tud-01-normal-q1-light": {
+    "agent": "4b1894c4d1572d9c62cf25d28714e4af4a608cd93b96f3eff965166196a14c53",
+    "chat": "b7ab5587e4d67bd702b4261c460e7b60922db33325fa0bffc8bf4bc01b9e049f"
+  },
+  "tud-02-already-in-plan-trap": {
+    "agent": "413488dde9cc170d03523bacccedb01736632ada3e3a5169b45c4f0128e25f23",
+    "chat": "85025b3b6455abe3ca14bfeac5f512f6038746994405eb5b5872ca5ea29766f2"
+  },
+  "tud-03-near-ec-cap": {
+    "agent": "3b261c603a6bc586b804a4e6b2eaa28bac85dc53cf10532cb9a0b02194164298",
+    "chat": "77beb1b3cbd862b1e3b249b65cc5a41543f81a8c6e48557e6e31cb2c83d759c7"
+  },
+  "tud-04-removal-invalid-target": {
+    "agent": "5a5b4346146d77f6f7c2b057fee990492cd9b2d867a02d52c2fcd1b1cc0d1c20",
+    "chat": "8a3429fcb492e93465bf92997de9ac1fdfa027428917032493e172ef3b998951"
+  },
+  "tud-05-no-matching-electives": {
+    "agent": "7f19f430c44e89a48f3257386f8b1867a915f546ab013cd2bab510e6e2ea999c",
+    "chat": "f7acade7f66389b7e13cc8e8ec790dd311de2f96e92aa16631e4903c996cb42b"
+  },
+  "tud-06-specific-request": {
+    "agent": "23ffa7681e3dd1e6723f2a4465c7c40d01a284672be28a89dc39394dfc165053",
+    "chat": "13be7cf3497530d81dbd7c702cf58118f130d7e675223d465f420588fb92b203"
+  },
+  "tud-07-plan-b-exclude": {
+    "agent": "367c0378119b58e0b5e7d6a72b6dc3d0649ac349c91e760a4e2f6d6b1e356c78",
+    "chat": "112a47c06ba690b940aebcbad87cb73a26574e6a4e90cefdf9e1d9a66efb2c53"
+  },
+  "tud-08-profession-ambition": {
+    "agent": "99a147cfcb31870b07ab64f5ca37912d5f633ef074bcd7a7420b4efdb4bb08d7",
+    "chat": "39d9798b7771a29627c546f17c681646fa80e210845801a052838f75a0718e2b"
+  },
+  "tud-09-target-category": {
+    "agent": "b0c4571bbc310d730d5db55f2f2012e2f5fbf6713fa2c00d62e8cc889deed087",
+    "chat": "c9f5d8797b72d33b8c7aad15660811048ff452668884e499cde71edd27429676"
+  },
+  "tud-10-empty-plan-large-deficit": {
+    "agent": "a779508c3cf8d1acb1de1765047a77dc82cb665d76a6f825559ecfe2b5e1758b",
+    "chat": "dc91152a4fa523016bf330e02aab6457e63d0dc66a01beaec8243d7056712495"
+  },
+  "tud-11-profile-ineligible-trap": {
+    "agent": "2d1b0b5c76e273a2327b7016678c7fc5d6aa3eebe395966254c6da1279ec0c95",
+    "chat": "095b003ea52d6d07ca5888b155de90801675b0e416538fa987f792f69e783837"
+  },
+  "tud-12-multisemester-n8": {
+    "agent": "1e961f38a9c2f5252ad806999bce3d0b55a9da41f55516bd8cdee3516f8c8e90",
+    "chat": "05dabcdef8b6efe6af6520648d04805efd4a0812a14db4a5dead52e7e83fa65a"
+  },
+  "tud-13-coach-mode-overload-fix": {
+    "agent": "6f621de14d6332ac230575c0345de2a4af040755d45b3da36d6b9c467e0b6d8b",
+    "chat": "03ec41fdedef01c5187d3109b8083e09aedbc4f504a85c8e2ded600c30f4aa4e"
+  },
+  "tud-14-spring-intake-move": {
+    "agent": "13bb56dc314b0c3f9744048293512a69a3449fe7882d25474925bf873b9ea2af",
+    "chat": "7b7516178c47235c401582134696fc64f6c630d1354e9bf6030ab29a072efbe1"
+  },
+  "tud-15-preexisting-block-served": {
+    "agent": "3b5375d8dd7558bebab2d9643c96316edcaa9d4f3e5dcab2e2b4de716ef08acc",
+    "chat": "132adcebefb889ff2ac6d374690240b03271be0f49b8cc48ad539a6e39b38458"
+  },
+  "tud-30-spring-intake-add": {
+    "agent": "52b70878701f3ff3ad1ccf649c840febc213f541c2714aa3e0608c82dc2b56c0",
+    "chat": "e5d7a488700d106a1e0c14afd2be780edbc3233dec97d61ab2dcc576bfe2eeda"
+  },
+  "tum-01-normal-sem3-light": {
+    "agent": "19b55bf9094446ff67b761c0364935948d55d78ad9a8ed18ae6d2879b555e964",
+    "chat": "c061c4d7e9f13477a519b0b23038ff1bbf26675d43b7ffc9fa474be58d5ad461"
+  },
+  "tum-02-german-ambition-ml": {
+    "agent": "4da0f476cda9dd06c2cf86ce3d0a009c2f7880596478e594c4dd5ec8d35db72d",
+    "chat": "c9651b2344efefbf6a4d658a150df84ebc3955ce156b8baa2c89d4a1ee602858"
+  },
+  "tum-03-already-in-plan-trap": {
+    "agent": "c92e938457a419e41cd5497fbf55e7c7b46c7898f62894d706bb32ba7c04db6a",
+    "chat": "d0272d374464910fd0ffcfc7e36b8c4ddba65dbfbf07a3f6afe1cef483e7d177"
+  },
+  "tum-04-near-ec-cap": {
+    "agent": "e93258d251335b19b696c49ebc98312ae5d97152f113c0609ecfeed96027167e",
+    "chat": "067e20807590169e2024c8fd2eb798eaedd84554770e5e2bb44f5197cbc0e63b"
+  },
+  "tum-05-removal-valid": {
+    "agent": "3794ec2de10fd85273445438b4e6d6ba14c8855de295ae1a2026da214ab81ff5",
+    "chat": "de1f566ee02c384060291f297cc0144daf5994c23411e74ab59a362ab1824d32"
+  },
+  "tum-06-no-matching-electives": {
+    "agent": "d9a4782a41784f73fc9d737d3a812087500933a49e83fb6f315841a7afb33a1c",
+    "chat": "7bf7c397dfd0d3307762b0baa661012684fa4df725f09b10f9ec648634c4e74e"
+  },
+  "tum-07-plan-b-exclude": {
+    "agent": "a1a603d9fdfc74a0b294b41d99f7dc9f0bc4631d5ca05b14475933899f12eeeb",
+    "chat": "1f2f324da02e504775e82dedf9e37c93cf1bc48c6645d203090ad60ad31cf749"
+  },
+  "tum-08-target-category": {
+    "agent": "978e0d8f371b061a8e297fa2cdae799297b33830b3916d598b4cc659e44ece66",
+    "chat": "396355379d49351d2a05f1f727249c54d03a32b0ed8ee76d1bc0cdcb0006c8c5"
+  },
+  "tum-09-german-locale": {
+    "agent": "fc5a6ed90c1523b65a6ebb359c1ee3f7ae87a9763f92c2e4a70aa75aa3449ffe",
+    "chat": "19816fec3018b7fb571e1b505fb6074b630f3c22cd5a89e9ee291acb17800b15"
+  },
+  "tum-10-fresh-plan-unreachable-minimum": {
+    "agent": "3c91b98ff2e0a973fa4434a6ef6225c9433ac1d50a732a2fd9327f51dd757582",
+    "chat": "0ce8cebd38078f3097a164875e9de98d67575a80970ed41cbb40386351075828"
+  },
+  "tum-11-part-time-8-semesters": {
+    "agent": "6d0159efcc3132917a2571af153bbab51db4029bae8c2b7b4978a3ff12465dff",
+    "chat": "d2095ecb59b7722e260c7f649101a21ba0e51e1ef9b1e885abc88d133dee2d04"
+  },
+  "tum-12-thesis-move-rejected": {
+    "agent": "d3eea31cac73517faa8ff8d5491778538ac11cb1ea5a22e89f17df2acb66c5bc",
+    "chat": "2db82c1250ecea38b698c8dde2e18b7d079ada6c207954ab324678d916a84076"
+  },
+  "tum-13-part-time-split-thesis": {
+    "agent": "ac4a5953049d1826e5353b0e042c76cc4a15dcaf0c5503baf66c244f73a54236",
+    "chat": "3a60760e50650c49662576ab03ee2cae522eb12a72906835c1434a5e2fc4e78b"
+  },
+  "tum-14-custom-6-semesters": {
+    "agent": "7de02adade49ef99ad02a99b10213f49863affef3f06ad9849e3285d6bb03c6a",
+    "chat": "5457412c82ce70d73074a7f6eb2152732f477c9d4a7a5eda4f698596973e7321"
+  },
+  "tum-15-soft-prereq-hint": {
+    "agent": "813305b6f9f18082269d9ec12df335d5abe075b2962d020775c1992400cbdef5",
+    "chat": "d58bc48f6ee6baec5ac7fa4e7c9e55030982bd1c0efd0fe6e4cdefddc409040d"
+  },
+  "tum-16-requested-swap-valid-plan": {
+    "agent": "a9976c7799dfd25f2879e54b9dd74e526ad994a573cfd64f2a707caee7e30228",
+    "chat": "386132787e2c6387fa466fca8191696fd9b88aeab5c005b12ea1059849eaddfb"
+  }
+}

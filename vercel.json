@@ -1,0 +1,131 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "crons": [
+    { "path": "/api/admin/monitor-scan", "schedule": "*/5 * * * *" },
+    { "path": "/api/admin/monitor-watch", "schedule": "*/5 * * * *" },
+    { "path": "/api/admin/integrations-cron", "schedule": "*/10 * * * *" }
+  ],
+  "regions": ["fra1"],
+  "ignoreCommand": "[ -z \"$VERCEL_GIT_PREVIOUS_SHA\" ] || [ \"$VERCEL_GIT_PREVIOUS_SHA\" = \"$VERCEL_GIT_COMMIT_SHA\" ] && exit 1; git diff --quiet \"$VERCEL_GIT_PREVIOUS_SHA\" HEAD -- ':(exclude)docs/' ':(exclude)NEXT-STEPS.md' 2>/dev/null; [ $? -eq 0 ] && exit 0 || exit 1",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "ae-planner-proxy.vercel.app" }],
+      "destination": "https://www.vetta.study/:path*",
+      "permanent": true
+    },
+    { "source": "/marketing", "destination": "/", "permanent": true },
+    { "source": "/marketing/privacy", "destination": "/site-privacy", "permanent": true },
+    { "source": "/marketing/:path*", "destination": "/:path*", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/api/v1", "destination": "/api/oeapi?resource=service&id=&sub=" },
+    { "source": "/api/v1/service", "destination": "/api/oeapi?resource=unknown&id=&sub=" },
+    { "source": "/api/v1/:resource", "destination": "/api/oeapi?resource=:resource&id=&sub=" },
+    { "source": "/api/v1/:resource/:id", "destination": "/api/oeapi?resource=:resource&id=:id&sub=" },
+    { "source": "/api/v1/:resource/:id/:sub", "destination": "/api/oeapi?resource=:resource&id=:id&sub=:sub" },
+    {
+      "source": "/",
+      "destination": "https://studyplanner-marketing-steel.vercel.app/"
+    },
+    {
+      "source": "/(contact|imprint|site-privacy|sitemap\\.xml|favicon\\.ico|og\\.png)",
+      "destination": "https://studyplanner-marketing-steel.vercel.app/$1"
+    },
+    {
+      "source": "/_astro/(.*)",
+      "destination": "https://studyplanner-marketing-steel.vercel.app/_astro/$1"
+    },
+    {
+      "source": "/((?!api(?:/|$)|assets(?:/|$)|@vite|@react-refresh|src(?:/|$)|node_modules(?:/|$)|robots\\.txt$|sitemap\\.xml$|favicon\\.ico$|.*\\.(?:png|jpg|jpeg|svg|webp|ico|txt|xml|json|woff2?)$).*)",
+      "destination": "/app.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/((?!api/lti/).*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains"
+        }
+      ]
+    },
+    {
+      "source": "/((?!$|contact$|imprint$|site-privacy$|_astro/|api/lti/).*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' https://clerk.vetta.study https://accounts.vetta.study https://*.clerk.accounts.dev https://*.clerk.com https://eu-assets.i.posthog.com; connect-src 'self' https://clerk.vetta.study https://accounts.vetta.study https://*.clerk.accounts.dev https://*.clerk.com https://eu.i.posthog.com https://*.sentry.io; frame-src https://clerk.vetta.study https://accounts.vetta.study https://*.clerk.accounts.dev https://*.clerk.com; worker-src 'self' blob:; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'"
+        }
+      ]
+    },
+    {
+      "source": "/api/lti/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/index.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/:slug/guide/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
+  ]
+}

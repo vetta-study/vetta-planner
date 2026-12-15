@@ -1,0 +1,180 @@
+/* Design tokens — geometry, elevation, surface, type stack. One value per
+   theme variant; components read them through `T` in src/lib/theme.js
+   (e.g. borderRadius: T.rCard → "var(--r-card)") and never hardcode a radius
+   or a shadow. Colour is NOT here: it stays in theme.js's `P`, which
+   applyBranding() / applyThemePalette() mutate per tenant. `--brand` is the
+   one bridge — set from P.cyan after branding resolves — so CSS-only rules
+   (focus ring, primary glow) follow the tenant colour without a second source.
+   Source of truth for the values: DESIGN.md. */
+
+/* ── Neutral defaults ──────────────────────────────────────────────────────
+   Close to, but NOT byte-identical with, the pre-2026-09 look: the token pass
+   collapsed ~60 hand-picked literals (3, 5, 7, 9, 20, 22px …) onto this scale,
+   so a neutral tenant sees a few rounded to the nearest step. Both live
+   tenants render a variant below, and TU Delft's frozen pages are pinned by
+   legacy-flat.css, so nothing in production reads these. They exist to keep a
+   future tenant sane, and to give the variants something to override. ── */
+:root {
+  --brand: #00a6d6;
+  --font: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+  --r-sm: 6px;
+  --r-md: 8px;
+  --r-btn: 4px;
+  --r-card: 12px;
+  --r-col: 12px;
+  --r-lg: 16px;
+  --r-modal: 16px;
+  --r-pill: 999px;
+  --shadow-card: none;
+  --shadow-card-hover: none;
+  --shadow-menu: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --shadow-modal: 0 8px 24px rgba(0, 0, 0, 0.14);
+  --shadow-chrome: 0 1px 3px rgba(0, 0, 0, 0.05);
+  --shadow-primary: none;
+  --chrome-bg: #ffffff;
+  --col-bg: #f8fafd;
+  --hover-bg: rgba(0, 0, 0, 0.04);
+  --tab-track: #f1f5f9;
+  --focus-outline: 2px solid #0065bd;
+}
+
+/* Global keyboard-focus indicator (WCAG 2.4.7). Lived in tum-theme.css until
+   2026-09-11; moved here so that file can be TUM-only. Elements that still set
+   inline outline:"none" must have that removed for this to take effect.
+
+   The element-qualified list mirrors index.html's own focus rule, which has
+   higher specificity than a bare :focus-visible and would otherwise win on
+   every button, link and input — leaving the token dead exactly where it
+   matters. index.html's `border-radius: 4px` is left alone: every control
+   that has a radius of its own sets it inline, and an inline style beats both
+   of these rules. */
+:focus-visible,
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: var(--focus-outline);
+  outline-offset: 2px;
+}
+
+/* ── Flat variant (TUM Corporate Design): sharp, no elevation ─────────────── */
+html[data-tenant="tum"] {
+  --r-sm: 0px;
+  --r-md: 0px;
+  --r-btn: 0px;
+  --r-card: 0px;
+  --r-col: 0px;
+  --r-lg: 0px;
+  --r-modal: 0px;
+  --r-pill: 0px;
+  --shadow-card: none;
+  --shadow-card-hover: none;
+  --shadow-menu: none;
+  --shadow-modal: none;
+  --shadow-chrome: none;
+  --shadow-primary: none;
+}
+
+/* ── Mist variant (TU Delft · Cool mist). Screen only: the PDF export in
+   index.html's @media print block is frozen and must not pick these up. ── */
+@media screen {
+  html[data-theme="mist"] {
+    --font: "DM Sans Variable", "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --page-bg: #f2f4f8;
+    --ink: #121619;
+    --line: rgba(20, 35, 60, 0.08);
+    --r-sm: 8px;
+    --r-md: 10px;
+    --r-btn: 10px;
+    --r-card: 14px;
+    /* Equal to --r-lg/--r-modal on purpose: the approved canvas draws the
+       period column panel at 18px in 64 places across 24 boards, the same
+       radius it gives modals. Kept as its own token so the column panel can
+       diverge later without moving every dialog. */
+    --r-col: 18px;
+    --r-lg: 18px;
+    --r-modal: 18px;
+    --r-pill: 999px;
+    --shadow-card: 0 1px 2px rgba(20, 35, 60, 0.04), 0 4px 14px rgba(20, 35, 60, 0.05);
+    --shadow-card-hover: 0 2px 4px rgba(20, 35, 60, 0.05), 0 12px 28px rgba(20, 35, 60, 0.1);
+    --shadow-menu: 0 12px 32px rgba(20, 35, 60, 0.16), 0 2px 6px rgba(20, 35, 60, 0.06);
+    --shadow-modal: 0 24px 64px rgba(20, 35, 60, 0.22), 0 4px 12px rgba(20, 35, 60, 0.08);
+    --shadow-chrome: none;
+    --shadow-primary: 0 1px 2px color-mix(in srgb, var(--brand) 30%, transparent),
+      0 6px 16px color-mix(in srgb, var(--brand) 25%, transparent);
+    --chrome-bg: rgba(255, 255, 255, 0.82);
+    --col-bg: #e4e8ef;
+    --hover-bg: rgba(20, 35, 60, 0.06);
+    --tab-track: #dde1e6;
+    --focus-outline: 2px solid var(--brand);
+  }
+  html[data-theme="mist"] body {
+    background: var(--page-bg);
+    color: var(--ink);
+    font-family: var(--font);
+    font-feature-settings: normal;
+    letter-spacing: 0;
+  }
+  html[data-theme="mist"] button,
+  html[data-theme="mist"] input,
+  html[data-theme="mist"] select,
+  html[data-theme="mist"] textarea {
+    font-family: var(--font);
+  }
+  /* Numbers: DM Sans 700, tabular — replaces the corporate Plex Mono hook. */
+  html[data-theme="mist"] .tum-num,
+  html[data-theme="mist"] [data-num] {
+    font-family: var(--font);
+    font-variant-numeric: tabular-nums;
+  }
+  /* Glass chrome. The inline background reads var(--chrome-bg); the blur can
+     only live here (no inline equivalent worth the duplication). */
+  html[data-theme="mist"] .chrome-bar,
+  html[data-theme="mist"] .plan-header,
+  html[data-theme="mist"] .wizard-header,
+  html[data-theme="mist"] .cfg-header {
+    -webkit-backdrop-filter: blur(12px) saturate(180%);
+    backdrop-filter: blur(12px) saturate(180%);
+    border-bottom: 1px solid var(--line);
+  }
+  @supports not (backdrop-filter: blur(1px)) {
+    html[data-theme="mist"] {
+      --chrome-bg: #ffffff;
+    }
+  }
+  @media (prefers-reduced-transparency: reduce) {
+    html[data-theme="mist"] {
+      --chrome-bg: #ffffff;
+    }
+  }
+  @media (max-width: 700px) {
+    html[data-theme="mist"] {
+      --chrome-bg: #ffffff;
+    }
+    html[data-theme="mist"] .chrome-bar,
+    html[data-theme="mist"] .plan-header,
+    html[data-theme="mist"] .wizard-header,
+    html[data-theme="mist"] .cfg-header {
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+    }
+  }
+  /* Cards lift on hover / keyboard focus inside them. index.html's
+     prefers-reduced-motion rule already zeroes every transition-duration. */
+  html[data-theme="mist"] .plan-card {
+    box-shadow: var(--shadow-card);
+    transition: box-shadow 120ms ease-out, background 0.4s, outline-color 0.3s;
+  }
+  html[data-theme="mist"] .plan-card:hover,
+  html[data-theme="mist"] .plan-card:focus-within {
+    box-shadow: var(--shadow-card-hover);
+  }
+  html[data-theme="mist"] .menu-row:hover {
+    background: var(--hover-bg);
+  }
+  html[data-theme="mist"] button:disabled {
+    box-shadow: none;
+  }
+}

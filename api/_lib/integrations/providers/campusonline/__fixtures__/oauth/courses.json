@@ -1,0 +1,36 @@
+{
+  "_synthetic": true,
+  "_sources": {
+    "rooms": "room_code, seats_sitting, floor, address, usage, arch_name: research notes 00-api-landscape-research.md section 1 (NavigaTUM scraper of Connectum, [D])",
+    "everything else": "CAMPUSonline community naming, a guess [U]: field names live in oauthFields.js and change with the first real recording"
+  },
+  "items": [
+    {
+      "id": 11,
+      "moduleCode": "MW1420",
+      "title": {
+        "en": "Fluid Mechanics",
+        "de": "Strömungsmechanik"
+      },
+      "ects": 5
+    },
+    {
+      "id": 12,
+      "moduleCode": "MW9999",
+      "title": {
+        "en": "Flow Laboratory",
+        "de": "Strömungspraktikum"
+      },
+      "ects": "6"
+    },
+    {
+      "id": 13,
+      "moduleCode": "XX0001",
+      "title": {
+        "en": "Not ours"
+      },
+      "ects": 3
+    }
+  ],
+  "total": 3
+}

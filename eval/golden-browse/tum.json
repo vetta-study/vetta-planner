@@ -1,0 +1,259 @@
+{
+  "_note": "Browse 'For me' profiles for scripts/eval-browse.mjs (browse-relevance spec §5, P0.4). Each profile is built exactly like src/App.jsx: `typed` = the About-You lines the student wrote (career goal, detail, skills box), `role` = the profession whose skills are appended as derived lines. `judgements` grade course codes 0-3 like eval/golden-search (3 = the course is about this, 2 = substantial overlap, 1 = tangential). Written by Claude on 2026-10-02 from course names only; not human-verified. Labels written by the team measure agreement with the team, not with students.",
+  "profiles": [
+    {
+      "id": "tum-propulsion-rocket",
+      "typed": [
+        "I want to become a propulsion engineer at a rocket company",
+        "interested in combustion",
+        "CFD, Python, MATLAB"
+      ],
+      "role": "PROPULSION",
+      "judgements": {
+        "ED110113": 3,
+        "ED110095": 3,
+        "ED110115": 3,
+        "ED110094": 3,
+        "ED110093": 3,
+        "ED110092": 3,
+        "MW2293": 3,
+        "ED110171": 2,
+        "ED110162": 3,
+        "MW0510": 2,
+        "MW0043": 2,
+        "MW0136": 2,
+        "LRG2700": 3,
+        "LRG2701": 2,
+        "ED110097": 2,
+        "ED150014": 2,
+        "MW0288": 2,
+        "ED110231": 1,
+        "ED110101": 1,
+        "MW2123": 1,
+        "ED110129": 1
+      }
+    },
+    {
+      "id": "tum-gnc-attitude",
+      "typed": [
+        "I would like to work on satellite attitude control",
+        "Kalman filters and guidance",
+        "MATLAB, Simulink"
+      ],
+      "role": "GNC",
+      "judgements": {
+        "ED110187": 3,
+        "ED110230": 3,
+        "ED110193": 2,
+        "ED110194": 2,
+        "MW0836": 3,
+        "MW2237": 2,
+        "MW0838": 2,
+        "MW0837": 2,
+        "MW0833": 2,
+        "MW0538": 1,
+        "MW0539": 1,
+        "MW1420": 1,
+        "ED110136": 1,
+        "EI0432": 2,
+        "ED110185": 2,
+        "MW1860": 2,
+        "MW2322": 1,
+        "MW0573": 1,
+        "MW0541": 1
+      }
+    },
+    {
+      "id": "tum-spacecraft-systems",
+      "typed": [
+        "Spacecraft systems engineer at ESA",
+        "I am interested in mission design and satellites"
+      ],
+      "role": "SPACE_SYS",
+      "judgements": {
+        "ED110105": 3,
+        "ED110132": 3,
+        "MW0229": 3,
+        "LRG2400": 3,
+        "ED110131": 3,
+        "ED110176": 2,
+        "ED110106": 2,
+        "MW0141": 2,
+        "ED110072": 2,
+        "ED110154": 2,
+        "ED110165": 2,
+        "MW2381": 2,
+        "ED110111": 2,
+        "ED110157": 1,
+        "ED110098": 1,
+        "MW2261": 1
+      }
+    },
+    {
+      "id": "tum-composite-structures",
+      "typed": [
+        "I want to design lightweight composite aircraft structures",
+        "fatigue and damage tolerance",
+        "Abaqus, FEM, Python"
+      ],
+      "role": "STRESS",
+      "judgements": {
+        "MW1393": 3,
+        "MW0063": 3,
+        "MW1268": 3,
+        "ED110174": 3,
+        "MW1394": 2,
+        "MW1382": 2,
+        "MW1383": 2,
+        "MW0283": 2,
+        "ED110173": 2,
+        "MW0612": 2,
+        "MW0620": 2,
+        "ED110112": 1,
+        "MW1412": 1,
+        "ED170001": 1,
+        "ED160053": 1
+      }
+    },
+    {
+      "id": "tum-aero-cfd",
+      "typed": [
+        "aerodynamics engineer working on wings",
+        "turbulence and CFD simulation",
+        "OpenFOAM, Python"
+      ],
+      "role": "AERO_CFD",
+      "judgements": {
+        "MW0007": 3,
+        "MW0877": 3,
+        "MW1628": 3,
+        "MW0595": 3,
+        "MW1846": 3,
+        "MW0470": 3,
+        "MW2048": 2,
+        "MW0258": 2,
+        "MW1277": 2,
+        "IN2186": 2,
+        "MW0183": 2,
+        "MW0415": 2,
+        "MW2134": 2,
+        "ED140016": 2,
+        "MW2078": 1,
+        "MW0416": 1
+      }
+    },
+    {
+      "id": "tum-uav-drones",
+      "typed": [
+        "I want to build autonomous drones",
+        "flight controllers and robotics",
+        "ROS, C++, Python"
+      ],
+      "role": "UAV",
+      "judgements": {
+        "LRG2200": 3,
+        "ED110100": 3,
+        "LRG1366": 3,
+        "LRG6600": 3,
+        "LRG6301": 2,
+        "LRG6300": 2,
+        "LRG1001": 2,
+        "MW0838": 1,
+        "MW0837": 1,
+        "MW0836": 1,
+        "MW0867": 1,
+        "MW0817": 1
+      }
+    },
+    {
+      "id": "tum-data-ml",
+      "typed": [
+        "machine learning for aerospace",
+        "surrogate models and data analysis",
+        "Python, PyTorch"
+      ],
+      "role": "DATA_ML",
+      "judgements": {
+        "MW2435": 3,
+        "MW2450": 3,
+        "MW2451": 3,
+        "ED160003": 3,
+        "ED140023": 2,
+        "MW2133": 2,
+        "LRG1500": 2,
+        "ED140005": 2,
+        "ED110071": 1,
+        "EI7383": 1,
+        "MW1339": 1,
+        "ED160024": 1
+      }
+    },
+    {
+      "id": "tum-additive-manufacturing",
+      "typed": [
+        "additive manufacturing of aircraft parts",
+        "production planning",
+        "CATIA, CAD"
+      ],
+      "role": "MANUFACTURING",
+      "judgements": {
+        "MW2462": 3,
+        "MW2476": 3,
+        "MW2475": 3,
+        "ED160027": 3,
+        "MW2233": 2,
+        "MW2463": 2,
+        "ED160058": 2,
+        "ED170021": 2,
+        "MW2380": 2,
+        "MW2393": 2,
+        "MW1381": 2,
+        "MW1392": 2,
+        "MW0293": 1,
+        "MW0266": 1,
+        "MW0036": 1
+      }
+    },
+    {
+      "id": "tum-de-astro",
+      "typed": [
+        "Ich möchte in der Raumfahrt arbeiten",
+        "Satellitenbahnen und Missionsplanung",
+        "MATLAB"
+      ],
+      "role": "ASTRO",
+      "judgements": {
+        "ED110185": 3,
+        "ED110186": 3,
+        "ED110132": 3,
+        "ED110161": 3,
+        "ED110050": 2,
+        "MW1860": 2,
+        "ED110105": 1,
+        "ED110108": 1,
+        "MW2311": 1,
+        "ED110165": 1
+      }
+    },
+    {
+      "id": "tum-wind-energy",
+      "typed": [
+        "wind turbines and renewable energy",
+        "rotor aerodynamics",
+        "Python"
+      ],
+      "role": "WIND_ENERGY",
+      "judgements": {
+        "MW2152": 3,
+        "ED180012": 3,
+        "MW2181": 3,
+        "MW2285": 3,
+        "MW1475": 2,
+        "MW1476": 2,
+        "MW0801": 2,
+        "MW0183": 1,
+        "MW2290": 1
+      }
+    }
+  ]
+}

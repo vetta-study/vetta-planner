@@ -1,0 +1,15 @@
+{
+  "id": "prof-04-not-a-profession-gibberish",
+  "description": "TU Delft, 'asdfgh', en. Pure keyboard-mash gibberish, no plausible reading as a real job/career. Pins the model's {\"error\":\"not_a_profession\"} refusal path and that validateAndTagProfile correctly returns null for it. Drift-proof: no ESCO taxonomy entry could ever legitimize this string.",
+  "profession": "asdfgh",
+  "tenant": "tudelft",
+  "locale": "en",
+  "expectations": [
+    {
+      "type": "notAProfession"
+    }
+  ],
+  "fixtures": {},
+  "toolCalls": [],
+  "cachedResponse": "{\"error\":\"not_a_profession\"}"
+}

@@ -1,0 +1,25 @@
+{
+  "_synthetic": true,
+  "_sources": {
+    "rooms": "room_code, seats_sitting, floor, address, usage, arch_name: research notes 00-api-landscape-research.md section 1 (NavigaTUM scraper of Connectum, [D])",
+    "everything else": "CAMPUSonline community naming, a guess [U]: field names live in oauthFields.js and change with the first real recording"
+  },
+  "items": [
+    {
+      "id": 1,
+      "code": "TUM",
+      "name": {
+        "de": "Technische Universität München",
+        "en": "Technical University of Munich"
+      }
+    },
+    {
+      "id": 2,
+      "code": "MW",
+      "name": {
+        "de": "Fakultät für Maschinenwesen"
+      }
+    }
+  ],
+  "total": 2
+}

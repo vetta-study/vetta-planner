@@ -1,0 +1,398 @@
+{
+  "id": "tud-03-near-ec-cap",
+  "description": "TU Delft plan already at 59 EC (band 60-65) — only a few EC of headroom left.",
+  "tenant": "tudelft",
+  "tenantId": null,
+  "plan": [
+    {
+      "course": {
+        "code": "AE0001",
+        "name": "AE Core",
+        "ec": 6,
+        "quarters": [
+          1
+        ],
+        "span": 1,
+        "type": "core",
+        "category": "core",
+        "prereqs": [],
+        "tags": [],
+        "tracks": [
+          "ASM"
+        ]
+      },
+      "assignedQ": 1,
+      "displayType": "core"
+    },
+    {
+      "course": {
+        "code": "AEPPD1",
+        "name": "PPD 1",
+        "ec": 4,
+        "quarters": [
+          1
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "ppd",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL10",
+        "name": "FILL10",
+        "ec": 10,
+        "quarters": [
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL11",
+        "name": "FILL11",
+        "ec": 10,
+        "quarters": [
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL12",
+        "name": "FILL12",
+        "ec": 10,
+        "quarters": [
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL13",
+        "name": "FILL13",
+        "ec": 10,
+        "quarters": [
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL14",
+        "name": "FILL14",
+        "ec": 9,
+        "quarters": [
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    }
+  ],
+  "rulesConfig": {
+    "minTotalEC": 60,
+    "maxTotalEC": 65,
+    "ppdMin": 4,
+    "ppdMax": 12,
+    "quarterLabel": "Q"
+  },
+  "allCourses": [
+    {
+      "code": "AE0001",
+      "name": "AE Core",
+      "ec": 6,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "core",
+      "category": "core",
+      "prereqs": [],
+      "tags": [],
+      "tracks": [
+        "ASM"
+      ]
+    },
+    {
+      "code": "AEPPD1",
+      "name": "PPD 1",
+      "ec": 4,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "ppd",
+      "prereqs": [],
+      "tags": []
+    },
+    {
+      "code": "AEPPD2",
+      "name": "PPD 2",
+      "ec": 4,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "ppd",
+      "prereqs": [],
+      "tags": []
+    },
+    {
+      "code": "AE1101",
+      "name": "Aerodynamics I",
+      "ec": 6,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": [
+        "aerodynamics",
+        "cfd"
+      ]
+    },
+    {
+      "code": "AE1102",
+      "name": "Structural Mechanics",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": [
+        "structures",
+        "fea"
+      ]
+    },
+    {
+      "code": "AE1103",
+      "name": "Flight Control Systems",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [
+        "AE1101"
+      ],
+      "tags": [
+        "controls",
+        "robotics"
+      ]
+    },
+    {
+      "code": "AE1104",
+      "name": "Propulsion Fundamentals",
+      "ec": 6,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": [
+        "propulsion"
+      ]
+    },
+    {
+      "code": "AE1105",
+      "name": "Machine Learning for Aerospace",
+      "ec": 5,
+      "quarters": [
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [
+        "AE1102"
+      ],
+      "tags": [
+        "ML",
+        "data"
+      ]
+    },
+    {
+      "code": "AE1106",
+      "name": "Spacecraft Systems Engineering",
+      "ec": 6,
+      "quarters": [
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": [
+        "space",
+        "systems"
+      ]
+    },
+    {
+      "code": "AE1107",
+      "name": "Sustainable Aviation",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": [
+        "sustainability"
+      ]
+    },
+    {
+      "code": "AE1108",
+      "name": "Aircraft Design",
+      "ec": 6,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": [
+        "design"
+      ]
+    },
+    {
+      "code": "AE1109",
+      "name": "Autonomous Systems",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": [
+        "ML",
+        "controls"
+      ]
+    },
+    {
+      "code": "AE1110",
+      "name": "Wing Design",
+      "ec": 6,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": [
+        "aerodynamics",
+        "design"
+      ]
+    },
+    {
+      "code": "AE1111",
+      "name": "Spacecraft Structures",
+      "ec": 5,
+      "quarters": [
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": [
+        "structures",
+        "space"
+      ]
+    },
+    {
+      "code": "AE1112",
+      "name": "Computational Fluid Dynamics",
+      "ec": 6,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": [
+        "cfd",
+        "systems"
+      ]
+    }
+  ],
+  "intent": {
+    "trackCode": "ASM",
+    "profileCode": "MM",
+    "interests": "design",
+    "ambitions": "",
+    "skills": ""
+  },
+  "track": "ASM",
+  "profile": "MM",
+  "promptOpts": {
+    "tenantName": "TU Delft",
+    "trackName": "Aerospace Structures & Materials",
+    "profileName": "Multidisciplinary"
+  },
+  "cachedResponse": "{\"reasoning\":\"Small elective closes the remaining EC gap without overshooting the band.\",\"courses\":[{\"code\":\"AE1109\",\"reason\":\"Small EC top-up, stays within the band\"}],\"remove\":[]}",
+  "expectations": [
+    {
+      "type": "verifierOk"
+    },
+    {
+      "type": "maxEC",
+      "value": 65
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+.vercel
+.gstack/
+node_modules
+dist
+.env
+.env.local
+.env.*.local
+*.log
+.env*.local
+
+# MCP: shared server list is committed (env-var expansion only, no secrets).
+# Personal overrides go in .mcp.local.json.
+.mcp.local.json
+
+# Claude Code — share skills/hooks/settings/agents, keep personal/session files local
+.claude/*
+!.claude/skills/
+!.claude/hooks/
+!.claude/settings.json
+!.claude/agents/
+
+# Browser/QA session dumps and scratch screenshots
+.playwright-mcp/
+screeshots_courses/
+
+# LaTeX / personal notes — not part of the app
+*.tex
+*.aux
+*.pdf
+lighthouse-*.json
+
+# Keys / credentials — the 2026 "vercel keys.txt" leak. Ignore the CLASS, not
+# just that one filename: the near-miss ("vercel keys 2.txt", "creds.txt") is
+# exactly how this recurs. This only stops an accidental `git add .`; the real
+# enforcement is .githooks/pre-commit, which `git add -f` cannot bypass.
+"vercel keys.txt"
+vercel\ keys.txt
+*keys*.txt
+*key*.txt
+*credential*.txt
+*creds*.txt
+*secret*.txt
+*password*.txt
+*recovery*code*.txt
+*backup*code*.txt
+*keys*.csv
+*secret*.csv
+*keys*.json
+*secret*.json
+*credential*.json
+
+# Regenerable TUM catalogue extraction artifacts (rebuild via
+# scripts/extract-tum-xlsx.js + scripts/extract-tum-modulhandbuch.js)
+scripts/catalogues/.tum-*-extract.json
+.env.new-neon.local
+
+# Rollback dumps from scripts/migrations/*.js's down() steps — timestamped
+# data snapshots, not something to commit.
+scripts/migrations/backups/
+
+# Pre-delete dumps from scripts/purge-user-tenant-data.mjs — contain real plan
+# and event rows for one user. Never commit.
+.backups/
+
+# Timestamped output from scripts/eval-suggestions.mjs — regenerable via
+# `npm run eval:suggestions`, not something to commit.
+eval/reports/
+# Timestamped output from the profession eval harness — regenerable via
+# `npm run eval:professions`, not something to commit.
+eval/reports-professions/
+# Timestamped output from the prospect-scout eval harness — regenerable via
+# `npm run eval:prospect-scout`, not something to commit.
+eval/reports-prospect-scout/
+# Timestamped output from scripts/eval-search.mjs — regenerable via
+# `npm run eval:search`, not something to commit. The committed reference is
+# eval/golden-search/baseline.json.
+eval/reports-search/
+# Timestamped output from scripts/eval-browse.mjs — regenerable via
+# `npm run eval:browse`. The committed reference is eval/golden-browse/baseline.json.
+eval/reports-browse/
+
+# Source PDFs/xlsx consumed by the TUM extraction scripts — one-time
+# reference material, not needed at runtime, not worth bloating git history.
+TUM_files/
+
+# Agentic OS (Obsidian plugin) — build output + generated vault content.
+# docs/.obsidian/ itself stays git-tracked; only these subpaths are excluded.
+docs/.obsidian/plugins/agentic-os/
+docs/graph-imports/
+docs/dashboard-runs/
+
+# graphify build output/cache (regenerable via `/graphify docs --obsidian --obsidian-dir docs/graph-imports`).
+/graphify-out/
+docs/graphify-out/
+
+# repro/debug secrets
+_repro_secrets.json
+_repro_tmp*.mjs
+
+.env*
+
+# Generated from the approved rows of prospect_people by scripts/people-export.mjs.
+# Regenerable, and a second copy of personal contact data does not belong in git
+# history — the queue it feeds (docs/prospects/outreach-queue.json) is tracked.
+docs/prospects/people-contacts.json
+
+.env*
+
+# MCP T1 spike bearer key (MCP_SPIKE_KEY). Local only — never commit.
+.spike-key.local
+
+# Founding/company documents (equity splits, pricing, personal)
+docs/founding/

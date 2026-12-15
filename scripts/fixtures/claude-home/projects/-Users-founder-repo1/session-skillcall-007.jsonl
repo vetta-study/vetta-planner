@@ -1,0 +1,3 @@
+{"type":"user","timestamp":"2026-06-05T12:00:00.000Z","cwd":"/Users/founder/repo1","gitBranch":"main","sessionId":"session-skillcall-007","message":{"role":"user","content":"Review this PR please"}}
+{"type":"assistant","timestamp":"2026-06-05T12:00:03.000Z","sessionId":"session-skillcall-007","message":{"role":"assistant","model":"claude-sonnet-5","usage":{"input_tokens":20,"output_tokens":10,"cache_read_input_tokens":0},"content":[{"type":"tool_use","id":"toolu_7","name":"Skill","input":{"skill":"pr-review"}}]}}
+{"type":"ai-title","timestamp":"2026-06-05T12:00:04.000Z","sessionId":"session-skillcall-007","aiTitle":"Review PR with pr-review skill"}

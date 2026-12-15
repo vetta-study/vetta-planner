@@ -1,0 +1,132 @@
+{
+  "rulesConfig": {
+    "configVersion": 1,
+    "minTotalEC": 120,
+    "maxTotalEC": 120,
+    "maxTotalECHard": 125,
+    "maxTotalECAdvice": 120,
+    "y1Only": false,
+    "quarterLabel": "Q",
+    "quarterOverloadEC": 20,
+    "quarterUnderloadEC": 10,
+    "checkCompulsoryCodes": true,
+    "aiHeuristics": {
+      "defaultPeriodEc": 10,
+      "codePrefix": "IDEM"
+    },
+    "planStructure": {
+      "modes": ["fullTime"],
+      "baseCount": 8,
+      "customMin": 8,
+      "customMax": 8,
+      "periodsPerYear": 4
+    },
+    "categoryMinimums": [
+      { "category": "theme_ipd", "label": "IPD theme courses (choose 3)", "min": 15, "tracks": ["IPD"] },
+      { "category": "theme_dfi", "label": "DfI theme courses (choose 3)", "min": 15, "tracks": ["DFI"] },
+      { "category": "theme_spd", "label": "SPD theme courses (choose 2)", "min": 10, "tracks": ["SPD"] },
+      { "category": "theme_spd", "label": "SPD theme courses (choose 3)", "min": 15, "tracks": ["SPD24"] },
+      {
+        "category": "elective_studio",
+        "label": "Elective design studio (choose 1)",
+        "min": 10,
+        "tracks": ["DFI", "SPD", "SPD24"]
+      },
+      { "category": "thesis", "label": "Graduation project", "min": 30, "max": 30 }
+    ],
+    "timetable": { "slotsPerYear": 4 }
+  },
+  "featureFlags": {
+    "configVersion": 1,
+    "pseudonymousStudents": true,
+    "publicPlanner": true,
+    "multiSemester": true,
+    "softTheme": true,
+    "intakeChoice": false,
+    "prereqsEnforced": false,
+    "borrowedElectives": false,
+    "hideProfileFilter": false,
+    "hidePlanB": true,
+    "hideSubmit": true,
+    "hideInbox": true,
+    "exportAdvisoryOnly": true,
+    "timetable": false,
+    "timetableCatalogue": false,
+    "calendarFeed": false,
+    "integrations": false,
+    "personalCalendarImport": false,
+    "publicApi": false,
+    "studyguide": true,
+    "archiveOfferings": false,
+    "catalogueDbMaster": false,
+    "studyguideProgrammes": false,
+    "studyguideYears": false,
+    "lti": false
+  },
+  "displayConfig": {
+    "configVersion": 1,
+    "officialCourseUrl": "https://studyguide.tudelft.nl/courses/study-guide/educations/{externalId}",
+    "studyguide": {
+      "academicYear": "2026-27",
+      "legacyTrackRedirects": {
+        "DFI": "programme/dfi",
+        "IPD": "programme/ipd",
+        "SPD": "programme/spd",
+        "SPD24": "programme/spd/regulation/TER-2026-27-SPD2024"
+      }
+    },
+    "pageTitle": "Study Planner — TU Delft IDE",
+    "termScheme": {
+      "count": 4,
+      "label": "Q",
+      "labels": ["Sep-Nov", "Nov-Jan", "Feb-Apr", "Apr-Jun"],
+      "y1y2Split": false
+    },
+    "thesisName": "Graduation project",
+    "aiPromptVocab": {
+      "termWord": "quarter",
+      "trackWord": "programme"
+    },
+    "categoryLabels": {
+      "theme_ipd": "IPD theme",
+      "theme_dfi": "DfI theme",
+      "theme_spd": "SPD theme",
+      "elective_studio": "Elective studio",
+      "thesis": "Graduation project"
+    },
+    "categoryColors": {
+      "theme_ipd": "cyan",
+      "theme_dfi": "me",
+      "theme_spd": "cyanDk",
+      "elective_studio": "navy",
+      "thesis": "purple"
+    },
+    "professionSet": "ide",
+    "rulesNotes": [
+      "Theme courses: IPD chooses 3 of 9, DfI 3 of 8, SPD 2 of 6 (SPD 2024 programme: 3 of 8). DfI and SPD also choose 1 elective design studio in Q3-Q4 (TER 2026-27 Appendix 1, Art. 2a-4b).",
+      "If two of your electives share a timeslot, the Director of Education decides which one you get. The planner does not check timeslots (TER Art. 12a.7).",
+      "The graduation project starts at the beginning of semester 4 at the earliest, once you have at least 60 EC, including both faculty core courses, your programme courses, two Design Studios and two theme courses (TER Art. 12d.5).",
+      "You may take extra theme courses of your own or another IDE programme as free electives, but not another programme's programme courses or Design Studios (TER Appendix 1, Art. 5.2-5.3).",
+      "Free electives: at most one internship (IDEM400, 15 EC, from semester 3), at most 6 EC of language courses, and at most 15 EC for any single course taken outside TU Delft (TER Art. 12d.1, 12e.1; Appendix 1, Art. 5.4-5.5).",
+      "Equivalent courses cannot both count: IDEM3102 = IDEM3102-26, IDEM3201 = IDEM3102-26, IDEM3202 = IDEM3104, IDEM2222 = IDEM310, IDEM2224 = IDEM309 (TER 2026-27 Appendix 1).",
+      "Year 2? Put the courses you took in year 1 into the Year 1 tab so the checks count them."
+    ],
+    "copy": {
+      "Pick a specialisation track. Your plan validates live against the TU Delft MSc AE rules (60–65 EC) as you build it.": "Pick your programme. Your plan is checked live against the IDE TER 2026-27 as you build it.",
+      "Select your Track": "Select your programme",
+      "Choose the specialisation that matches your goals.": "Choose the master's programme you are enrolled in.",
+      "e.g. Python simulation, experimental techniques, flight mechanics...": "e.g. user research, prototyping, sustainability, service design...",
+      "The engineering discipline (structures, avionics, space, etc.)": "The design field (product, interaction, strategy, etc.)",
+      "e.g. Astronaut": "e.g. Design researcher",
+      "My profile": "My programme",
+      "All profiles": "All programmes",
+      "It is recommended to have a minimum of 12 EC and a maximum of 19 EC for each quarter.": "Register for at most 20 EC per quarter (TER Art. 12a.3); more needs written permission from the Director of Education.",
+      "The total amount of EC to collect in the first year is 60 EC, hence 120 EC in two years.": "The programme is 120 EC over two years: 60 EC per year is the nominal load.",
+      "The student can slightly exceed the first year 60 EC amount, but it is recommended to discuss it with the track coordinator.": "If you plan more than 60 EC in a year, check with your academic counsellor.",
+      "In Step 2, the student can write preferences, ambitions and skills, or pick a target profession from the list. For each profession, the skills shown are pulled from the most-requested skills in LinkedIn job postings for that role. These reach the AI only when the student presses ": "In Step 2, the student can write preferences, ambitions and skills, or pick a target career from the list. Career roles and skills are written from the IDE programme descriptions. These reach the AI only when the student presses ",
+      "AE4XXX (missing)": "IDEMXXXX (missing)",
+      "Hide profile-specific courses you cannot take": "Hide other programmes' courses you cannot take",
+      "Generated by AE Planner ({url}). Not an official university document.": "Generated by Study Planner ({url}). Not an official university document."
+    }
+  }
+}

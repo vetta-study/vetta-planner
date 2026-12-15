@@ -1,0 +1,403 @@
+[
+  {
+    "id": "tud-code-01-ae4202",
+    "query": "AE4202",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "AE4202": 3 },
+    "notes": "Exact module code (CFD for Aerospace Engineers)."
+  },
+  {
+    "id": "tud-code-02-ae4asm510-lowercase",
+    "query": "ae4asm510",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "AE4ASM510": 3 },
+    "notes": "Lower-case module code."
+  },
+  {
+    "id": "tud-code-03-ae4w09",
+    "query": "AE4W09",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "AE4W09": 3 },
+    "notes": "Code with a letter in the middle (wind track)."
+  },
+  {
+    "id": "tud-code-04-ae4asm-family",
+    "query": "AE4ASM",
+    "lang": "en",
+    "type": "exact",
+    "judgements": {
+      "AE4ASM003": 3, "AE4ASM005": 3, "AE4ASM010": 3, "AE4ASM110-22": 3, "AE4ASM515-22": 3, "AE4ASM521-26": 3,
+      "AE4ASM106": 3, "AE4ASM108": 3, "AE4ASM109": 3, "AE4ASM506": 3, "AE4ASM524": 3, "AE4ASM525": 3,
+      "AE4ASM526": 3, "AE4ASM503": 3, "AE4ASM504": 3, "AE4ASM510": 3, "AE4ASM511": 3, "AE4ASM514TU": 3,
+      "AE4ASM517": 3, "AE4ASM520": 3, "AE4ASM522": 3, "AE4ASM103": 3, "AE4ASM505": 3, "AE4ASM527": 3,
+      "AE4ASM105": 3
+    },
+    "notes": "Code-family prefix: any live AE4ASM course is a correct first answer."
+  },
+  {
+    "id": "tud-code-05-sc42001",
+    "query": "SC42001",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "SC42001": 3 },
+    "notes": "Exact code of a borrowed (non-AE) course."
+  },
+  {
+    "id": "tud-code-06-ae-4202-split",
+    "query": "AE 4202",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "AE4202": 3 },
+    "notes": "Code typed with a space between faculty prefix and number."
+  },
+  {
+    "id": "tud-code-07-wm0320tu",
+    "query": "WM0320TU",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "WM0320TU": 3 },
+    "notes": "Exact code with a letter suffix."
+  },
+  {
+    "id": "tud-title-01-viscous-flows",
+    "query": "Viscous Flows",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "AE4120": 3 },
+    "notes": "Exact title."
+  },
+  {
+    "id": "tud-title-02-hypersonic-aerodynamics",
+    "query": "Hypersonic Aerodynamics",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "AE4143": 3 },
+    "notes": "Exact title."
+  },
+  {
+    "id": "tud-title-03-space-debris-tracking",
+    "query": "Space Debris Tracking and Mitigation",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "AE4898": 3 },
+    "notes": "Exact long title."
+  },
+  {
+    "id": "tud-title-04-fundamentals-of-astrodynamics",
+    "query": "Fundamentals of Astrodynamics",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "AE4874-I": 3, "AE4868-25": 1, "AE4894": 1 },
+    "notes": "Exact title."
+  },
+  {
+    "id": "tud-title-05-fatigue-of-structures",
+    "query": "Fatigue of Structures and Materials",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "AE4ASM005": 3 },
+    "notes": "Exact title."
+  },
+  {
+    "id": "tud-title-06-air-traffic-management",
+    "query": "Air Traffic Management",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "AE4321-15": 3 },
+    "notes": "Exact title (atc acronym territory)."
+  },
+  {
+    "id": "tud-title-07-wind-turbine-design",
+    "query": "Wind Turbine Design",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "AE4W09": 3, "AE4W02TU": 1, "AE4W21-14": 1 },
+    "notes": "Exact title."
+  },
+  {
+    "id": "tud-typo-01-aeroelasticty",
+    "query": "aeroelasticty",
+    "lang": "en",
+    "type": "typo",
+    "judgements": { "AE4ASM506": 3, "AE4ASM522": 3, "AE4W21-14": 3, "AE4117": 1 },
+    "notes": "Dropped letter; three aeroelasticity titles."
+  },
+  {
+    "id": "tud-typo-02-turbomachinary",
+    "query": "turbomachinary",
+    "lang": "en",
+    "type": "typo",
+    "judgements": { "AE4206-24": 3, "AE4238": 1 },
+    "notes": "Vowel swap."
+  },
+  {
+    "id": "tud-typo-03-astrodynamcis",
+    "query": "astrodynamcis",
+    "lang": "en",
+    "type": "typo",
+    "judgements": { "AE4874-I": 3, "AE4868-25": 3, "AE4894": 3, "AE4889": 3 },
+    "notes": "Transposition; four astrodynamics titles."
+  },
+  {
+    "id": "tud-typo-04-compsite-structures",
+    "query": "compsite structures",
+    "lang": "en",
+    "type": "typo",
+    "judgements": { "AE4ASM510": 3, "AE4ASM109": 3, "AE4ASM110-22": 1, "AE4ASM520": 1 },
+    "notes": "Dropped letter in the first word."
+  },
+  {
+    "id": "tud-typo-05-helicoptor",
+    "query": "helicoptor",
+    "lang": "en",
+    "type": "typo",
+    "judgements": { "AE4314-21": 3 },
+    "notes": "Common misspelling."
+  },
+  {
+    "id": "tud-typo-06-fatige",
+    "query": "fatige",
+    "lang": "en",
+    "type": "typo",
+    "judgements": { "AE4ASM005": 3, "AE4ASM504": 1 },
+    "notes": "Dropped letter in a short word."
+  },
+  {
+    "id": "tud-topic-01-wind-energy",
+    "query": "wind energy",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "AE4T40": 3, "AE4W31": 3, "AE4W02TU": 3, "AE4W09": 3, "AE4W32": 3, "AE4W21-14": 3,
+      "AE4135": 2,
+      "TPM413A": 1, "AP3141": 1
+    },
+    "notes": "Wind energy track."
+  },
+  {
+    "id": "tud-topic-02-cfd",
+    "query": "CFD",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "AE4202": 3, "ME45155": 3, "AE4136-24": 3, "AE4139": 3,
+      "ME45042": 1, "AE4130-22": 1, "AE4320": 1
+    },
+    "notes": "CFD / computational fluid dynamics in the title."
+  },
+  {
+    "id": "tud-topic-03-machine-learning",
+    "query": "machine learning",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "EE4685": 3, "ME44312": 3, "MS43040": 3, "RO47002": 3, "WI4635": 3, "EE4C12": 3, "WI4630": 3,
+      "AE4353": 2, "AE4350": 2, "AE4ASM527": 2, "RO47019": 2, "RO47021": 2, "CS4205": 2,
+      "TPM411A": 1, "AE4320": 1, "AE4422-20": 1
+    },
+    "notes": "Machine learning / statistical learning in the title = 3; AI/intelligent-control courses 2."
+  },
+  {
+    "id": "tud-topic-04-composites",
+    "query": "composites",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "AE4ASM110-22": 3, "AE4ASM520": 3, "AE4ASM510": 3, "AE4ASM109": 3,
+      "AE4ASM005": 1
+    },
+    "notes": "Composite in the title."
+  },
+  {
+    "id": "tud-topic-05-flight-control",
+    "query": "flight control",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "AE4301": 3, "AE4301P": 3, "AE4351": 3, "AE4311": 3,
+      "AE4314-21": 2, "AE4322-24": 2, "AE4320": 2, "AE4304": 2,
+      "AE4316": 1, "AE4302": 1, "AE4304P": 1
+    },
+    "notes": "Flight control."
+  },
+  {
+    "id": "tud-topic-06-satellite",
+    "query": "satellite",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "AE4872": 3, "AE4900": 3, "AE4902": 3, "AE4901": 3, "AE4ASM524": 3, "AE4ASM526": 3,
+      "AE4S12-23": 2, "AE4874-I": 2, "AE4894": 2, "AE4868-25": 2, "AE4896": 2, "AE4898": 2, "AE4904": 2,
+      "AE4302": 1
+    },
+    "notes": "Satellite / spacecraft subsystem courses."
+  },
+  {
+    "id": "tud-topic-07-sustainability",
+    "query": "sustainability",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "AE4006E": 3, "TPM033A": 3, "TPM413A": 3, "TPM403SET": 3, "TPM0931SET": 3,
+      "AE4462-17": 2, "TPM0637SET": 2, "WM0353TU": 2,
+      "AP3141": 1, "AE4130-22": 1, "AE4238": 1, "AE4W02TU": 1
+    },
+    "notes": "Sustainab* in the title = 3; climate/emissions 2."
+  },
+  {
+    "id": "tud-topic-08-entrepreneurship",
+    "query": "entrepreneurship",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "MOT9611": 3, "TPM402A": 3, "TPM404B": 3, "TPM406A": 3, "TPM415C": 3, "TPM403SET": 3, "TPM401A": 3,
+      "TPM409A": 3, "CME4400": 3,
+      "TPM408A": 2, "TPM411A": 2, "TPM412A": 2, "TPM413A": 2, "TPM414A": 2, "TPM420A": 2, "TPM425B": 2,
+      "TPM416A": 2,
+      "TPM405A": 1
+    },
+    "notes": "Entrepreneur* in the title = 3; start-up courses 2."
+  },
+  {
+    "id": "tud-topic-09-ethics",
+    "query": "ethics",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "WM0353TU": 3, "WM0320TU": 3, "WM1401TU": 3, "WM1402TU": 3, "WM0329TU": 3, "WM0324LR": 3, "WM1301TU": 3,
+      "WM1028AM": 3, "WM0375TU": 3, "WM0376TU": 3, "WM1302TU": 3,
+      "TPM029A": 1
+    },
+    "notes": "Ethics in the title."
+  },
+  {
+    "id": "tud-topic-10-hydrogen",
+    "query": "hydrogen",
+    "lang": "en",
+    "type": "topic",
+    "judgements": { "SET3085": 3, "ME45203": 2, "SET3135": 2, "AE4262": 1, "ME45204": 1 },
+    "notes": "Hydrogen technology; fuel cells / electrolysers 2."
+  },
+  {
+    "id": "tud-topic-11-turbulence",
+    "query": "turbulence",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "ME45030": 3,
+      "AE4139": 2, "AE4120": 2, "ME45155": 2,
+      "AE4202": 1, "AE4130-22": 1, "AE4262": 1, "ME45026": 1
+    },
+    "notes": "Turbulence."
+  },
+  {
+    "id": "tud-topic-12-structural-health-monitoring",
+    "query": "structural health monitoring",
+    "lang": "en",
+    "type": "topic",
+    "judgements": { "AE4ASM109": 3, "AE4ASM108": 2, "AE4ASM504": 2, "AE4ASM005": 1 },
+    "notes": "SHM / NDT."
+  },
+  {
+    "id": "tud-cross-01-windenergie",
+    "query": "Windenergie",
+    "lang": "de",
+    "type": "crosslingual",
+    "judgements": {
+      "AE4T40": 3, "AE4W31": 3, "AE4W02TU": 3, "AE4W09": 3, "AE4W32": 3, "AE4W21-14": 3,
+      "AE4135": 2,
+      "TPM413A": 1, "AP3141": 1
+    },
+    "notes": "German/Dutch compound for wind energy; TU Delft has no German text, so this is the S3 vocabulary gap."
+  },
+  {
+    "id": "tud-cross-02-stromungsmechanik",
+    "query": "Strömungsmechanik",
+    "lang": "de",
+    "type": "crosslingual",
+    "judgements": {
+      "ME45042": 3, "AE4120": 3,
+      "AE4202": 2, "ME45155": 2, "AE4136-24": 2, "AE4139": 2, "ME45030": 2, "AE4140": 2, "AE4261-26": 2,
+      "AE4130-22": 1, "ME45026": 1, "AP3181": 1, "AE4180": 1
+    },
+    "notes": "German query on an English-only catalogue (fluid mechanics)."
+  },
+  {
+    "id": "tud-cross-03-duurzaamheid",
+    "query": "duurzaamheid",
+    "lang": "nl",
+    "type": "crosslingual",
+    "judgements": {
+      "AE4006E": 3, "TPM033A": 3, "TPM413A": 3, "TPM403SET": 3, "TPM0931SET": 3,
+      "AE4462-17": 2, "TPM0637SET": 2, "WM0353TU": 2,
+      "AP3141": 1, "AE4130-22": 1, "AE4238": 1, "AE4W02TU": 1
+    },
+    "notes": "Dutch 'sustainability'."
+  },
+  {
+    "id": "tud-cross-04-raumfahrt",
+    "query": "Raumfahrt",
+    "lang": "de",
+    "type": "crosslingual",
+    "judgements": {
+      "AE4S12-23": 3, "AE4903": 3, "AE4902": 3, "AE4900": 3, "AE4901": 3, "AE4896": 3, "AE4904": 3, "AE4898": 3,
+      "AE4897-25": 3, "AE4874-I": 3, "AE4872": 3, "AE4ASM524": 3, "AE4ASM525": 3, "AE4ASM526": 3,
+      "AE4890-11": 2, "AE4876-24": 2, "AE4868-25": 2, "AE4894": 2, "AE4870A": 2, "AE4889": 2
+    },
+    "notes": "German 'spaceflight'."
+  },
+  {
+    "id": "tud-nl-01-how-do-wind-turbines-work",
+    "query": "how do wind turbines work",
+    "lang": "en",
+    "type": "nl",
+    "judgements": {
+      "AE4W02TU": 3,
+      "AE4W09": 2, "AE4W21-14": 2, "AE4135": 2, "AE4W32": 2,
+      "AE4T40": 1, "AE4W31": 1
+    },
+    "notes": "Question-shaped query; the introduction course is the best answer."
+  },
+  {
+    "id": "tud-nl-02-i-want-to-learn-machine-learning",
+    "query": "I want to learn machine learning",
+    "lang": "en",
+    "type": "nl",
+    "judgements": {
+      "EE4685": 3, "ME44312": 3, "MS43040": 3, "RO47002": 3, "WI4635": 3, "EE4C12": 3, "WI4630": 3,
+      "AE4353": 2, "AE4350": 2, "AE4ASM527": 2, "RO47019": 2, "RO47021": 2, "CS4205": 2,
+      "TPM411A": 1, "AE4320": 1, "AE4422-20": 1
+    },
+    "notes": "Sentence form of tud-topic-03."
+  },
+  {
+    "id": "tud-nl-03-courses-about-space-debris",
+    "query": "courses about space debris",
+    "lang": "en",
+    "type": "nl",
+    "judgements": { "AE4898": 3, "AE4874-I": 1, "AE4872": 1 },
+    "notes": "Filler words 'courses about'."
+  },
+  {
+    "id": "tud-nl-04-what-is-aeroelasticity",
+    "query": "what is aeroelasticity",
+    "lang": "en",
+    "type": "nl",
+    "judgements": { "AE4ASM506": 3, "AE4ASM522": 3, "AE4W21-14": 3, "AE4117": 1 },
+    "notes": "Question-shaped query."
+  },
+  {
+    "id": "tud-compound-01-windturbine",
+    "query": "windturbine",
+    "lang": "nl",
+    "type": "compound",
+    "judgements": {
+      "AE4W02TU": 3, "AE4W09": 3, "AE4W21-14": 3,
+      "AE4W32": 2, "AE4W31": 2, "AE4135": 2
+    },
+    "notes": "Dutch/German closed compound of 'wind turbine'."
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://unpkg.com/knip@latest/schema.json",
+  "entry": [
+    "api/**/*.js",
+    "scripts/**/*.{js,mjs}",
+    "db/client.js"
+  ],
+  "project": ["src/**/*.{js,jsx}", "api/**/*.js", "db/**/*.js", "scripts/**/*.{js,mjs}"],
+  "ignoreBinaries": ["k6"],
+  "rules": {
+    "duplicates": "off"
+  }
+}

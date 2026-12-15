@@ -1,0 +1,113 @@
+{
+  "_synthetic": true,
+  "_note": "SYNTHETIC: composed from the response shapes scripts/tum-timetable-fetch.mjs reads (docs/integrations/02-data-model.md, shapes marked [V], verified 2026-10-03). The founder's real cache (%TEMP%\\tum-timetable-fetch\\tumonline.json) was not available to the build; replace with trimmed recordings (<= 10 courses, public data only). Never named 'recorded' in a test.",
+  "totalCount": 2,
+  "courseGroupDtos": [
+    {
+      "name": "Gruppe 1",
+      "appointmentDtos": [
+        {
+          "timestampFrom": {
+            "value": "2026-10-13T14:00"
+          },
+          "timestampTo": {
+            "value": "2026-10-13T17:00"
+          },
+          "appointmentEventTypeDto": {
+            "key": "A",
+            "name": {
+              "value": "Abhaltung"
+            }
+          },
+          "appointmentStatusType": "CONFIRMED",
+          "resourceName": "Lab A"
+        },
+        {
+          "timestampFrom": {
+            "value": "2026-10-27T14:00"
+          },
+          "timestampTo": {
+            "value": "2026-10-27T17:00"
+          },
+          "appointmentEventTypeDto": {
+            "key": "A",
+            "name": {
+              "value": "Abhaltung"
+            }
+          },
+          "appointmentStatusType": "CONFIRMED",
+          "resourceName": "Lab A"
+        },
+        {
+          "timestampFrom": {
+            "value": "2026-11-10T14:00"
+          },
+          "timestampTo": {
+            "value": "2026-11-10T17:00"
+          },
+          "appointmentEventTypeDto": {
+            "key": "A",
+            "name": {
+              "value": "Abhaltung"
+            }
+          },
+          "appointmentStatusType": "CONFIRMED",
+          "resourceName": "Lab A"
+        }
+      ]
+    },
+    {
+      "name": "Gruppe 2",
+      "appointmentDtos": [
+        {
+          "timestampFrom": {
+            "value": "2026-10-20T14:00"
+          },
+          "timestampTo": {
+            "value": "2026-10-20T17:00"
+          },
+          "appointmentEventTypeDto": {
+            "key": "A",
+            "name": {
+              "value": "Abhaltung"
+            }
+          },
+          "appointmentStatusType": "CONFIRMED",
+          "resourceName": "Lab B"
+        },
+        {
+          "timestampFrom": {
+            "value": "2026-11-03T14:00"
+          },
+          "timestampTo": {
+            "value": "2026-11-03T17:00"
+          },
+          "appointmentEventTypeDto": {
+            "key": "A",
+            "name": {
+              "value": "Abhaltung"
+            }
+          },
+          "appointmentStatusType": "CONFIRMED",
+          "resourceName": "Lab B"
+        },
+        {
+          "timestampFrom": {
+            "value": "2026-11-17T14:00"
+          },
+          "timestampTo": {
+            "value": "2026-11-17T17:00"
+          },
+          "appointmentEventTypeDto": {
+            "key": "A",
+            "name": {
+              "value": "Abhaltung"
+            }
+          },
+          "appointmentStatusType": "CONFIRMED",
+          "resourceName": "Lab B"
+        }
+      ]
+    }
+  ]
+}

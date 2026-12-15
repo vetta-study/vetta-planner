@@ -1,0 +1,5 @@
+module_code,kind,group,weekday,start,end,weeks,room
+MW1420,lecture,,1,09:45,11:15,all,"Hörsaal ""A"", 1st floor"
+MW1420,tutorial,A,2,14:00,15:30,1;3;5,R1
+MW1420,tutorial,B,2,16:00,17:30,1;3;5,R2
+MW9999,lab,,4,10:00,12:00,2;4,Lab 3

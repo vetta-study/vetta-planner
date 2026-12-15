@@ -1,0 +1,99 @@
+{
+  "id": "prof-07-fabricated-posting-count",
+  "description": "TU Delft, 'aerospace engineer'. Model returns a plausible profile but fabricates postings.count (99999) that does not match the real job_postings_search fixture (maxErgebnisse: 1) for the same query. validateAndTagProfile must null out `postings` entirely rather than trust the model's number. One skill still carries surviving taxonomy provenance (verbatim ESCO essential-skill title) and the ESCO source URL is genuinely observed, so the profile is NOT a total rejection: it should still validate with source 'agent_verified'.",
+  "_note": "Hand-authored fixture, not recorded from a live agent run (ESCO occupation URI, skill titles, and job-posting text below are plausible but invented for test purposes). Do not attempt to 're-record' this case against the live ESCO/Arbeitsagentur APIs — the fixture URLs are derived directly from api/_lib/professionTools.js's fetchJson URL-building code (see toolCalls below), not copied from a real response.",
+  "profession": "aerospace engineer",
+  "tenant": "tudelft",
+  "locale": "en",
+  "budgets": { "grounded": 1, "external": 10 },
+  "toolCalls": [
+    {
+      "name": "esco_search_occupation",
+      "input": { "query": "aerospace engineer" }
+    },
+    {
+      "name": "esco_get_occupation",
+      "input": { "uri": "http://data.europa.eu/esco/occupation/00030d09-2b3a-4efd-97dd-f19540dd0ba6" }
+    },
+    {
+      "name": "job_postings_search",
+      "input": { "query": "Luft- und Raumfahrt Ingenieur", "size": 5 }
+    },
+    {
+      "name": "job_posting_details",
+      "input": { "refs": ["10000-1234567890-S"] }
+    }
+  ],
+  "fixtures": {
+    "https://ec.europa.eu/esco/api/search?text=aerospace%20engineer&language=en&type=occupation&limit=5": {
+      "status": 200,
+      "body": {
+        "_embedded": {
+          "results": [
+            {
+              "title": "aerospace engineer",
+              "uri": "http://data.europa.eu/esco/occupation/00030d09-2b3a-4efd-97dd-f19540dd0ba6",
+              "alternativeLabel": { "en": ["aerospace design engineer", "spacecraft engineer"] },
+              "preferredLabel": { "de": "Luft- und Raumfahrtingenieur" }
+            }
+          ]
+        }
+      }
+    },
+    "https://ec.europa.eu/esco/api/resource/occupation?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2F00030d09-2b3a-4efd-97dd-f19540dd0ba6&language=en": {
+      "status": 200,
+      "body": {
+        "title": "aerospace engineer",
+        "description": {
+          "en": {
+            "literal": "Aerospace engineers design, develop, maintain and test the performance of civil and military aircraft, missiles, satellites and spacecraft."
+          }
+        },
+        "_links": {
+          "hasEssentialSkill": [
+            { "title": "structural analysis" },
+            { "title": "aerodynamics" },
+            { "title": "systems engineering" }
+          ],
+          "hasOptionalSkill": [{ "title": "project management" }]
+        }
+      }
+    },
+    "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobs?was=Luft-%20und%20Raumfahrt%20Ingenieur&size=5": {
+      "status": 200,
+      "body": {
+        "maxErgebnisse": 1,
+        "stellenangebote": [
+          {
+            "refnr": "10000-1234567890-S",
+            "titel": "Luft- und Raumfahrtingenieur (m/w/d)",
+            "arbeitgeber": "Beispiel Luftfahrttechnik GmbH",
+            "arbeitsort": { "ort": "München" },
+            "beruf": "Luft- und Raumfahrttechnik"
+          }
+        ]
+      }
+    },
+    "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/MTAwMDAtMTIzNDU2Nzg5MC1T": {
+      "status": 200,
+      "body": {
+        "titel": "Luft- und Raumfahrtingenieur (m/w/d)",
+        "arbeitgeber": "Beispiel Luftfahrttechnik GmbH",
+        "hauptberuf": "Luft- und Raumfahrttechnik",
+        "stellenangebotsBeschreibung": "Wir suchen einen Ingenieur mit Erfahrung in der Konstruktion von Flugzeugstrukturen und Systemintegration im Luft- und Raumfahrtbereich. Idealerweise Kenntnisse in CATIA und Kompositwerkstoffen."
+      }
+    }
+  },
+  "cachedResponse": "{\"escoUri\":\"http://data.europa.eu/esco/occupation/00030d09-2b3a-4efd-97dd-f19540dd0ba6\",\"escoTitle\":\"aerospace engineer\",\"category\":\"engineering\",\"desc\":\"Aerospace engineers design, develop, maintain and test the performance of civil and military aircraft, missiles, satellites and spacecraft.\",\"descDe\":null,\"nameDe\":null,\"skills\":[{\"name\":\"Structural analysis\",\"nameDe\":null,\"provenance\":\"taxonomy\",\"evidence\":null},{\"name\":\"Aircraft structure certification\",\"nameDe\":null,\"provenance\":\"postings\",\"evidence\":\"Erfahrung in der Konstruktion von Flugzeugstrukturen\"},{\"name\":\"Project management\",\"nameDe\":null,\"provenance\":\"ai_estimate\",\"evidence\":null}],\"postings\":{\"query\":\"Luft- und Raumfahrt Ingenieur\",\"count\":99999,\"source\":\"arbeitsagentur\"},\"sources\":[{\"type\":\"esco\",\"title\":\"aerospace engineer\",\"url\":\"https://esco.ec.europa.eu/en/classification/occupation?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2F00030d09-2b3a-4efd-97dd-f19540dd0ba6\"},{\"type\":\"arbeitsagentur\",\"title\":\"Luft- und Raumfahrtingenieur (m/w/d)\",\"url\":\"https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1234567890-S\"}]}",
+  "expectations": [
+    { "type": "postingsCountMatches", "value": null },
+    { "type": "routeWouldPersist" },
+    { "type": "sourceIs", "value": "agent_verified" }
+  ],
+  "liveExpectations": [
+    { "type": "postingsCountMatches", "value": 1 },
+    { "type": "routeWouldPersist" },
+    { "type": "sourceIs", "value": "agent_verified" }
+  ],
+  "knownFailing": false
+}

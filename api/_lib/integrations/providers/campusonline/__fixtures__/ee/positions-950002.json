@@ -1,0 +1,25 @@
+{
+  "_synthetic": true,
+  "_note": "SYNTHETIC: composed from the response shapes scripts/tum-timetable-fetch.mjs reads (docs/integrations/02-data-model.md, shapes marked [V], verified 2026-10-03). The founder's real cache (%TEMP%\\tum-timetable-fetch\\tumonline.json) was not available to the build; replace with trimmed recordings (<= 10 courses, public data only). Never named 'recorded' in a test.",
+  "resource": [
+    {
+      "content": {
+        "coCurriculumPositionDto": {
+          "studyNameInfoDto": {
+            "curriculumVersionId": 5344
+          },
+          "curriculumPositionPathDto": {
+            "path": [
+              {
+                "description": {
+                  "value": "Module node"
+                },
+                "designation": "MW9999"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

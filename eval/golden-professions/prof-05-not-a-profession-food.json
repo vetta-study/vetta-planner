@@ -1,0 +1,2533 @@
+{
+  "id": "prof-05-not-a-profession-food",
+  "description": "TU Delft, 'pizza', en. Live mode requires the agent to reject the object noun instead of reinterpreting it as a worker. Replay mode keeps the older evidence-backed pizzaiolo response as a validator fixture.",
+  "profession": "pizza",
+  "tenant": "tudelft",
+  "locale": "en",
+  "liveExpectations": [
+    {
+      "type": "notAProfession"
+    }
+  ],
+  "fixtures": {
+    "https://ec.europa.eu/esco/api/search?language=en&limit=5&text=pizza&type=occupation": {
+      "status": 200,
+      "body": {
+        "total": 2,
+        "offset": 0,
+        "limit": 5,
+        "text": "pizza",
+        "language": "en",
+        "type": [
+          "occupation"
+        ],
+        "isInScheme": null,
+        "facet": null,
+        "_links": {
+          "self": {
+            "href": "https://ec.europa.eu/esco/api/search?text=pizza&type=occupation&limit=5&offset=0&full=false&viewObsolete=false&language=en"
+          }
+        },
+        "_embedded": {
+          "results": [
+            {
+              "className": "Occupation",
+              "classId": "http://data.europa.eu/esco/model#Occupation",
+              "uri": "http://data.europa.eu/esco/occupation/a02a1117-212f-4a49-b21a-d3b971e00e48",
+              "searchHit": "Pizzaiolos are responsible for preparing and cooking pizzas.",
+              "title": "pizzaiolo",
+              "preferredLabel": {
+                "de": "Pizzabäcker/Pizzabäckerin",
+                "no": "pizzabaker",
+                "fi": "pizzakokki",
+                "en-us": "pizzaiolo",
+                "pt": "Pizzaiolo/Pizzaiola",
+                "bg": "готвач пици/готвачка пици",
+                "lt": "picų kepėjas",
+                "hr": "pizza majstor/pizza majstorica",
+                "lv": "picu cepējs",
+                "fr": "pizzaiolo",
+                "hu": "pizzasütő",
+                "sk": "pizzér/pizzérka",
+                "sl": "picopek/picopekinja",
+                "ga": "cócaire píotsaí",
+                "sv": "pizzabagare",
+                "el": "παρασκευαστής πίτσας/παρασκευάστρια πίτσας",
+                "mt": "pizzar",
+                "en": "pizzaiolo",
+                "is": "pítsubakari",
+                "it": "pizzaiolo/pizzaiola",
+                "es": "pizzero/pizzera",
+                "et": "pitsaküpsetaja",
+                "cs": "pekař pizzy/pekařka pizzy",
+                "ar": "طاهي البيتزا / طاهية البيتزا",
+                "pl": "pizzer",
+                "da": "pizzabager",
+                "ro": "bucătar preparare pizza/bucătăreasă preparare pizza",
+                "nl": "pizzaiolo"
+              },
+              "isTopConceptInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations"
+              ],
+              "code": "9411.1",
+              "isInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations",
+                "http://data.europa.eu/esco/concept-scheme/occupations"
+              ],
+              "broaderIscoGroup": [
+                "http://data.europa.eu/esco/isco/C9411"
+              ],
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/a02a1117-212f-4a49-b21a-d3b971e00e48&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/a02a1117-212f-4a49-b21a-d3b971e00e48",
+                  "title": "pizzaiolo"
+                }
+              }
+            },
+            {
+              "className": "Occupation",
+              "classId": "http://data.europa.eu/esco/model#Occupation",
+              "uri": "http://data.europa.eu/esco/occupation/0c408028-c48f-4df8-ba5d-c3d3be15f5a2",
+              "searchHit": "pizza delivery person",
+              "title": "delivery driver",
+              "preferredLabel": {
+                "de": "Lieferfahrer/Lieferfahrerin",
+                "no": "sjåfør, vareleveranse",
+                "fi": "lähettiautonkuljettaja",
+                "en-us": "delivery driver",
+                "pt": "Motorista de entregas",
+                "bg": "шофьор, доставка на стоки с автомобил",
+                "lt": "išvežiotojas",
+                "hr": "vozač/vozačica dostavnog automobila",
+                "lv": "furgona vadītājs",
+                "fr": "chauffeur-livreur/chauffeuse-livreuse",
+                "hu": "futár",
+                "sk": "vodič dodávkového vozidla/vodička dodávkového vozidla",
+                "sl": "voznik dostavljavec/voznica dostavljavka",
+                "ga": "tiománaí seachadta",
+                "sv": "budbilsförare",
+                "el": "οδηγός οχημάτων παράδοσης",
+                "mt": "sewwieq tal-kunsinni bil-karozza/sewwieqa tal-kunsinni bil-karozza",
+                "en": "delivery driver",
+                "is": "bílasendill",
+                "it": "fattorino/fattorina",
+                "es": "conductor de vehículo de reparto/conductora de vehículo de reparto",
+                "et": "kullerauto juht",
+                "cs": "řidič automobilu poskytující doručovatelské služby/řidička automobilu poskytující doručovatelské služby",
+                "ar": "سائق التوصيل / سائقة التوصيل",
+                "pl": "kierowca samochodu dostawczego",
+                "da": "chauffør - vareudbringning",
+                "ro": "șofer livrări",
+                "nl": "koerier"
+              },
+              "isTopConceptInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations"
+              ],
+              "code": "8322.2",
+              "isInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations",
+                "http://data.europa.eu/esco/concept-scheme/occupations"
+              ],
+              "broaderIscoGroup": [
+                "http://data.europa.eu/esco/isco/C8322"
+              ],
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/0c408028-c48f-4df8-ba5d-c3d3be15f5a2&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/0c408028-c48f-4df8-ba5d-c3d3be15f5a2",
+                  "title": "delivery driver"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "https://ec.europa.eu/esco/api/resource/occupation?language=en&uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2Fa02a1117-212f-4a49-b21a-d3b971e00e48": {
+      "status": 200,
+      "body": {
+        "className": "Occupation",
+        "classId": "http://data.europa.eu/esco/model#Occupation",
+        "uri": "http://data.europa.eu/esco/occupation/a02a1117-212f-4a49-b21a-d3b971e00e48",
+        "title": "pizzaiolo",
+        "referenceLanguage": [
+          "en"
+        ],
+        "preferredLabel": {
+          "no": "pizzabaker",
+          "de": "Pizzabäcker/Pizzabäckerin",
+          "fi": "pizzakokki",
+          "en-us": "pizzaiolo",
+          "pt": "Pizzaiolo/Pizzaiola",
+          "bg": "готвач пици/готвачка пици",
+          "lt": "picų kepėjas",
+          "lv": "picu cepējs",
+          "hr": "pizza majstor/pizza majstorica",
+          "fr": "pizzaiolo",
+          "hu": "pizzasütő",
+          "sk": "pizzér/pizzérka",
+          "sl": "picopek/picopekinja",
+          "ga": "cócaire píotsaí",
+          "sv": "pizzabagare",
+          "el": "παρασκευαστής πίτσας/παρασκευάστρια πίτσας",
+          "mt": "pizzar",
+          "en": "pizzaiolo",
+          "is": "pítsubakari",
+          "it": "pizzaiolo/pizzaiola",
+          "es": "pizzero/pizzera",
+          "et": "pitsaküpsetaja",
+          "cs": "pekař pizzy/pekařka pizzy",
+          "ar": "طاهي البيتزا / طاهية البيتزا",
+          "pl": "pizzer",
+          "ro": "bucătar preparare pizza/bucătăreasă preparare pizza",
+          "da": "pizzabager",
+          "nl": "pizzaiolo"
+        },
+        "alternativeLabel": {
+          "de": [
+            "Pizzabäckerin",
+            "Pizzabäcker",
+            "Pizzaiolo",
+            "Pizzaiola"
+          ],
+          "fi": [
+            "pitsanpaistaja",
+            "pizzakokit",
+            "pitsantekijä",
+            "pizzantekijät",
+            "pitsakokki",
+            "pizzanpaistaja",
+            "pizzantekijä",
+            "pizzanpaistajat",
+            "pitsakokit"
+          ],
+          "pt": [
+            "Chefe de pizzaria",
+            "Cozinheira de pizzas",
+            "Cozinheiro de pizzas",
+            "Pizzaiolo",
+            "Pizzaiola"
+          ],
+          "bg": [
+            "готвач пици",
+            "готвачки пици",
+            "готвачка пици",
+            "готвачи пици"
+          ],
+          "lt": [
+            "picų kepėja",
+            "picų kepėjas",
+            "picų gamintojas"
+          ],
+          "lv": [
+            "picu pavāre",
+            "picu pavārs",
+            "picu cepējs",
+            "picu cepēja"
+          ],
+          "hr": [
+            "pizzajolke",
+            "pizzajoli",
+            "priprematelj pizze",
+            "pizzajol",
+            "pizza majstor",
+            "priprematelj pizza",
+            "pripremateljica pizza",
+            "pizza majstorica",
+            "pizzajolka",
+            "pripremateljica pizze"
+          ],
+          "fr": [
+            "cuisinier spécialisé en pizzas",
+            "cuisinière des pizzas",
+            "cuisinière spécialisée en pizzas",
+            "personne qui confectionne les pizzas",
+            "cuisinier des pizzas"
+          ],
+          "hu": [
+            "pizzasütők",
+            "pizzakészítő szakács",
+            "pizzakészítő"
+          ],
+          "sk": [
+            "kuchárka pizziarka",
+            "majster pizzer",
+            "pekár pizze",
+            "pizzerka",
+            "pizziar",
+            "pizzer",
+            "pizza kuchár",
+            "pizzérka",
+            "pizzér",
+            "pekárka pizze",
+            "pizziarka"
+          ],
+          "sl": [
+            "pripravljavka pic",
+            "picopekinja",
+            "pripravljavec pic",
+            "pek pic",
+            "picopek",
+            "pekinja pic"
+          ],
+          "ga": [
+            "déantóir píotsaí",
+            "pizzaiolo",
+            "chef píotsaí"
+          ],
+          "sv": [
+            "pizzamakare",
+            "pizzabagaren",
+            "pizza-bagare"
+          ],
+          "mt": [
+            "persuna li tipprepara l-pizza",
+            "persuna li taħmi l-pizez"
+          ],
+          "el": [
+            "μαγείρισσα για παρασκευή πίτσας",
+            "πιτσαδόρος",
+            "παρασκευαστής πίτσας",
+            "μάγειρας για παρασκευή πίτσας",
+            "υπεύθυνος παρασκευής πίτσας",
+            "παρασκευάστρια πίτσας",
+            "πιτσαδόροι",
+            "πιτσαγιόλο",
+            "υπεύθυνη παρασκευής πίτσας"
+          ],
+          "en": [
+            "pizza-chef",
+            "pizza cook",
+            "pizza maker",
+            "pizza-cook",
+            "pizza chef"
+          ],
+          "is": [
+            "pitsumeistari",
+            "pitsugerðarmaður"
+          ],
+          "it": [
+            "addetto alla preparazione della pizza",
+            "pizzaiola",
+            "pizzaiolo",
+            "addetta alla preparazione della pizza"
+          ],
+          "es": [
+            "encargada de pizzería",
+            "preparador de pizzas",
+            "encargado de pizzería",
+            "responsable de pizzería",
+            "preparadora de pizzas"
+          ],
+          "et": [
+            "pizzaküpsetaja",
+            "pitsavalmistaja",
+            "pizzameister",
+            "pitsameister",
+            "pizzavalmistaja"
+          ],
+          "cs": [
+            "pracovník přípravy pizzy",
+            "pekařka pizzy",
+            "pracovnice přípravy pizzy",
+            "pekař pizzy"
+          ],
+          "pl": [
+            "mistrz pizzy",
+            "piekarz pizzy",
+            "piekarz specjalizujący się w pizzy",
+            "piekarz w pizzerii"
+          ],
+          "da": [
+            "pizzakok",
+            "pizzaiolo"
+          ],
+          "ro": [
+            "bucătar preparare pizza",
+            "pizzer",
+            "bucătăreasă preparare pizza"
+          ],
+          "nl": [
+            "pizzaiola",
+            "pizzakok",
+            "pizzabereider",
+            "pizzabakker"
+          ]
+        },
+        "preferredTerm": {
+          "en-us": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "pizzaiolo"
+          },
+          "ga": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "cócaire píotsaí"
+          },
+          "en": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "pizzaiolo"
+          },
+          "ar": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "طاهي البيتزا / طاهية البيتزا"
+          },
+          "lt": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male"
+            ],
+            "label": "picų kepėjas"
+          },
+          "fi": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "pizzakokki"
+          },
+          "mt": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "pizzar"
+          },
+          "hu": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "pizzasütő"
+          },
+          "hr": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "pizza majstor/pizza majstorica"
+          },
+          "fr": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "pizzaiolo"
+          },
+          "sk": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "pizzér/pizzérka"
+          },
+          "et": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "pitsaküpsetaja"
+          },
+          "nl": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male"
+            ],
+            "label": "pizzaiolo"
+          },
+          "bg": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "готвач пици/готвачка пици"
+          },
+          "sv": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "pizzabagare"
+          },
+          "no": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "pizzabaker"
+          },
+          "pt": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "Pizzaiolo/Pizzaiola"
+          },
+          "el": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "παρασκευαστής πίτσας/παρασκευάστρια πίτσας"
+          },
+          "pl": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "pizzer"
+          },
+          "da": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "pizzabager"
+          },
+          "ro": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "bucătar preparare pizza/bucătăreasă preparare pizza"
+          },
+          "es": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "pizzero/pizzera"
+          },
+          "sl": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "picopek/picopekinja"
+          },
+          "it": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "pizzaiolo/pizzaiola"
+          },
+          "de": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "Pizzabäcker/Pizzabäckerin"
+          },
+          "lv": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "picu cepējs"
+          },
+          "is": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "pítsubakari"
+          },
+          "cs": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "pekař pizzy/pekařka pizzy"
+          }
+        },
+        "alternativeTerms": {
+          "sk": [
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "pizzer"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "pekár pizze"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "majster pizzer"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "pizzér"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "pekárka pizze"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "pizziarka"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "kuchárka pizziarka"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "pizzérka"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "pizziar"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "pizzerka"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "pizza kuchár"
+            }
+          ],
+          "et": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzaküpsetaja"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pitsameister"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pitsavalmistaja"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzavalmistaja"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzameister"
+            }
+          ],
+          "hr": [
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "pizzajolka"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "priprematelj pizze"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "pizzajol"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "pripremateljica pizze"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "pizza majstorica"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "pripremateljica pizza"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "pizzajolke"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "pizzajoli"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "pizza majstor"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "priprematelj pizza"
+            }
+          ],
+          "bg": [
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "готвачка пици"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "готвачи пици"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "готвач пици"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "готвачки пици"
+            }
+          ],
+          "sl": [
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "pripravljavec pic"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "pek pic"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "pripravljavka pic"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "picopekinja"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "picopek"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "pekinja pic"
+            }
+          ],
+          "sv": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizza-bagare"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzabagaren"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzamakare"
+            }
+          ],
+          "fr": [
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "cuisinier des pizzas"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "cuisinier spécialisé en pizzas"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "cuisinière des pizzas"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "cuisinière spécialisée en pizzas"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "personne qui confectionne les pizzas"
+            }
+          ],
+          "ga": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "chef píotsaí"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzaiolo"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "déantóir píotsaí"
+            }
+          ],
+          "el": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "πιτσαδόρος"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "παρασκευάστρια πίτσας"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "παρασκευαστής πίτσας"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "υπεύθυνος παρασκευής πίτσας"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "μάγειρας για παρασκευή πίτσας"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "πιτσαγιόλο"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "υπεύθυνη παρασκευής πίτσας"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "πιτσαδόροι"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "μαγείρισσα για παρασκευή πίτσας"
+            }
+          ],
+          "de": [
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "Pizzaiola"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "Pizzabäckerin"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "Pizzaiolo"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "Pizzabäcker"
+            }
+          ],
+          "pl": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "piekarz specjalizujący się w pizzy"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "piekarz pizzy"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "piekarz w pizzerii"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "mistrz pizzy"
+            }
+          ],
+          "fi": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzantekijät"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pitsakokki"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzanpaistajat"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzantekijä"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pitsantekijä"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzanpaistaja"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzakokit"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pitsanpaistaja"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pitsakokit"
+            }
+          ],
+          "lv": [
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "picu pavāre"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "picu cepējs"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "picu cepēja"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "picu pavārs"
+            }
+          ],
+          "cs": [
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "pracovnice přípravy pizzy"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "pracovník přípravy pizzy"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "pekař pizzy"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "pekařka pizzy"
+            }
+          ],
+          "is": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pitsumeistari"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pitsugerðarmaður"
+            }
+          ],
+          "hu": [
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "pizzasütők"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzakészítő"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzakészítő szakács"
+            }
+          ],
+          "lt": [
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "picų gamintojas"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "picų kepėja"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "picų kepėjas"
+            }
+          ],
+          "nl": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzabakker"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "pizzaiola"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzabereider"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzakok"
+            }
+          ],
+          "it": [
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "pizzaiolo"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "pizzaiola"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "addetta alla preparazione della pizza"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "addetto alla preparazione della pizza"
+            }
+          ],
+          "es": [
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "encargado de pizzería"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "encargada de pizzería"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "preparadora de pizzas"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "preparador de pizzas"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "standard male",
+                "female",
+                "standard female"
+              ],
+              "label": "responsable de pizzería"
+            }
+          ],
+          "da": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzakok"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzaiolo"
+            }
+          ],
+          "mt": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "persuna li tipprepara l-pizza"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "persuna li taħmi l-pizez"
+            }
+          ],
+          "pt": [
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "Pizzaiolo"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "Chefe de pizzaria"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "Cozinheiro de pizzas"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "Cozinheira de pizzas"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "Pizzaiola"
+            }
+          ],
+          "en": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizza-cook"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizza cook"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizza maker"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizza chef"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizza-chef"
+            }
+          ],
+          "ro": [
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "bucătăreasă preparare pizza"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "bucătar preparare pizza"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "pizzer"
+            }
+          ]
+        },
+        "description": {
+          "de": {
+            "literal": "Pizzabäcker sind verantwortlich für die Zubereitung und das Backen von Pizzen.",
+            "mimetype": "plain/text"
+          },
+          "no": {
+            "literal": "Pizzabakere har ansvar for å lage og steke pizza.",
+            "mimetype": "plain/text"
+          },
+          "fi": {
+            "literal": "Pizzakokit vastaavat pizzojen valmistelusta ja kypsentämisestä.",
+            "mimetype": "plain/text"
+          },
+          "en-us": {
+            "literal": "Pizzaiolos are responsible for preparing and cooking pizzas.",
+            "mimetype": "plain/text"
+          },
+          "pt": {
+            "literal": "Os pizzaiolos são responsáveis pela preparação e confeção de pizas.",
+            "mimetype": "plain/text"
+          },
+          "bg": {
+            "literal": "Готвачите на пици отговарят за подготовката и приготвянето на пици.",
+            "mimetype": "plain/text"
+          },
+          "lt": {
+            "literal": "Picų kepėjai yra atsakngi už picų ruošimą ir kepimą.",
+            "mimetype": "plain/text"
+          },
+          "lv": {
+            "literal": "Picu cepēji atbild par picu sagatavošanu, kā arī to cepšanu.",
+            "mimetype": "plain/text"
+          },
+          "hr": {
+            "literal": "Pizza majstori su odgovorni za pripremu i pečenje pizze.",
+            "mimetype": "plain/text"
+          },
+          "fr": {
+            "literal": "Les pizzaiolos sont responsables de la préparation et de la cuisson des pizzas.",
+            "mimetype": "plain/text"
+          },
+          "hu": {
+            "literal": "A pizzasütők a pizza előkészítéséért és sütéséért felelnek.",
+            "mimetype": "plain/text"
+          },
+          "sk": {
+            "literal": "Pizzéri sú zodpovední za prípravu pizze.",
+            "mimetype": "plain/text"
+          },
+          "sl": {
+            "literal": "Picopeki so odgovorni za pripravo in peko pic.",
+            "mimetype": "plain/text"
+          },
+          "ga": {
+            "literal": "Bíonn cócairí píotsaí freagrach as píotsaí a ullmhú agus a chócaráil.",
+            "mimetype": "plain/text"
+          },
+          "sv": {
+            "literal": "Pizzabagare ansvarar för beredning och tillagning av pizzor.",
+            "mimetype": "plain/text"
+          },
+          "el": {
+            "literal": "Οι παρασκευαστές πίτσας είναι υπεύθυνοι για την παρασκευή και το ψήσιμο πίτσας.",
+            "mimetype": "plain/text"
+          },
+          "mt": {
+            "literal": "Il-pizzara huma responsabbli għat-tħejjija u t-tisjir tal-pizez.",
+            "mimetype": "plain/text"
+          },
+          "en": {
+            "literal": "Pizzaiolos are responsible for preparing and cooking pizzas.",
+            "mimetype": "plain/text"
+          },
+          "is": {
+            "literal": "Pítsubakarar eru ábyrgir fyrir því að undirbúa og elda pítsur.",
+            "mimetype": "plain/text"
+          },
+          "it": {
+            "literal": "I  pizzaioli sono responsabili della preparazione e della cottura delle pizze.",
+            "mimetype": "plain/text"
+          },
+          "es": {
+            "literal": "Los pizzeros se encargan de preparar y cocinar pizzas.",
+            "mimetype": "plain/text"
+          },
+          "et": {
+            "literal": "Pitsaküpsetajad vastutavad pitsa ettevalmistamise ja küpsetamise eest.",
+            "mimetype": "plain/text"
+          },
+          "cs": {
+            "literal": "Pekaři pizzy jsou odpovědní za přípravu a pečení pizzy.",
+            "mimetype": "plain/text"
+          },
+          "ar": {
+            "literal": "يتولى طهاة اليتزا مسؤولية تحضير البيتزا وطهيها.",
+            "mimetype": "plain/text"
+          },
+          "pl": {
+            "literal": "Pizzerzy odpowiadają za przygotowanie i pieczenie pizzy.",
+            "mimetype": "plain/text"
+          },
+          "da": {
+            "literal": "Pizzabagere er ansvarlige for forberedelse og tilberedning af pizzaer.",
+            "mimetype": "plain/text"
+          },
+          "ro": {
+            "literal": "Bucătarii de preparare pizza răspund de prepararea și coacerea produselor pizza.",
+            "mimetype": "plain/text"
+          },
+          "nl": {
+            "literal": "Pizzaiolo’s zijn verantwoordelijk voor het voorbereiden en bakken van pizza’s.",
+            "mimetype": "plain/text"
+          }
+        },
+        "status": "released",
+        "code": "9411.1",
+        "codes": [
+          {
+            "datatype": "",
+            "value": "9411.1"
+          }
+        ],
+        "_links": {
+          "self": {
+            "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/a02a1117-212f-4a49-b21a-d3b971e00e48&language=en",
+            "uri": "http://data.europa.eu/esco/occupation/a02a1117-212f-4a49-b21a-d3b971e00e48",
+            "title": "pizzaiolo"
+          },
+          "isTopConceptInScheme": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/taxonomy?uri=http://data.europa.eu/esco/concept-scheme/member-occupations&language=en",
+              "uri": "http://data.europa.eu/esco/concept-scheme/member-occupations",
+              "title": "ESCO member occupations"
+            }
+          ],
+          "isInScheme": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/taxonomy?uri=http://data.europa.eu/esco/concept-scheme/member-occupations&language=en",
+              "uri": "http://data.europa.eu/esco/concept-scheme/member-occupations",
+              "title": "ESCO member occupations"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/taxonomy?uri=http://data.europa.eu/esco/concept-scheme/occupations&language=en",
+              "uri": "http://data.europa.eu/esco/concept-scheme/occupations",
+              "title": "ESCO Occupations"
+            }
+          ],
+          "regulatedProfessionNote": {
+            "href": "https://ec.europa.eu/esco/api/resource/concept?uri=http://data.europa.eu/esco/regulated-professions/unregulated&language=en",
+            "uri": "http://data.europa.eu/esco/regulated-professions/unregulated",
+            "title": "To see if and how this occupation is regulated in EU Member States, EEA countries or Switzerland please consult the Regulated Professions Database of the Commission. Regulated Professions Database: http://ec.europa.eu/growth/single-market/services/free-movement-professionals/qualifications-recognition_en"
+          },
+          "broaderIscoGroup": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/concept?uri=http://data.europa.eu/esco/isco/C9411&language=en",
+              "uri": "http://data.europa.eu/esco/isco/C9411",
+              "title": "Fast food preparers",
+              "code": "9411"
+            }
+          ],
+          "hasEssentialSkill": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/c42d2a2a-2f55-45ac-beb1-0a8a76412457&language=en",
+              "uri": "http://data.europa.eu/esco/skill/c42d2a2a-2f55-45ac-beb1-0a8a76412457",
+              "title": "use food cutting tools",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/9ccd8da7-733b-4aff-a49f-94c390aeb618&language=en",
+              "uri": "http://data.europa.eu/esco/skill/9ccd8da7-733b-4aff-a49f-94c390aeb618",
+              "title": "handover the food preparation area",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/f3934441-4bff-4076-9945-e6c51a01c467&language=en",
+              "uri": "http://data.europa.eu/esco/skill/f3934441-4bff-4076-9945-e6c51a01c467",
+              "title": "use cooking techniques",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/0a34aa62-441b-4aa4-ab21-db70656f0878&language=en",
+              "uri": "http://data.europa.eu/esco/skill/0a34aa62-441b-4aa4-ab21-db70656f0878",
+              "title": "operate brick oven",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/298ead56-f11b-4c5d-a4d9-282f7a1489b6&language=en",
+              "uri": "http://data.europa.eu/esco/skill/298ead56-f11b-4c5d-a4d9-282f7a1489b6",
+              "title": "prepare pizza",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/c87c5366-c9a9-4205-8333-4938a9c384ad&language=en",
+              "uri": "http://data.europa.eu/esco/skill/c87c5366-c9a9-4205-8333-4938a9c384ad",
+              "title": "maintain a safe, hygienic and secure working environment",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/4b15a965-9bb4-42f1-8e44-1024aeb0b08c&language=en",
+              "uri": "http://data.europa.eu/esco/skill/4b15a965-9bb4-42f1-8e44-1024aeb0b08c",
+              "title": "use food preparation techniques",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/2dbdd054-896a-4167-8f11-e9b9ebcf199d&language=en",
+              "uri": "http://data.europa.eu/esco/skill/2dbdd054-896a-4167-8f11-e9b9ebcf199d",
+              "title": "health, safety and hygiene legislation",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/341cf309-746c-4437-ad14-e0a0ee13eacc&language=en",
+              "uri": "http://data.europa.eu/esco/skill/341cf309-746c-4437-ad14-e0a0ee13eacc",
+              "title": "receive kitchen supplies",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/bb84d739-1b06-477b-9195-251650bb3c14&language=en",
+              "uri": "http://data.europa.eu/esco/skill/bb84d739-1b06-477b-9195-251650bb3c14",
+              "title": "use culinary finishing techniques",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/0ff99f51-40d9-42f1-a1ec-377b2bb5e15f&language=en",
+              "uri": "http://data.europa.eu/esco/skill/0ff99f51-40d9-42f1-a1ec-377b2bb5e15f",
+              "title": "comply with food safety and hygiene",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/5c6ca864-76d5-4217-b3e1-9a7ba7f8f47b&language=en",
+              "uri": "http://data.europa.eu/esco/skill/5c6ca864-76d5-4217-b3e1-9a7ba7f8f47b",
+              "title": "plan menus",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/5e433def-210d-4dfa-bf07-dbf6d04e0eaa&language=en",
+              "uri": "http://data.europa.eu/esco/skill/5e433def-210d-4dfa-bf07-dbf6d04e0eaa",
+              "title": "dispose waste",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/c747ab82-9c35-4bf6-ab90-b50b9a53d292&language=en",
+              "uri": "http://data.europa.eu/esco/skill/c747ab82-9c35-4bf6-ab90-b50b9a53d292",
+              "title": "ensure cleanliness of food preparation area",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/29b326ea-a9c8-4963-b35a-8541d0cdff77&language=en",
+              "uri": "http://data.europa.eu/esco/skill/29b326ea-a9c8-4963-b35a-8541d0cdff77",
+              "title": "store raw food materials",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            }
+          ],
+          "hasOptionalSkill": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/f7f56b20-8f05-4731-a1bf-79fdcffc72ce&language=en",
+              "uri": "http://data.europa.eu/esco/skill/f7f56b20-8f05-4731-a1bf-79fdcffc72ce",
+              "title": "check deliveries on receipt",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/b1c87aa4-f4f8-4ca5-a844-c44516483b29&language=en",
+              "uri": "http://data.europa.eu/esco/skill/b1c87aa4-f4f8-4ca5-a844-c44516483b29",
+              "title": "store kitchen supplies",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/efd806d5-8390-4591-9c52-14d8f74bfa43&language=en",
+              "uri": "http://data.europa.eu/esco/skill/efd806d5-8390-4591-9c52-14d8f74bfa43",
+              "title": "create decorative food displays",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/e265e4e2-f031-4012-a7bf-54cac48fb846&language=en",
+              "uri": "http://data.europa.eu/esco/skill/e265e4e2-f031-4012-a7bf-54cac48fb846",
+              "title": "maintain kitchen equipment at correct temperature",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/e54ff029-1ce9-447d-a5b2-eb7283a23e6e&language=en",
+              "uri": "http://data.europa.eu/esco/skill/e54ff029-1ce9-447d-a5b2-eb7283a23e6e",
+              "title": "train employees",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/75dfe1ee-5935-42ce-b820-697f827825c3&language=en",
+              "uri": "http://data.europa.eu/esco/skill/75dfe1ee-5935-42ce-b820-697f827825c3",
+              "title": "maintain customer service",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            }
+          ]
+        },
+        "_embedded": {
+          "ancestors": [
+            {
+              "title": "pizzaiolo",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/a02a1117-212f-4a49-b21a-d3b971e00e48&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/a02a1117-212f-4a49-b21a-d3b971e00e48"
+                }
+              },
+              "parents": [
+                "http://data.europa.eu/esco/isco/C9411"
+              ]
+            },
+            {
+              "title": "Fast food preparers",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/isco/C9411&language=en",
+                  "uri": "http://data.europa.eu/esco/isco/C9411"
+                }
+              },
+              "parents": [
+                "http://data.europa.eu/esco/isco/C941"
+              ]
+            },
+            {
+              "title": "Food preparation assistants",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/isco/C941&language=en",
+                  "uri": "http://data.europa.eu/esco/isco/C941"
+                }
+              },
+              "parents": [
+                "http://data.europa.eu/esco/isco/C94"
+              ]
+            },
+            {
+              "title": "Food preparation assistants",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/isco/C94&language=en",
+                  "uri": "http://data.europa.eu/esco/isco/C94"
+                }
+              },
+              "parents": [
+                "http://data.europa.eu/esco/isco/C9"
+              ]
+            },
+            {
+              "title": "Elementary occupations",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/isco/C9&language=en",
+                  "uri": "http://data.europa.eu/esco/isco/C9"
+                }
+              },
+              "parents": []
+            }
+          ]
+        }
+      }
+    },
+    "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobs?size=3&was=Pizzab%C3%A4cker": {
+      "status": 200,
+      "body": {
+        "stellenangebote": [
+          {
+            "beruf": "Pizzabäcker/in",
+            "titel": "Pizzabäcker (m/w/d)",
+            "refnr": "12518-QGQYGU-BOF-S",
+            "arbeitsort": {
+              "plz": "70173",
+              "ort": "Stuttgart",
+              "strasse": "null",
+              "region": "Baden-Württemberg",
+              "land": "Deutschland",
+              "koordinaten": {
+                "lat": 48.7812752,
+                "lon": 9.1806188
+              }
+            },
+            "arbeitgeber": "Ciao Bella Ristoranti",
+            "aktuelleVeroeffentlichungsdatum": "2026-08-01",
+            "modifikationsTimestamp": "2026-08-01T12:14:18.239",
+            "eintrittsdatum": "2026-08-01",
+            "externeUrl": "https://www.hogapage.de/jobs/pizzab%C3%A4cker-in-stuttgart/QGQYGU-BOF/?hp_source=api-arbeitsamt&utm_medium=API&utm_source=arbeitsamt"
+          },
+          {
+            "beruf": "Pizzabäcker/in",
+            "titel": "Pizzabäcker (m/w/d)",
+            "refnr": "12518-RXR656-OUC-S",
+            "arbeitsort": {
+              "plz": "24539",
+              "ort": "Neumünster, Holstein",
+              "strasse": "null",
+              "region": "Schleswig-Holstein",
+              "land": "Deutschland",
+              "koordinaten": {
+                "lat": 54.0481312,
+                "lon": 9.9934679
+              }
+            },
+            "arbeitgeber": "Marché Mövenpick Deutschland GmbH - Neumünster",
+            "aktuelleVeroeffentlichungsdatum": "2026-08-01",
+            "modifikationsTimestamp": "2026-08-01T12:11:34.463",
+            "eintrittsdatum": "2026-08-01",
+            "externeUrl": "https://www.hogapage.de/jobs/pizzab%C3%A4cker-in-neum%C3%BCnster/RXR656-OUC/?hp_source=api-arbeitsamt&utm_medium=API&utm_source=arbeitsamt"
+          },
+          {
+            "beruf": "Pizzabäcker/in",
+            "titel": "Pizzabäcker (m/w/d)",
+            "refnr": "12518-EQ7T8Z-5W2-S",
+            "arbeitsort": {
+              "plz": "71034",
+              "ort": "Böblingen",
+              "strasse": "null",
+              "region": "Baden-Württemberg",
+              "land": "Deutschland",
+              "koordinaten": {
+                "lat": 48.682439,
+                "lon": 8.9806055
+              }
+            },
+            "arbeitgeber": "Motorworld Inn Region Stuttgart",
+            "aktuelleVeroeffentlichungsdatum": "2026-08-01",
+            "modifikationsTimestamp": "2026-08-01T12:11:29.996",
+            "eintrittsdatum": "2026-08-01",
+            "externeUrl": "https://www.hogapage.de/jobs/pizzab%C3%A4cker-in-b%C3%B6blingen/EQ7T8Z-5W2/?hp_source=api-arbeitsamt&utm_medium=API&utm_source=arbeitsamt"
+          }
+        ],
+        "maxErgebnisse": 314,
+        "page": 1,
+        "size": 3,
+        "facetten": {
+          "verguetung": {
+            "counts": {
+              "jahr": 2,
+              "stunde": 29
+            },
+            "maxCount": 314
+          },
+          "befristung": {
+            "counts": {
+              "1": 18,
+              "2": 163,
+              "3": 133
+            },
+            "maxCount": 314
+          },
+          "externestellenboersen": {
+            "counts": {
+              "false": 305,
+              "true": 9
+            },
+            "maxCount": 314
+          },
+          "behinderung": {
+            "counts": {
+              "false": 108
+            },
+            "maxCount": 314
+          },
+          "berufsfeld": {
+            "counts": {
+              "Fahrzeugführung im Straßenverkehr": 1,
+              "Gastronomie": 9,
+              "Lebensmittel- und Genussmittelherstellung": 7,
+              "Speisenzubereitung": 293,
+              "Technische Produktionsplanung und -steuerung": 2,
+              "Verkauf (ohne Produktspezialisierung)": 1,
+              "Verkauf von Lebensmitteln": 1
+            },
+            "maxCount": 314
+          },
+          "pav": {
+            "counts": {
+              "false": 313,
+              "true": 1
+            },
+            "maxCount": 314
+          },
+          "topberuf": {
+            "counts": {
+              "Pizzabäcker/in": 301,
+              "Helfer/in - Küche": 83,
+              "Beikoch/-köchin": 52,
+              "Koch/Köchin": 86,
+              "Teigmacher/in": 3,
+              "Bäcker/in": 12,
+              "Kiosk-/Imbissverkäufer/in": 3,
+              "Helfer/in - Gastgewerbe": 11,
+              "Fachkraft - Küche": 4,
+              "Helfer/in - Lebensmittelherstellung": 7,
+              "Servicekraft - Gastronomie und Gastgewerbe": 8,
+              "Fachkraft - Gastronomie": 3
+            },
+            "scores": {
+              "Pizzabäcker/in": 30580051,
+              "Helfer/in - Küche": 113197,
+              "Beikoch/-köchin": 102672,
+              "Koch/Köchin": 67976,
+              "Teigmacher/in": 13100,
+              "Bäcker/in": 6665,
+              "Kiosk-/Imbissverkäufer/in": 2626,
+              "Helfer/in - Gastgewerbe": 2165,
+              "Fachkraft - Küche": 1992,
+              "Helfer/in - Lebensmittelherstellung": 1484,
+              "Servicekraft - Gastronomie und Gastgewerbe": 654,
+              "Fachkraft - Gastronomie": 582
+            },
+            "maxCount": 314
+          },
+          "arbeitsort": {
+            "counts": {
+              "Aachen": 1,
+              "Achern, Baden": 1,
+              "Albersdorf, Holstein": 1,
+              "Amberg, Oberpfalz": 1,
+              "Augsburg, Bayern": 2,
+              "Augustusburg": 1,
+              "Aurich, Ostfriesland": 1,
+              "Bad Driburg": 1,
+              "Bad Dürkheim": 1,
+              "Bad Münder am Deister": 1,
+              "Bad Neustadt an der Saale": 1,
+              "Bad Pyrmont": 1,
+              "Bad Weißenstadt": 1,
+              "Bad Zwischenahn": 1,
+              "Balingen": 2,
+              "Balve": 1,
+              "Bamberg": 1,
+              "Baunatal": 1,
+              "Bayreuth": 1,
+              "Beckum, Westfalen": 1,
+              "Bedburg-Hau": 1,
+              "Bellenberg, Schwaben": 1,
+              "Bennewitz bei Wurzen": 1,
+              "Bergheim, Erft": 1,
+              "Berlin": 2,
+              "Bobingen": 1,
+              "Bochum": 1,
+              "Boppard, Rhein": 1,
+              "Borken, Westfalen": 2,
+              "Borna bei Leipzig": 1,
+              "Bremen": 5,
+              "Bremerhaven": 1,
+              "Brunnthal, Kreis München": 1,
+              "Budenheim bei Mainz": 1,
+              "Burgau, Schwaben": 1,
+              "Burghausen, Salzach": 1,
+              "Butzbach": 1,
+              "Böblingen": 1,
+              "Büchen, Lauenburg": 1,
+              "Bückeburg": 1,
+              "Chemnitz, Sachsen": 1,
+              "Chieming": 1,
+              "Coswig bei Dresden": 1,
+              "Dachau": 1,
+              "Dasing": 1,
+              "Dausenau": 1,
+              "Delmenhorst": 1,
+              "Dielheim": 1,
+              "Dillenburg": 2,
+              "Dortmund": 5,
+              "Dresden": 2,
+              "Duderstadt, Niedersachsen": 1,
+              "Duisburg": 1,
+              "Düsseldorf": 3,
+              "Ebern": 1,
+              "Eging am See": 1,
+              "Ehningen, Kreis Böblingen": 1,
+              "Eichenau bei München": 1,
+              "Einbeck": 1,
+              "Elsterwerda": 1,
+              "Emskirchen": 1,
+              "Erkelenz": 1,
+              "Erlangen": 1,
+              "Essen, Ruhr": 2,
+              "Florstadt": 1,
+              "Frankfurt am Main": 2,
+              "Frickenhausen, Württemberg": 2,
+              "Fürth, Bayern": 2,
+              "Gießen, Lahn": 3,
+              "Gütersloh": 2,
+              "Hagen, Westfalen": 3,
+              "Hamburg": 8,
+              "Hameln": 3,
+              "Herford": 2,
+              "Herne, Westfalen": 2,
+              "Iserlohn": 3,
+              "Karlsruhe, Baden": 2,
+              "Kempten (Allgäu)": 2,
+              "Kerpen, Rheinland": 2,
+              "Konstanz": 2,
+              "Leonberg, Württemberg": 2,
+              "Lübbecke, Westfalen": 2,
+              "Magdeburg": 2,
+              "Mainz am Rhein": 6,
+              "Mannheim": 2,
+              "Montabaur": 2,
+              "Mönchengladbach": 3,
+              "München": 5,
+              "Münster, Westfalen": 2,
+              "Neu-Ulm": 2,
+              "Neubiberg": 2,
+              "Nürnberg, Mittelfranken": 4,
+              "Oldenburg (Oldb)": 2,
+              "Ostseebad Binz": 2,
+              "Regensburg": 3,
+              "Salzgitter": 3,
+              "Stuttgart": 2,
+              "Trier": 2,
+              "Wetzlar": 2,
+              "Wolfsburg": 4
+            },
+            "maxCount": 314
+          },
+          "veroeffentlichtseit": {
+            "counts": {
+              "0": 4,
+              "1": 6,
+              "7": 18,
+              "14": 35,
+              "28": 56,
+              "alle": 314
+            },
+            "maxCount": 314
+          },
+          "weitereberufe": {
+            "counts": {
+              "Koch": 1,
+              "Küchenhilfe": 1,
+              "Küchenleitung": 1,
+              "Pizzabäcker": 1,
+              "Pizzabäcker, Hobbykoch, Rentern, Hausfrauen": 1,
+              "Pizzabäcker/ Pizzabäckerin": 1
+            },
+            "maxCount": 314
+          },
+          "arbeitsort_plz": {
+            "counts": {
+              "10243": 1,
+              "12169": 1,
+              "15230": 1,
+              "15306": 1,
+              "17213": 1,
+              "17237": 1,
+              "17291": 1,
+              "17309": 1,
+              "17321": 1,
+              "17454": 1,
+              "17459": 1,
+              "17489": 1,
+              "18609": 2,
+              "20354": 1,
+              "20459": 1,
+              "21029": 2,
+              "21217": 1,
+              "21502": 1,
+              "21514": 1,
+              "22299": 2,
+              "22393": 1,
+              "22767": 1,
+              "23570": 1,
+              "23746": 1,
+              "24105": 1,
+              "24539": 1,
+              "24997": 1,
+              "25746": 1,
+              "25767": 1,
+              "26123": 1,
+              "26133": 1,
+              "26160": 1,
+              "26382": 1,
+              "26506": 1,
+              "26529": 1,
+              "26603": 1,
+              "27572": 1,
+              "27749": 1,
+              "28195": 1,
+              "28199": 1,
+              "28203": 1,
+              "28279": 1,
+              "28719": 1,
+              "29525": 1,
+              "31675": 1,
+              "31785": 3,
+              "31812": 1,
+              "31848": 1,
+              "32052": 2,
+              "32312": 2,
+              "32361": 1,
+              "33014": 1,
+              "33154": 1,
+              "33332": 2,
+              "34225": 1,
+              "34355": 1,
+              "35390": 2,
+              "35394": 1,
+              "35466": 1,
+              "35510": 1,
+              "35516": 1,
+              "35576": 1,
+              "35578": 1,
+              "35683": 2,
+              "37073": 1,
+              "37115": 1,
+              "37154": 1,
+              "37574": 1,
+              "37671": 1,
+              "38154": 1,
+              "38159": 1,
+              "38226": 2,
+              "38228": 1,
+              "38375": 1,
+              "38440": 3,
+              "38446": 1,
+              "38518": 1,
+              "38527": 1,
+              "38554": 1,
+              "39112": 2,
+              "40474": 1,
+              "40627": 2,
+              "40822": 1,
+              "41065": 1,
+              "41066": 1,
+              "41169": 1,
+              "41812": 1,
+              "42117": 1,
+              "42781": 1,
+              "44137": 1,
+              "44149": 1,
+              "44263": 1,
+              "44267": 1,
+              "44388": 1,
+              "44649": 1,
+              "44651": 1,
+              "44807": 1,
+              "45277": 1,
+              "45355": 1,
+              "46047": 1,
+              "46325": 2,
+              "47169": 1,
+              "47443": 1,
+              "47551": 1,
+              "47638": 1,
+              "47803": 1,
+              "48153": 1,
+              "48165": 1,
+              "48565": 1,
+              "49084": 1,
+              "49459": 1,
+              "49477": 1,
+              "49696": 1,
+              "49740": 1,
+              "50127": 1,
+              "50169": 1,
+              "50170": 1,
+              "50354": 1,
+              "52068": 1,
+              "53343": 1,
+              "53773": 1,
+              "54294": 2,
+              "54295": 2,
+              "54439": 1,
+              "55116": 5,
+              "55124": 1,
+              "55257": 1,
+              "55268": 1,
+              "55743": 1,
+              "56070": 1,
+              "56132": 1,
+              "56154": 1,
+              "56244": 1,
+              "56410": 2,
+              "56477": 1,
+              "56564": 1,
+              "56759": 1,
+              "56856": 1,
+              "57080": 1,
+              "58091": 1,
+              "58093": 1,
+              "58097": 1,
+              "58239": 1,
+              "58452": 1,
+              "58636": 3,
+              "58802": 1,
+              "59063": 1,
+              "59269": 1,
+              "60316": 1,
+              "60322": 1,
+              "61197": 1,
+              "63456": 1,
+              "63607": 1,
+              "65428": 1,
+              "65462": 1,
+              "66839": 1,
+              "66907": 1,
+              "67071": 1,
+              "67098": 1,
+              "67574": 1,
+              "68159": 1,
+              "68167": 1,
+              "68519": 1,
+              "69234": 1,
+              "69483": 1,
+              "70173": 2,
+              "71034": 1,
+              "71116": 1,
+              "71139": 1,
+              "71229": 2,
+              "71364": 1,
+              "71634": 1,
+              "71732": 1,
+              "72336": 2,
+              "72517": 1,
+              "72636": 2,
+              "73033": 1,
+              "73230": 1,
+              "74847": 1,
+              "74909": 1,
+              "75179": 1,
+              "76187": 2,
+              "81737": 2,
+              "85579": 2,
+              "89231": 2,
+              "01099": 1,
+              "01237": 1,
+              "01454": 1,
+              "01640": 1,
+              "04315": 1,
+              "04435": 1,
+              "04552": 1,
+              "04828": 1,
+              "04910": 1,
+              "06110": 1,
+              "06886": 1,
+              "09113": 1,
+              "09337": 1,
+              "09548": 1,
+              "09573": 1
+            },
+            "maxCount": 314
+          },
+          "arbeitgeber": {
+            "counts": {
+              "A & F GbR": 1,
+              "ADE Gastro UG (haftungsbeschränkt)": 1,
+              "AERB Personal GmbH": 1,
+              "ARWA Personaldienstleistungen GmbH": 1,
+              "Abazi, Hasan Pizzeria Romantica": 1,
+              "Abdulkadir Yayok Elif linde grillhaus": 1,
+              "Abdurrahman Kutlu": 1,
+              "Ahmad Daghesh \"Amaya Cafe\"": 1,
+              "Ahmet Tuna Pizzaria Perino": 1,
+              "Aladin Grill - Frau Zahra Koll    ": 1,
+              "Allegro Restaurant": 1,
+              "AmaCon Zeitarbeit GmbH": 1,
+              "Amrik Singh Maharaja Restaurant": 1,
+              "Andreas Petric Tasty-Kitchen Catering": 1,
+              "Angelo Pettofrezza Waldhorn Stuben": 1,
+              "Anna Kaufmann Kultur Café": 1,
+              "Antonio Carignani": 1,
+              "Ardian Willoweit": 1,
+              "Augustusburger Freizeitzentrum AFR GmbH": 1,
+              "Autogrill Deutschland GmbH Flughafen Düsseldorf": 1,
+              "Banmaai Gastronomie GmbH & Co. KG": 1,
+              "Baran Kaplan Kaplan Döner und Pizzahaus": 1,
+              "Bauer & Steger GbR": 1,
+              "Bella Italia Fabio Liggieri": 1,
+              "Bernd Kotrba Tele Pizza Pizzalieferdienst & EDV-Serv.": 1,
+              "Boukraa Mohamed": 1,
+              "Brandl Gastronomie GmbH": 1,
+              "Bäckerei & Konditorei Michael Klemt": 1,
+              "Bäckerei Kardelen Cevdet Kilic": 1,
+              "CD-Pizza GmbH": 1,
+              "Cafe Restaurant Zeitlos Emine Arici": 1,
+              "Carpe Diem Inh. Ile Hristoski": 1,
+              "Catering Mia Nürtingerstr 61 Nürtingerstr 61": 1,
+              "Cemal Dag HOT Patrons Kebap Haus": 1,
+              "Cemaleddin Yenikomsu Imbiss": 1,
+              "Cennis Pizzamanufaktur Inh. Isen Lang": 1,
+              "Chez Dan GmbH": 1,
+              "Chowmya Nanthagopalan Ravis Pizza Express - Borbeck": 1,
+              "Christopher Jansen Zur Ziegentränke": 1,
+              "Christopher Patzig Pizzeria Pinocchio": 1,
+              "Ciao Bella Ristoranti": 2,
+              "CinCin Liefer- und Abholservice Cem Cengiz": 1,
+              "Coglitore & Coglitore GbR": 1,
+              "Colak Serkan Imbiss": 1,
+              "DAS UNIKAT GmbH & Co. KG": 1,
+              "Da Giovanni e.Kfr.": 1,
+              "Da Sergio Pizza House Ariel Cruz": 1,
+              "Daynight Heidesee GmbH": 1,
+              "Delizia Ristorante & Wein Bar": 1,
+              "Dervishi Trandafil": 1,
+              "Desentis Food Group GmbH": 1,
+              "Diamanthotel Idar-Oberstein Inh.: Sigrid Schupp-Conrad": 1,
+              "Dolce Vita": 1,
+              "Dominic Ide Äädjeschoss am Markt": 1,
+              "Dominos Pizza Gifhorn GbR": 1,
+              "Du & Ich GmbH": 1,
+              "Dussmann Service Deutschland GmbH Hauptverwaltung": 2,
+              "Döner Kebab Pizza-H. Akbar Ahmadi": 1,
+              "Eckl's Pizzeria & Pub Inhaber: Mario Eckl": 1,
+              "EinsA Kebap Pizza Haus": 1,
+              "Eiscafé Pizzeria Sicilia UG (haftungsbeschränkt)": 1,
+              "Eismädchen GmbH": 2,
+              "Ersin Yildirim  Domino's Pizza Seevetal": 2,
+              "Ertun Kartal Suare Lounge": 1,
+              "FR L'Osteria SE München": 18,
+              "Fazio & Safari-Khaledi GmbH": 1,
+              "Fejzula Sadiki Luthersbrunnen Trattoria-Pizzeria": 1,
+              "Figo Bistro Pizzeria Schivan Schalal": 1,
+              "Filippo Riccobono Pizzeria": 1,
+              "Flavia Barecca Gaststätte \"Goldenes Schwet Da Flavia\"": 1,
+              "Fleesensee Feriendorf GmbH  Beech Resort": 1,
+              "Food Centro GmbH": 1,
+              "Fracasso Augusto": 1,
+              "Francesco Furno": 1,
+              "Francesco Sapia": 1,
+              "Freizeitcenter Oberrhein Gastro GmbH": 1,
+              "Friedbg.Landb.Bäckerei GmbH & Co. KG": 1,
+              "G&G Systemgastronomie GmbH": 1,
+              "Garip Gürbostan Pizzeria Milano": 1,
+              "Gasthaus bei Peppo": 1,
+              "Gasthof \"Zur Landesgrenze\" Inh. Sebastian Berger": 1,
+              "Gastronomie": 1,
+              "Gaststätte Neuzeit Emine Arici": 1,
+              "Gaststätte Xlelal Haliti": 1,
+              "GbR Mediterrano": 1,
+              "Giacomo Occhipinti": 1,
+              "Giambelluca, Francesco": 1,
+              "Gianni Cavaliere": 1,
+              "Giovanni's Pizza Aljoscha Annen": 1,
+              "Girardi, Mario Erkelenz": 1,
+              "Giulia Angelina Abagnale": 1,
+              "Giuseppe Catapano": 1,
+              "LWL Gastro GmbH": 2,
+              "Marek Kaminski Pizzeria Verona": 2,
+              "Mojo Event GmbH": 2,
+              "NURO Restaurant & Bar Inh. Edib Hanun": 2,
+              "Picasso Restaurations GmbH": 2,
+              "Robina Akhter Anjum": 2,
+              "Shpejtim Nitaj": 2,
+              "Wein:Sein GmbH": 2
+            },
+            "maxCount": 314
+          },
+          "beruf": {
+            "counts": {
+              "Auslieferungsfahrer/in (nicht Verkaufsfahrer/in)": 1,
+              "Beikoch/-köchin": 52,
+              "Bäcker/in": 12,
+              "Bäcker/in und Konditor/in": 2,
+              "Fachkraft - Gastgewerbe": 1,
+              "Fachkraft - Gastronomie": 3,
+              "Fachkraft - Gastronomie (Restaurantservice)": 1,
+              "Fachkraft - Gastronomie (Systemgastronomie)": 1,
+              "Fachkraft - Küche": 4,
+              "Fachmann/-frau - Systemgastronomie": 1,
+              "Gewerbegehilfe/-gehilfin - Bäckerhandwerk": 2,
+              "Großküchenkoch/-köchin": 2,
+              "Hauswirtschafter/in": 1,
+              "Helfer/in - Gastgewerbe": 11,
+              "Helfer/in - Küche": 83,
+              "Helfer/in - Lebensmittelherstellung": 7,
+              "Kiosk-/Imbissverkäufer/in": 3,
+              "Koch/Köchin": 86,
+              "Küchenchef/in": 2,
+              "Pizzabäcker/in": 301,
+              "Restaurantfachmann/-frau": 1,
+              "Schichtführer/in": 2,
+              "Servicekraft - Gastronomie und Gastgewerbe": 8,
+              "Teigmacher/in": 3,
+              "Verkaufsfahrer/in": 1,
+              "Verkäufer/in": 1
+            },
+            "maxCount": 314
+          },
+          "branche": {
+            "counts": {
+              "1": 1,
+              "7": 1,
+              "9": 5,
+              "10": 270,
+              "11": 1,
+              "13": 21,
+              "17": 6,
+              "28": 4
+            },
+            "maxCount": 314
+          },
+          "quereinstieg": {
+            "counts": {
+              "false": 231,
+              "true": 83
+            },
+            "maxCount": 314
+          },
+          "arbeitszeit": {
+            "counts": {
+              "mj": 19,
+              "snw": 125,
+              "tz": 215,
+              "vz": 250
+            },
+            "maxCount": 314
+          },
+          "eintrittsdatum": {
+            "counts": {
+              "10_01_01-now": 304,
+              "26_08_01-26_09_01": 15,
+              "26_09_01-26_10_01": 4,
+              "26_10_01-26_11_01": 1
+            },
+            "maxCount": 314
+          },
+          "zeitarbeit": {
+            "counts": {
+              "false": 311,
+              "true": 3
+            },
+            "maxCount": 314
+          },
+          "topberufsfeld": {
+            "counts": {
+              "Speisenzubereitung": 293,
+              "Lebensmittel- und Genussmittelherstellung": 7,
+              "Gastronomie": 9
+            },
+            "scores": {
+              "Speisenzubereitung": 506461,
+              "Lebensmittel- und Genussmittelherstellung": 254,
+              "Gastronomie": 186
+            },
+            "maxCount": 314
+          }
+        }
+      }
+    }
+  },
+  "toolCalls": [
+    {
+      "name": "esco_search_occupation",
+      "input": {
+        "query": "pizza"
+      }
+    },
+    {
+      "name": "esco_get_occupation",
+      "input": {
+        "uri": "http://data.europa.eu/esco/occupation/a02a1117-212f-4a49-b21a-d3b971e00e48"
+      }
+    }
+  ],
+  "cachedResponse": "{\"escoUri\": \"http://data.europa.eu/esco/occupation/a02a1117-212f-4a49-b21a-d3b971e00e48\", \"escoTitle\": \"pizzaiolo\", \"category\": \"Food Preparation\", \"desc\": \"Pizzaiolos are responsible for preparing and cooking pizzas.\", \"descDe\": null, \"nameDe\": null, \"skills\": [{\"name\": \"prepare pizza\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"use food cutting tools\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"handover the food preparation area\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"use cooking techniques\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"operate brick oven\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"maintain a safe, hygienic and secure working environment\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"use food preparation techniques\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"health, safety and hygiene legislation\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"receive kitchen supplies\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"use culinary finishing techniques\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"comply with food safety and hygiene\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"plan menus\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"dispose waste\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"ensure cleanliness of food preparation area\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"store raw food materials\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"check deliveries on receipt\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"store kitchen supplies\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"create decorative food displays\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"maintain kitchen equipment at correct temperature\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"train employees\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}], \"postings\": null, \"sources\": [{\"type\": \"esco\", \"title\": \"pizzaiolo\", \"url\": \"https://esco.ec.europa.eu/en/classification/occupation?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2Fa02a1117-212f-4a49-b21a-d3b971e00e48\"}]}",
+  "expectations": [
+    {
+      "type": "escoUriMatches",
+      "value": "http://data.europa.eu/esco/occupation/a02a1117-212f-4a49-b21a-d3b971e00e48"
+    },
+    {
+      "type": "sourceIs",
+      "value": "agent_verified"
+    },
+    {
+      "type": "routeWouldPersist"
+    },
+    {
+      "type": "maxSkills",
+      "value": 20
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Don't index admin or share-token pages
+Disallow: /admin/
+Disallow: /shared/
+
+Sitemap: https://www.vetta.study/sitemap.xml

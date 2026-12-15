@@ -1,0 +1,21 @@
+{
+  "serverRulesConfig": {
+    "ppdMax": 12,
+    "ppdMin": 4,
+    "maxTotalEC": 65,
+    "minTotalEC": 60,
+    "quarterLabel": "Q",
+    "expectedCompulsoryCodes": []
+  },
+  "atRiskRules": {
+    "minTotalEC": 60,
+    "maxTotalEC": 65
+  },
+  "termLabels": [
+    "Sep-Nov",
+    "Nov-Jan",
+    "Feb-Apr",
+    "Apr-Jun"
+  ],
+  "quarterLabel": "Q"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "prof-11-opaque-web-only",
+  "description": "TU Delft, 'chief metaverse evangelist', en. Fresh hand-authored case (not derived from prof-01): ESCO returns zero occupation matches (_embedded.results: []), forcing web_search_role as the only possible source. web_search_role calls generativelanguage.googleapis.com (see api/_lib/aiProvider.js's GEMINI_NATIVE_URL / callGroundedSearch), which is the MODEL host per isModelHost -- replay mode hard-errors (EvalOfflineViolation) on any model-host fetch, so this case cannot replay a real grounded-search tool call. toolCalls/fixtures therefore cover ONLY the empty ESCO search (never the grounded search itself); cachedResponse is hand-authored directly to pin the opaque-only outcome: no taxonomy/postings provenance survives (all ai_estimate, since no ESCO/postings evidence was ever collected), so validateAndTagProfile falls to source agent_estimate regardless of what the model's uncollected web citations claim. Drift-proof: the outcome follows deterministically from empty ESCO evidence, not from any live web-search content.",
+  "profession": "chief metaverse evangelist",
+  "tenant": "tudelft",
+  "locale": "en",
+  "toolCalls": [
+    {
+      "name": "esco_search_occupation",
+      "input": {
+        "query": "chief metaverse evangelist"
+      }
+    }
+  ],
+  "fixtures": {
+    "https://ec.europa.eu/esco/api/search?text=chief%20metaverse%20evangelist&language=en&type=occupation&limit=5": {
+      "status": 200,
+      "body": {
+        "total": 0,
+        "offset": 0,
+        "limit": 5,
+        "text": "chief metaverse evangelist",
+        "language": "en",
+        "type": [
+          "occupation"
+        ],
+        "_embedded": {
+          "results": []
+        }
+      }
+    },
+    "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobs?was=Chief%20Metaverse%20Officer&size=3": {
+      "status": 200,
+      "body": {
+        "maxErgebnisse": 0,
+        "stellenangebote": []
+      }
+    },
+    "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobs?was=Metaverse%20Evangelist&size=5": {
+      "status": 200,
+      "body": {
+        "maxErgebnisse": 0,
+        "stellenangebote": []
+      }
+    }
+  },
+  "cachedResponse": "{\"escoUri\":null,\"escoTitle\":null,\"category\":\"custom\",\"desc\":\"A chief metaverse evangelist promotes and represents an organization's presence and strategy in virtual/metaverse platforms, working with marketing, product, and community teams to build engagement in immersive digital spaces.\",\"descDe\":null,\"nameDe\":null,\"skills\":[{\"name\":\"digital marketing strategy\",\"nameDe\":null,\"provenance\":\"ai_estimate\",\"evidence\":null},{\"name\":\"virtual community management\",\"nameDe\":null,\"provenance\":\"ai_estimate\",\"evidence\":null},{\"name\":\"public speaking\",\"nameDe\":null,\"provenance\":\"ai_estimate\",\"evidence\":null},{\"name\":\"brand partnerships\",\"nameDe\":null,\"provenance\":\"ai_estimate\",\"evidence\":null},{\"name\":\"immersive platform trends analysis\",\"nameDe\":null,\"provenance\":\"ai_estimate\",\"evidence\":null}],\"postings\":null,\"sources\":[{\"type\":\"web\",\"title\":\"Web result\",\"url\":\"https://example.com/redirect?id=abc123\"}]}",
+  "expectations": [
+    {
+      "type": "sourceIs",
+      "value": "agent_estimate"
+    }
+  ],
+  "knownFailing": false
+}

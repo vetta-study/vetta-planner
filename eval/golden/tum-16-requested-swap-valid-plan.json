@@ -1,0 +1,4744 @@
+{
+  "id": "tum-16-requested-swap-valid-plan",
+  "description": "PR #150 live bug (tum-sandbox, 2026-09-25): a valid 120 EC TUM plan, every minimum met, and the request 'replace Aircraft Design Basics with a course that has no prerequisite conflict'. Before #150 the remove gate only allowed removals when something was over a limit and the ceiling said 'add at most 2 EC', so the model answered 'cannot be fulfilled'. Expected: a `remove` of LRG0100 whose swapFor names an add in `courses`, total stays inside 120-122, no hard failures. LRG0100 is the plan's only Overall System (GESAMT) course, so a correct replacement is a GESAMT Master's module without a missing prerequisite (not MW2406, which needs MW1397). Real TUM config + real catalogue (Master's modules plus the plan's courses, descriptions stripped). cachedResponse is the live gemini-2.5-flash-lite answer recorded 2026-09-25 (after the courseAllowanceHint fix; before it, 4 of 4 live runs refused the swap because the prompt also said \"suggest none\").",
+  "tenant": "tum",
+  "tenantId": null,
+  "request": "replace Aircraft Design Basics with a course that has no prerequisite conflict",
+  "plan": [
+    {
+      "course": {
+        "code": "MW0510",
+        "name": "Flight Propulsions 1 and Gas Turbines",
+        "ec": 5,
+        "quarters": [
+          1,
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "tracks": [
+          "ANTRIEB"
+        ],
+        "tags": [
+          "core-module",
+          "propulsion",
+          "aerospace"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "MW0007",
+        "name": "Aerodynamics of Aircraft 1",
+        "ec": 5,
+        "quarters": [
+          1,
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "tracks": [
+          "FLUID"
+        ],
+        "tags": [
+          "core-module",
+          "aerodynamics",
+          "aerospace"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "MW0612",
+        "name": "Finite Elements",
+        "ec": 5,
+        "quarters": [
+          1,
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "tracks": [
+          "STRUKTUR"
+        ],
+        "tags": [
+          "core-module",
+          "structures",
+          "aerospace"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "MW0832",
+        "name": "Aircraft Performance",
+        "ec": 5,
+        "quarters": [
+          1,
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "tracks": [
+          "DYNAMIK"
+        ],
+        "tags": [
+          "core-module",
+          "dynamics-control",
+          "aerospace"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "MW1420",
+        "name": "Advanced Control",
+        "ec": 5,
+        "quarters": [
+          1,
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "tracks": [
+          "STUDSPEZ"
+        ],
+        "tags": [
+          "core-module",
+          "programme-specific",
+          "aerospace"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "MW0258",
+        "name": "Aerodynamics of Aircraft (Practical Course)",
+        "ec": 4,
+        "quarters": [
+          1,
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "hochschulpraktika",
+        "tracks": [],
+        "tags": [
+          "lab-course"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "LRG0100",
+        "name": "Aircraft Design Basics",
+        "ec": 5,
+        "quarters": [
+          2,
+          4
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "tracks": [
+          "GESAMT"
+        ],
+        "tags": [
+          "core-module",
+          "systems",
+          "aerospace"
+        ],
+        "prereqs": [
+          "MW0063"
+        ]
+      },
+      "assignedQ": 2,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "MW0833",
+        "name": "Flight Dynamics, Stability and Control",
+        "ec": 5,
+        "quarters": [
+          2,
+          4
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "tracks": [
+          "DYNAMIK"
+        ],
+        "tags": [
+          "core-module",
+          "dynamics-control",
+          "aerospace"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 2,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "MW0595",
+        "name": "Turbulent Flows",
+        "ec": 5,
+        "quarters": [
+          2,
+          4
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "tracks": [
+          "FLUID"
+        ],
+        "tags": [
+          "core-module",
+          "aerodynamics",
+          "aerospace"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 2,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "MW2123",
+        "name": "Aerodynamic Design of Turbomachinery",
+        "ec": 5,
+        "quarters": [
+          2,
+          4
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "tracks": [
+          "STUDSPEZ"
+        ],
+        "tags": [
+          "core-module",
+          "programme-specific",
+          "aerospace"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 2,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "ED110073",
+        "name": "Applied Superconductivity and LowTemperature Applications",
+        "ec": 5,
+        "quarters": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "tracks": [
+          "STUDSPEZ"
+        ],
+        "tags": [
+          "core-module",
+          "programme-specific",
+          "aerospace"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 2,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "ED010016",
+        "name": "Hochschulpraktikum",
+        "ec": 4,
+        "quarters": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "hochschulpraktika",
+        "tracks": [],
+        "tags": [
+          "lab-course"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 2,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "LRG0004",
+        "name": "Practical Research Course",
+        "ec": 11,
+        "quarters": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "forschungspraxis",
+        "tracks": [],
+        "tags": [
+          "research-practice"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "CLA20230",
+        "name": "Ethics and Responsibility",
+        "ec": 2,
+        "quarters": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "schluesselkompetenzen",
+        "tracks": [],
+        "tags": [
+          "key-skills"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "LRG6300",
+        "name": "Autonomous Systems",
+        "ec": 5,
+        "quarters": [
+          1,
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "tracks": [
+          "STUDSPEZ"
+        ],
+        "tags": [
+          "core-module",
+          "programme-specific",
+          "aerospace"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "ED110052",
+        "name": "Advances in Electric Aircraft",
+        "ec": 5,
+        "quarters": [
+          1,
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "tracks": [
+          "STUDSPEZ"
+        ],
+        "tags": [
+          "core-module",
+          "programme-specific",
+          "aerospace"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "ED140026",
+        "name": "A Foray into Multiphase Flows",
+        "ec": 3,
+        "quarters": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "ergaenzungen",
+        "tracks": [],
+        "tags": [
+          "supplementary"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "ED110227",
+        "name": "Advanced Earth System Modeling",
+        "ec": 3,
+        "quarters": [
+          1,
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "ergaenzungen",
+        "tracks": [],
+        "tags": [
+          "supplementary"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "MW0142",
+        "name": "Aerodynamics of Ground Vehicles",
+        "ec": 3,
+        "quarters": [
+          1,
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "ergaenzungen",
+        "tracks": [],
+        "tags": [
+          "supplementary"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "THESIS",
+        "name": "Master's Thesis",
+        "ec": 30,
+        "quarters": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "span": 1,
+        "type": "core",
+        "category": "thesis",
+        "tracks": [
+          "GESAMT",
+          "ANTRIEB",
+          "FLUID",
+          "STRUKTUR",
+          "DYNAMIK",
+          "STUDSPEZ"
+        ],
+        "tags": [
+          "thesis",
+          "aerospace"
+        ],
+        "prereqs": []
+      },
+      "assignedQ": 4,
+      "displayType": "core"
+    }
+  ],
+  "rulesConfig": {
+    "configVersion": 1,
+    "minTotalEC": 120,
+    "maxTotalEC": 120,
+    "maxTotalECHard": 124,
+    "maxTotalECAdvice": 122,
+    "y1Only": false,
+    "quarterLabel": "Sem",
+    "categoryMinimums": [
+      {
+        "category": "mastermodule",
+        "label": "Master's modules",
+        "min": 60
+      },
+      {
+        "category": "ergaenzungen",
+        "label": "Supplementary modules",
+        "min": 9
+      },
+      {
+        "category": "hochschulpraktika",
+        "label": "Lab courses",
+        "min": 8
+      },
+      {
+        "category": "forschungspraxis",
+        "label": "Research practice",
+        "min": 11,
+        "max": 11
+      },
+      {
+        "category": "schluesselkompetenzen",
+        "label": "Key skills",
+        "min": 2
+      },
+      {
+        "category": "thesis",
+        "label": "Thesis",
+        "min": 30,
+        "max": 30
+      }
+    ],
+    "quarterOverloadEC": 35,
+    "quarterUnderloadEC": 25,
+    "aiHeuristics": {
+      "targetPeriod": 3,
+      "targetPeriodFloorEc": 30,
+      "defaultPeriodEc": 12,
+      "ecBandBufferEc": 8
+    },
+    "search": {
+      "enabled": true,
+      "weights": {
+        "tags": 3
+      }
+    },
+    "moduleColumnMinTotal": 60,
+    "moduleColumnDeadlineQuarter": 2,
+    "moduleColumns": [
+      {
+        "key": "GESAMT",
+        "n": 1,
+        "track": "GESAMT",
+        "label": "Overall System",
+        "min": 5,
+        "max": null
+      },
+      {
+        "key": "ANTRIEB",
+        "n": 2,
+        "track": "ANTRIEB",
+        "label": "Propulsion Systems",
+        "min": 5,
+        "max": null
+      },
+      {
+        "key": "FLUID",
+        "n": 3,
+        "track": "FLUID",
+        "label": "Fluid Dynamics & Aerodynamics",
+        "min": 5,
+        "max": null
+      },
+      {
+        "key": "STRUKTUR",
+        "n": 4,
+        "track": "STRUKTUR",
+        "label": "Structure",
+        "min": 5,
+        "max": null
+      },
+      {
+        "key": "DYNAMIK",
+        "n": 5,
+        "track": "DYNAMIK",
+        "label": "Dynamics and Control",
+        "min": 5,
+        "max": null
+      },
+      {
+        "key": "STUDSPEZ",
+        "n": 6,
+        "track": "STUDSPEZ",
+        "label": "Degree Program-specific Selection",
+        "min": 0,
+        "max": 35
+      },
+      {
+        "key": "FLEX",
+        "n": 7,
+        "track": null,
+        "label": "Engineering Flexibilization",
+        "min": 0,
+        "max": 15
+      }
+    ],
+    "i18n": {
+      "de": {
+        "categoryMinimums": [
+          {
+            "category": "mastermodule",
+            "label": "Mastermodule"
+          },
+          {
+            "category": "ergaenzungen",
+            "label": "Ergänzungsmodule"
+          },
+          {
+            "category": "hochschulpraktika",
+            "label": "Laborpraktika"
+          },
+          {
+            "category": "forschungspraxis",
+            "label": "Forschungspraxis"
+          },
+          {
+            "category": "schluesselkompetenzen",
+            "label": "Schlüsselkompetenzen"
+          },
+          {
+            "category": "thesis",
+            "label": "Abschlussarbeit"
+          }
+        ],
+        "moduleColumns": [
+          {
+            "key": "GESAMT",
+            "label": "Gesamtsystem"
+          },
+          {
+            "key": "ANTRIEB",
+            "label": "Antriebssysteme"
+          },
+          {
+            "key": "FLUID",
+            "label": "Fluiddynamik und Aerodynamik"
+          },
+          {
+            "key": "STRUKTUR",
+            "label": "Struktur"
+          },
+          {
+            "key": "DYNAMIK",
+            "label": "Dynamik und Regelung"
+          },
+          {
+            "key": "STUDSPEZ",
+            "label": "Studiengangsspezifische Auswahl"
+          },
+          {
+            "key": "FLEX",
+            "label": "Technische Flexibilisierung"
+          }
+        ]
+      }
+    }
+  },
+  "allCourses": [
+    {
+      "code": "THESIS",
+      "name": "Master's Thesis",
+      "ec": 30,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "core",
+      "category": "thesis",
+      "tracks": [
+        "GESAMT",
+        "ANTRIEB",
+        "FLUID",
+        "STRUKTUR",
+        "DYNAMIK",
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "thesis",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "LRG0004",
+      "name": "Practical Research Course",
+      "ec": 11,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "forschungspraxis",
+      "tracks": [],
+      "tags": [
+        "research-practice"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110177",
+      "name": "Aircraft Design Advanced",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "GESAMT"
+      ],
+      "tags": [
+        "core-module",
+        "systems",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "LRG0100",
+      "name": "Aircraft Design Basics",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "GESAMT"
+      ],
+      "tags": [
+        "core-module",
+        "systems",
+        "aerospace"
+      ],
+      "prereqs": [
+        "MW0063"
+      ]
+    },
+    {
+      "code": "ED110168",
+      "name": "Human Spaceflight Technology",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "GESAMT"
+      ],
+      "tags": [
+        "core-module",
+        "systems",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2406",
+      "name": "Rotorcraft Engineering - Systems & Components",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "GESAMT"
+      ],
+      "tags": [
+        "core-module",
+        "systems",
+        "aerospace"
+      ],
+      "prereqs": [
+        "MW1397"
+      ]
+    },
+    {
+      "code": "MW1397",
+      "name": "Rotorcraft Engineering - Preliminary Design",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "GESAMT"
+      ],
+      "tags": [
+        "core-module",
+        "systems",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110161",
+      "name": "Seminar Spacecraft Maneuvers",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "GESAMT"
+      ],
+      "tags": [
+        "core-module",
+        "systems",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110105",
+      "name": "Spacecraft Design - Fundamentals",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "GESAMT"
+      ],
+      "tags": [
+        "core-module",
+        "systems",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "EI70830",
+      "name": "Electrical Machines",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "ANTRIEB"
+      ],
+      "tags": [
+        "core-module",
+        "propulsion",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0510",
+      "name": "Flight Propulsions 1 and Gas Turbines",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "ANTRIEB"
+      ],
+      "tags": [
+        "core-module",
+        "propulsion",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0043",
+      "name": "Flight Propulsions 2",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "ANTRIEB"
+      ],
+      "tags": [
+        "core-module",
+        "propulsion",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0066",
+      "name": "Piston Engines 1",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "ANTRIEB"
+      ],
+      "tags": [
+        "core-module",
+        "propulsion",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110113",
+      "name": "Rocket Propulsion 1",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "ANTRIEB"
+      ],
+      "tags": [
+        "core-module",
+        "propulsion",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED150013",
+      "name": "Sustainable Mobile Powertrains",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "ANTRIEB"
+      ],
+      "tags": [
+        "core-module",
+        "propulsion",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1692",
+      "name": "Aeroacoustics",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "FLUID"
+      ],
+      "tags": [
+        "core-module",
+        "aerodynamics",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0007",
+      "name": "Aerodynamics of Aircraft 1",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "FLUID"
+      ],
+      "tags": [
+        "core-module",
+        "aerodynamics",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0877",
+      "name": "Aerodynamics of Aircraft 2",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "FLUID"
+      ],
+      "tags": [
+        "core-module",
+        "aerodynamics",
+        "aerospace"
+      ],
+      "prereqs": [
+        "MW0007"
+      ]
+    },
+    {
+      "code": "MW2228",
+      "name": "Aeroelasticity",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "FLUID"
+      ],
+      "tags": [
+        "core-module",
+        "aerodynamics",
+        "aerospace"
+      ],
+      "prereqs": [
+        "ED160054",
+        "ED160053",
+        "MW1995",
+        "MW2098"
+      ]
+    },
+    {
+      "code": "MW1628",
+      "name": "Applied CFD",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "FLUID"
+      ],
+      "tags": [
+        "core-module",
+        "aerodynamics",
+        "aerospace"
+      ],
+      "prereqs": [
+        "MW0595"
+      ]
+    },
+    {
+      "code": "MW0357",
+      "name": "Gas Dynamics",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "FLUID"
+      ],
+      "tags": [
+        "core-module",
+        "aerodynamics",
+        "aerospace"
+      ],
+      "prereqs": [
+        "MW1628"
+      ]
+    },
+    {
+      "code": "MW0798",
+      "name": "Boundary-Layer Theory",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "FLUID"
+      ],
+      "tags": [
+        "core-module",
+        "aerodynamics",
+        "aerospace"
+      ],
+      "prereqs": [
+        "MW0006"
+      ]
+    },
+    {
+      "code": "MW0595",
+      "name": "Turbulent Flows",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "FLUID"
+      ],
+      "tags": [
+        "core-module",
+        "aerodynamics",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1393",
+      "name": "Analysis and Design of Composite Structures",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STRUKTUR"
+      ],
+      "tags": [
+        "core-module",
+        "structures",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1394",
+      "name": "Composite Materials and Structure-Property Relationship",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STRUKTUR"
+      ],
+      "tags": [
+        "core-module",
+        "structures",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0612",
+      "name": "Finite Elements",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STRUKTUR"
+      ],
+      "tags": [
+        "core-module",
+        "structures",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0063",
+      "name": "Aerospace Structures",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STRUKTUR"
+      ],
+      "tags": [
+        "core-module",
+        "structures",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED160053",
+      "name": "Numerical Methods in Structural Dynamics",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STRUKTUR"
+      ],
+      "tags": [
+        "core-module",
+        "structures",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0838",
+      "name": "Advanced Flight Control",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "DYNAMIK"
+      ],
+      "tags": [
+        "core-module",
+        "dynamics-control",
+        "aerospace"
+      ],
+      "prereqs": [
+        "MW0833",
+        "MW0837"
+      ]
+    },
+    {
+      "code": "MW0832",
+      "name": "Aircraft Performance",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "DYNAMIK"
+      ],
+      "tags": [
+        "core-module",
+        "dynamics-control",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0833",
+      "name": "Flight Dynamics, Stability and Control",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "DYNAMIK"
+      ],
+      "tags": [
+        "core-module",
+        "dynamics-control",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2252",
+      "name": "Helicopter Flight Dynamics",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "DYNAMIK"
+      ],
+      "tags": [
+        "core-module",
+        "dynamics-control",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0837",
+      "name": "Fundamentals of Flight Control",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "DYNAMIK"
+      ],
+      "tags": [
+        "core-module",
+        "dynamics-control",
+        "aerospace"
+      ],
+      "prereqs": [
+        "MW0833",
+        "MW0832",
+        "MW2237"
+      ]
+    },
+    {
+      "code": "ED110069",
+      "name": "Helicopter Dynamics, Stability and Control",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "DYNAMIK"
+      ],
+      "tags": [
+        "core-module",
+        "dynamics-control",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110185",
+      "name": "Orbital and Space Flight Mechanics",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "DYNAMIK"
+      ],
+      "tags": [
+        "core-module",
+        "dynamics-control",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110193",
+      "name": "Orbital Robotic Systems: Mechanics and Control",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "DYNAMIK",
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "dynamics-control",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110187",
+      "name": "Spacecraft Attitude Mechanics and Control",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "DYNAMIK"
+      ],
+      "tags": [
+        "core-module",
+        "dynamics-control",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110067",
+      "name": "System Identification",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "DYNAMIK"
+      ],
+      "tags": [
+        "core-module",
+        "dynamics-control",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED140027",
+      "name": "A Foray into Multiphase Flows with Seminar",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1420",
+      "name": "Advanced Control",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110052",
+      "name": "Advances in Electric Aircraft",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2123",
+      "name": "Aerodynamic Design of Turbomachinery",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110073",
+      "name": "Applied Superconductivity and LowTemperature Applications",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "LRG6300",
+      "name": "Autonomous Systems",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110179",
+      "name": "Detektion des Klimawandels in Erdbeobachtungsdaten",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "IN2060",
+      "name": "Real-Time Systems",
+      "ec": 6,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED170004",
+      "name": "Introduction to the Computational Materials Design",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "EI8028",
+      "name": "Electrical Machines",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0868",
+      "name": "Energy-Based Modeling of Complex Systems",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1995",
+      "name": "Experimental Vibration Analysis",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": [
+        "MW2098"
+      ]
+    },
+    {
+      "code": "MW1392",
+      "name": "Production Technologies for Composite Parts",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": [
+        "MW1394"
+      ]
+    },
+    {
+      "code": "MW2237",
+      "name": "Flight Guidance",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0050",
+      "name": "Fundamentals of Multiphase Flows with Seminar",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": [
+        "MW0006"
+      ]
+    },
+    {
+      "code": "ED110173",
+      "name": "Fundamentals of Aerospace Structure Optimisation",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2128",
+      "name": "Human Factors in Aviation",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": [
+        "MW2131"
+      ]
+    },
+    {
+      "code": "ED150021",
+      "name": "Piston Engines 2",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110123",
+      "name": "Life Support Systems",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110229",
+      "name": "Lunar Science and Exploration",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2131",
+      "name": "Human Reliability",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "EI53551",
+      "name": "Measurement Systems and Sensor Technology in Mechanical Engineering",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "WZ0008",
+      "name": "Meteorology, Climatology and Climate change",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0538",
+      "name": "Modern Control 1",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0539",
+      "name": "Modern Control 2",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": [
+        "MW1420"
+      ]
+    },
+    {
+      "code": "MW0085",
+      "name": "Multidisciplinary Design Optimization",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110234",
+      "name": "Navigation in Complex Environment",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110181",
+      "name": "New Space Economy",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1808",
+      "name": "Nonlinear Control",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": [
+        "MW1420"
+      ]
+    },
+    {
+      "code": "MW1412",
+      "name": "Process Simulation and Material Modelling of Composites",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "EI73761",
+      "name": "Radar Signals and Systems",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "EI7324",
+      "name": "Control of Electrical Drives Part I – Modelling of the Drive Components",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110095",
+      "name": "Rocket Propulsion 2 and Design Challenge",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2282",
+      "name": "Safety and Certification of Avionics and Flight Control Systems",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "EI71015",
+      "name": "Satellite Communications",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "EI0432",
+      "name": "Satellite Navigation",
+      "ec": 6,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110094",
+      "name": "Spacecraft Propulsion and Design Challenge",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110180",
+      "name": "Seminar on Hyperloop Technology",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2407",
+      "name": "Safety and Certification of Aircraft",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110108",
+      "name": "Space Exploration",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110132",
+      "name": "Space Mission Design",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110086",
+      "name": "Space Resources",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110098",
+      "name": "Space Transportation Design Challenge",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "LRG6002",
+      "name": "Sustainability in Aviation",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110106",
+      "name": "Systems Engineering - Fundamentals",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0136",
+      "name": "Combustion",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": [
+        "MW0006",
+        "MW0595"
+      ]
+    },
+    {
+      "code": "LRG2700",
+      "name": "Aerospace Combustion",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "EI7391",
+      "name": "Networked Control Systems",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0006",
+      "name": "Heat and Mass Transfer",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2433",
+      "name": "Geared Transmissions - Rolling Contacts and its Tribology",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [
+        "STUDSPEZ"
+      ],
+      "tags": [
+        "core-module",
+        "programme-specific",
+        "aerospace"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2463",
+      "name": "Additive Manufacturing with Plastics",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": [
+        "MW2462"
+      ]
+    },
+    {
+      "code": "MW2476",
+      "name": "Additive Manufacturing with Metals",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": [
+        "MW2462"
+      ]
+    },
+    {
+      "code": "MW1746",
+      "name": "Advanced Parallel Computing and Solvers for Large Problems in Engineering",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2388",
+      "name": "Applied Biorobotics",
+      "ec": 6,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED160038",
+      "name": "Applied Simulation and Modeling in Manufacturing",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2403",
+      "name": "Applied Statistics",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2318",
+      "name": "Applied Tensor Algebra for Engineers",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2354",
+      "name": "Applied Tensor Analysis for Engineers",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": [
+        "MW2318"
+      ]
+    },
+    {
+      "code": "ED160040",
+      "name": "Forming Technology Equipment and Tools",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0010",
+      "name": "System Engineering for Vehicle Drive Lines",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0892",
+      "name": "Application of Radioactivity in Industry, Research and Medicine",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1147",
+      "name": "Equipment Design",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": [
+        "MW0006"
+      ]
+    },
+    {
+      "code": "MW0688",
+      "name": "Automation in Medicine",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED150049",
+      "name": "AV Artificial Intelligence",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED150046",
+      "name": "AV Dynamics",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2236",
+      "name": "Law of Labor and of Vocational Training",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0052",
+      "name": "Kinematics",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0376",
+      "name": "Biofluid Mechanics",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1948",
+      "name": "Characterization of Biomaterials for Engineers",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1817",
+      "name": "Biomechanics - Fundamentals and Modeling",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": [
+        "MW2368"
+      ]
+    },
+    {
+      "code": "MW2431",
+      "name": "Bio-Nanotechnology",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1145",
+      "name": "Bioseparation Engineering 1",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1146",
+      "name": "Bioseparation Engineering 2",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0018",
+      "name": "Bioprocesses",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0019",
+      "name": "Bioreaction Engineering",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2410",
+      "name": "Chromatography with ChromX ( ) Simulation Seminar",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2323",
+      "name": "Computational Acoustics",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED140016",
+      "name": "Computational Flow Stability and Transition",
+      "ec": 6,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1969",
+      "name": "Desalination",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": [
+        "MW0006"
+      ]
+    },
+    {
+      "code": "ED150044",
+      "name": "Design of Electric Vehicles",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0799",
+      "name": "Introduction to Nuclear Energy",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW8003",
+      "name": "Introduction in Philosophy for Engineers",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED170022",
+      "name": "Electrochemical Engineering",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2244",
+      "name": "Energy from Biomass and Residuals with Seminar",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2104",
+      "name": "Engineering Methods and Data Management for Mobile and Stationary Mechatronic Systems",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0036",
+      "name": "Factory Planning",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1586",
+      "name": "Vehicle Concepts: Design and Simulation",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2452",
+      "name": "Finite Elements in Fluid Mechanics",
+      "ec": 3,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1978",
+      "name": "Finite Elements in Materials Mechanics",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": [
+        "MW0612"
+      ]
+    },
+    {
+      "code": "MW2400",
+      "name": "Advanced Seminar for Safe Cyber-Physical Systems",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0049",
+      "name": "Joining Technologies",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED140020",
+      "name": "Geometrically Exact Beam Theories",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0053",
+      "name": "Foundry technical processes",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2462",
+      "name": "Basics of Additive Manufacturing",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED160060",
+      "name": "Fundamentals of Hydraulic System Technology",
+      "ec": 3,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0884",
+      "name": "Fundamentals of Nuclear Engineering",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2129",
+      "name": "Basics Human Factors / Ergonomics",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0964",
+      "name": "Fundamentals and Thermal-Hydraulic Analysis of Power Stations",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1918",
+      "name": "Industrial Software Development of Mechatronic Systems and Implementation in C++",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1339",
+      "name": "Intelligent Systems and Machine Learning for Production Processes",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1112",
+      "name": "Nuclear Fusion Reactor Engineering",
+      "ec": 3,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2455",
+      "name": "AI in Production Engineering",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2224",
+      "name": "Kinematic Design of Linkages using Matlab and CAD",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED140009",
+      "name": "Air Conditioning, Refrigeration and Heat Pumps",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2411",
+      "name": "Concepts and Software Design for Cyber-Physical Systems",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2201",
+      "name": "Cost Management in Product Development",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1042",
+      "name": "Laser Technology",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED160024",
+      "name": "Machine Learning for Product Development",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0993",
+      "name": "Design and Calculation of Technical Equipment",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0068",
+      "name": "Material Flow Engineering and Robotics in Intralogistics",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0038",
+      "name": "Mechatronic Device Technology",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0056",
+      "name": "Medical Technology 1 - An Organ System Based Approach",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0004",
+      "name": "Industrial Management",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0003",
+      "name": "Methods of Product Development",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1827",
+      "name": "Microscopic Biomechanics",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0080",
+      "name": "Microsensors/Actuators",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2152",
+      "name": "Modeling, Control and Design of Wind Energy Systems",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED160059",
+      "name": "Modelling Complex Sociotechnical Systems",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2390",
+      "name": "Modeling of Chemical Engineering Processes",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": [
+        "MW0992",
+        "MW0129"
+      ]
+    },
+    {
+      "code": "MW1141",
+      "name": "Modelling of Cellular Systems",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0084",
+      "name": "Assembly Technologies",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED160054",
+      "name": "Multiphysical Interactions in Mechanical Systems",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED160027",
+      "name": "Novel Processes and Materials in Additive Manufacturing",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0620",
+      "name": "Nonlinear Finite Element Methods",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": [
+        "MW0612"
+      ]
+    },
+    {
+      "code": "MW0850",
+      "name": "Non-linear Continuum Mechanics",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2368",
+      "name": "Nonlinear Continuum Mechanics",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110117",
+      "name": "Operational Safety",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2249",
+      "name": "Optimization and Model Analysis",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2450",
+      "name": "Physics-Informed Machine Learning",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0097",
+      "name": "Layout Planning of Logistical Systems",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1977",
+      "name": "Process Design",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": [
+        "MW0129"
+      ]
+    },
+    {
+      "code": "MW0101",
+      "name": "Product Ergonomics",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0102",
+      "name": "Production Ergonomics",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED180008",
+      "name": "Engineering Design of Industrial Cryogenic Plants",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0437",
+      "name": "Process and Plant Engineering",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": [
+        "MW0992"
+      ]
+    },
+    {
+      "code": "MW0104",
+      "name": "Quality Management",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1896",
+      "name": "Basic Course in Reaction Thermodynamics",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0867",
+      "name": "Robot Dynamics",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED140002",
+      "name": "Simulation of Additive Manufacturing Processes: Part 1 Fluid Mechanics",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED150007",
+      "name": "Smart Mobility - Assessment, Modeling, Design (5 ECTS)",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED150008",
+      "name": "Smart Mobility - Assessment, Modeling, Design (6 ECTS)",
+      "ec": 6,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2130",
+      "name": "Software Ergonomics",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2428",
+      "name": "Solar Engineering",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1814",
+      "name": "Solarthermal Power Plants",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0120",
+      "name": "Metal Cutting Machine Tools 1 - Fundamentals and Components",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2429",
+      "name": "Sports Engineering",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2324",
+      "name": "Stochastic Finite Element Method in Vibroacoustic Analysis",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW1353",
+      "name": "Radiation and Radiation-Protection",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2392",
+      "name": "Electricity and Thermal Storage in the Energy Sector",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED130009",
+      "name": "System and Functional Safety",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2098",
+      "name": "Engineering Dynamics",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0129",
+      "name": "Thermal Separation Principles 2",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110101",
+      "name": "Turbomachinery",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110097",
+      "name": "Combustion Chemistry",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2458",
+      "name": "Materials in Joining and Additive Manufacturing",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW2432",
+      "name": "Geared Transmission - Design and shifting elements",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "BV640007",
+      "name": "Non-destructive Testing",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0610",
+      "name": "Authorization of Medical Apparatus",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": [],
+      "tags": [
+        "core-module",
+        "free-elective"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED010016",
+      "name": "Hochschulpraktikum",
+      "ec": 4,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "hochschulpraktika",
+      "tracks": [],
+      "tags": [
+        "lab-course"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0258",
+      "name": "Aerodynamics of Aircraft (Practical Course)",
+      "ec": 4,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "hochschulpraktika",
+      "tracks": [],
+      "tags": [
+        "lab-course"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED140026",
+      "name": "A Foray into Multiphase Flows",
+      "ec": 3,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "ergaenzungen",
+      "tracks": [],
+      "tags": [
+        "supplementary"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "ED110227",
+      "name": "Advanced Earth System Modeling",
+      "ec": 3,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "ergaenzungen",
+      "tracks": [],
+      "tags": [
+        "supplementary"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "MW0142",
+      "name": "Aerodynamics of Ground Vehicles",
+      "ec": 3,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "ergaenzungen",
+      "tracks": [],
+      "tags": [
+        "supplementary"
+      ],
+      "prereqs": []
+    },
+    {
+      "code": "CLA20230",
+      "name": "Ethics and Responsibility",
+      "ec": 2,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "schluesselkompetenzen",
+      "tracks": [],
+      "tags": [
+        "key-skills"
+      ],
+      "prereqs": []
+    }
+  ],
+  "intent": {
+    "trackCode": "",
+    "profileCode": "",
+    "interests": "",
+    "ambitions": "",
+    "skills": ""
+  },
+  "track": "",
+  "profile": "",
+  "promptOpts": {
+    "tenantName": "TUM",
+    "request": "replace Aircraft Design Basics with a course that has no prerequisite conflict"
+  },
+  "cachedResponse": "{\"reasoning\":\"The student wants to replace 'Aircraft Design Basics' with a course that has no prerequisite conflict. 'Aircraft Design Advanced' (ED110177) is a suitable replacement as it is an advanced course in the same domain and does not appear to have prerequisite conflicts based on the provided information. It also fits the EC requirements for the swap.\",\"courses\":[{\"code\":\"ED110177\",\"reason\":\"Replaces Aircraft Design Basics and fits the advanced aircraft design interest.\"}],\"remove\":[{\"code\":\"LRG0100\",\"reason\":\"Replaced by ED110177 as per student's request.\",\"swapFor\":\"ED110177\"}]}",
+  "expectations": [
+    {
+      "type": "requestedSwap",
+      "value": "LRG0100"
+    },
+    {
+      "type": "suggestionUsable"
+    },
+    {
+      "type": "verifierOk"
+    },
+    {
+      "type": "noInvalidRemovals"
+    },
+    {
+      "type": "noUnknownCodes"
+    },
+    {
+      "type": "prereqsRespected"
+    },
+    {
+      "type": "minEC",
+      "value": 120
+    },
+    {
+      "type": "maxEC",
+      "value": 122
+    }
+  ]
+}

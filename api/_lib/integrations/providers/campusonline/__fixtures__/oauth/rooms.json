@@ -1,0 +1,53 @@
+{
+  "_synthetic": true,
+  "_sources": {
+    "rooms": "room_code, seats_sitting, floor, address, usage, arch_name: research notes 00-api-landscape-research.md section 1 (NavigaTUM scraper of Connectum, [D])",
+    "everything else": "CAMPUSonline community naming, a guess [U]: field names live in oauthFields.js and change with the first real recording"
+  },
+  "items": [
+    {
+      "room_code": "5606.EG.011",
+      "arch_name": "0001@5606",
+      "seats_sitting": 340,
+      "floor": "EG",
+      "address": "Boltzmannstr. 15, 85748 Garching",
+      "usage": "Hörsaal",
+      "name": "MW 0001"
+    },
+    {
+      "room_code": "0101.01.100",
+      "arch_name": "0100@0101",
+      "seats_sitting": 24,
+      "floor": "01",
+      "usage": "Seminarraum"
+    },
+    {
+      "room_code": "5606.EG.012",
+      "seats_sitting": 60,
+      "floor": "EG",
+      "usage": "Hörsaal"
+    },
+    {
+      "room_code": "5606.01.100",
+      "seats_sitting": 30,
+      "floor": "01",
+      "usage": "Seminarraum"
+    },
+    {
+      "room_code": "5606.01.101",
+      "seats_sitting": 30,
+      "floor": "01",
+      "usage": "Seminarraum"
+    },
+    {
+      "room_code": "5606.01.102",
+      "seats_sitting": "28",
+      "floor": "01",
+      "usage": "Seminarraum"
+    },
+    {
+      "arch_name": "no-code-here"
+    }
+  ],
+  "total": 7
+}

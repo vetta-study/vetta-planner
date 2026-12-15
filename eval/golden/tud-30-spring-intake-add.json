@@ -1,0 +1,245 @@
+{
+  "id": "tud-30-spring-intake-add",
+  "description": "Spring-intake student (offset 2), ADD-shaped \u2014 the sibling of tud-14-spring-intake-move, which covers moves. Every course in the plan sits in the column its calendar slot maps to for a February start, and the suggested elective SPR-AERO (calendar slot 1) is legal ONLY in the student column 3. There is deliberately no other aerodynamics elective, so the deterministic repair has nothing to substitute. Asserts initialVerifierOk, not just verifierOk: the repair is itself offset-aware and re-places the course, so a post-repair assertion passes at offset 0 too and the case would prove nothing. Verified by forcing offset to 0 \u2014 the gate fails.",
+  "tenant": "tudelft",
+  "tenantId": null,
+  "offset": 2,
+  "periodCount": 4,
+  "plan": [
+    {
+      "course": {
+        "code": "SPR-CORE",
+        "name": "Spring Core",
+        "ec": 6,
+        "quarters": [
+          3
+        ],
+        "span": 1,
+        "type": "core",
+        "category": "core",
+        "prereqs": [],
+        "tags": [],
+        "tracks": [
+          "ASM"
+        ]
+      },
+      "assignedQ": 1,
+      "displayType": "core"
+    },
+    {
+      "course": {
+        "code": "SPR-PPD",
+        "name": "Spring PPD",
+        "ec": 4,
+        "quarters": [
+          4
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "ppd",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 2,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "SPR-F1",
+        "name": "Filler One",
+        "ec": 15,
+        "quarters": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "SPR-F2",
+        "name": "Filler Two",
+        "ec": 15,
+        "quarters": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 2,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "SPR-F3",
+        "name": "Filler Three",
+        "ec": 15,
+        "quarters": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 4,
+      "displayType": "elective"
+    }
+  ],
+  "rulesConfig": {
+    "minTotalEC": 60,
+    "maxTotalEC": 65,
+    "ppdMin": 4,
+    "ppdMax": 12,
+    "quarterLabel": "Q"
+  },
+  "allCourses": [
+    {
+      "code": "SPR-CORE",
+      "name": "Spring Core",
+      "ec": 6,
+      "quarters": [
+        3
+      ],
+      "span": 1,
+      "type": "core",
+      "category": "core",
+      "prereqs": [],
+      "tags": [],
+      "tracks": [
+        "ASM"
+      ]
+    },
+    {
+      "code": "SPR-PPD",
+      "name": "Spring PPD",
+      "ec": 4,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "ppd",
+      "prereqs": [],
+      "tags": []
+    },
+    {
+      "code": "SPR-F1",
+      "name": "Filler One",
+      "ec": 15,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": []
+    },
+    {
+      "code": "SPR-F2",
+      "name": "Filler Two",
+      "ec": 15,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": []
+    },
+    {
+      "code": "SPR-F3",
+      "name": "Filler Three",
+      "ec": 15,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": []
+    },
+    {
+      "code": "SPR-AERO",
+      "name": "Aerodynamics II",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": [
+        "aerodynamics",
+        "cfd"
+      ]
+    }
+  ],
+  "intent": {
+    "trackCode": "ASM",
+    "profileCode": "MM",
+    "interests": "aerodynamics, CFD",
+    "ambitions": "Become an aerodynamics engineer",
+    "skills": "Python, CFD basics",
+    "trackName": "Aerospace Structures & Materials",
+    "profileName": "Multidisciplinary"
+  },
+  "track": "ASM",
+  "profile": "MM",
+  "promptOpts": {
+    "tenantName": "TU Delft",
+    "trackName": "Aerospace Structures & Materials",
+    "profileName": "Multidisciplinary"
+  },
+  "cachedResponse": "{\"reasoning\": \"SPR-AERO fills the remaining 5 EC and is offered in the student's third column.\", \"courses\": [{\"code\": \"SPR-AERO\", \"reason\": \"Matches the aerodynamics/CFD interest and fits the open column\"}], \"remove\": []}",
+  "expectations": [
+    {
+      "type": "verifierOk"
+    },
+    {
+      "type": "initialVerifierOk"
+    },
+    {
+      "type": "noUnknownCodes"
+    },
+    {
+      "type": "mustIncludeCode",
+      "value": "SPR-AERO"
+    },
+    {
+      "type": "maxEC",
+      "value": 65
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_comment": "Per-file census of `_isTUM` / `_isTUDelft` branches in shipped src/ and api/ code (comments stripped, test files excluded, src/lib/tenantFlags.js excluded because that is where the two booleans are DERIVED). Enforced by tests/tenant-coupling-guard.test.js as a RATCHET: a count may fall, never rise, and a file absent from this map must stay at zero. Lower the number in the same commit that removes the branches — the guard tells you the new value.",
+  "_why": "The sibling guard (tests/tenant-slug-guard.test.js) only matches the string literals \"tum\"/\"tudelft\". These two booleans are exported from an allowlisted module, so every branch on them was invisible to CI while docs/new-tenant-runbook.md promised onboarding needs no code changes in src/ or api/. That promise holds for a TU Delft-shaped tenant (4 quarters, tracks->profiles) and does not hold for a semester-based one, which is most German and Italian universities. This file is what makes the gap measurable instead of rediscovered by grep.",
+  "_apiMustStayZero": "api/ is deliberately absent from perFile and the guard asserts a hard zero for it. Every API route resolves tenants through api/_lib/tenant.js:getTenant, and src/lib/validation.js runs its EC math with no tenant branch at all. That is the property that makes a new customer a DB row instead of a deploy; it is worth failing a build over.",
+  "perFile": {
+    "src/App.jsx": 36,
+    "src/hooks/usePlanEdits.js": 5,
+    "src/components/steps/LandingStep.jsx": 4,
+    "src/components/steps/ModuleColumnsStep.jsx": 2,
+    "src/components/steps/TrackStep.jsx": 8,
+    "src/components/steps/CareerStep.jsx": 3,
+    "src/components/PlanBOverlay.jsx": 11,
+    "src/components/PlannerPeriodGrid.jsx": 5,
+    "src/components/PrintPlan.jsx": 12,
+    "src/components/BrowseElectives.jsx": 11,
+    "src/components/browse/FilterBar.jsx": 9,
+    "src/components/ChromeBar.jsx": 6,
+    "src/components/ComparePlans.jsx": 3,
+    "src/components/PlanBSetup.jsx": 4,
+    "src/components/RulesModal.jsx": 8,
+    "src/components/SemesterGrid.jsx": 2,
+    "src/components/StudentGuide.jsx": 2,
+    "src/components/Y2Q1Selector.jsx": 3,
+    "src/components/cards/BrowseCard.jsx": 4,
+    "src/components/cards/PlanCard.jsx": 3,
+    "src/components/cards/DetailsBox.jsx": 2,
+    "src/components/ui/Btn.jsx": 4,
+    "src/lib/browse/filterPredicate.js": 2,
+    "src/lib/courseLinks.js": 2,
+    "src/lib/browseFilter.js": 2
+  }
+}

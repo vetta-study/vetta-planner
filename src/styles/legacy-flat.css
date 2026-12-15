@@ -1,0 +1,34 @@
+/* TU Delft's NON-mist surfaces, frozen: /legal, /changelog, /security and
+   /owner. Transitional — delete this file once those pages have had the token
+   pass (TODOS.md).
+
+   Until 2026-09-11 the flat institutional treatment in tum-theme.css was
+   scoped to [data-tenant="tum"|"tudelft"], so EVERY TU Delft page rendered
+   square and shadowless. The student planner has since moved to Cool mist
+   (tokens.css), and the admin console followed on 2026-09-29. The pages above
+   still carry inline `borderRadius: 12` / `boxShadow` literals that were only
+   ever invisible because of the !important override below, so dropping it
+   outright would silently restyle pages nobody asked to change.
+
+   The :not([data-theme="mist"]) guard is what makes this safe: the student
+   surface and the admin console set data-theme="mist" (src/lib/tenant.js), so
+   they opt out, and every route that does not keeps exactly the look it
+   shipped with. Source of truth: DESIGN.md. */
+
+html[data-tenant="tudelft"]:not([data-theme="mist"]),
+html[data-tenant="tudelft"]:not([data-theme="mist"]) * {
+  font-family: "Helvetica Neue", Arimo, Helvetica, Arial, sans-serif !important;
+}
+
+html[data-tenant="tudelft"]:not([data-theme="mist"]) *,
+html[data-tenant="tudelft"]:not([data-theme="mist"]) *::before,
+html[data-tenant="tudelft"]:not([data-theme="mist"]) *::after {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+html[data-tenant="tudelft"]:not([data-theme="mist"]) .tum-num,
+html[data-tenant="tudelft"]:not([data-theme="mist"]) [data-num] {
+  font-family: "IBM Plex Mono", "SF Mono", ui-monospace, monospace !important;
+  font-variant-numeric: tabular-nums;
+}

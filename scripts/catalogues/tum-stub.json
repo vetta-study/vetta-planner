@@ -1,0 +1,216 @@
+{
+  "_note": "STUB — fill in real course codes from https://www.tum.de/en/studies/degree-programs/detail/aerospace-engineering-master-of-science-msc and coordination.asg@ed.tum.de. This file spins up a working /tum demo.",
+  "tenant": {
+    "name": "TU Munich — MSc Aerospace Engineering",
+    "branding": {
+      "primary": "#0065BD",
+      "navy": "#003359"
+    }
+  },
+  "tracks": {
+    "AERO": {
+      "name": "Aeronautics",
+      "profiles": {
+        "APD": "Aerodynamics and Propulsion Design",
+        "ASD": "Aerospace Structural Design"
+      }
+    },
+    "SPACE": {
+      "name": "Astronautics",
+      "profiles": {
+        "SYS": "Space Systems",
+        "MIS": "Mission Analysis"
+      }
+    },
+    "HELI": {
+      "name": "Helicopter Technology",
+      "profiles": {
+        "HD": "Helicopter Design"
+      }
+    }
+  },
+  "courses": [
+    {
+      "code": "MW2340",
+      "name": "Flight Mechanics I",
+      "ec": 6,
+      "quarters": [1],
+      "span": 1,
+      "type": "core",
+      "tracks": ["AERO"],
+      "profiles": [],
+      "tags": ["flight mechanics", "stability", "performance"],
+      "prereqs": [],
+      "desc": "Aircraft performance, steady and unsteady flight, stability and control fundamentals.",
+      "assessment": "Written exam 90 min."
+    },
+    {
+      "code": "MW2341",
+      "name": "Aerodynamics I",
+      "ec": 6,
+      "quarters": [1],
+      "span": 1,
+      "type": "core",
+      "tracks": ["AERO"],
+      "profiles": [],
+      "tags": ["aerodynamics", "lifting surfaces", "boundary layer"],
+      "prereqs": [],
+      "desc": "Potential flow, conformal mapping, wing theory, boundary layer fundamentals.",
+      "assessment": "Written exam."
+    },
+    {
+      "code": "MW2342",
+      "name": "Structural Mechanics",
+      "ec": 6,
+      "quarters": [1],
+      "span": 1,
+      "type": "core",
+      "tracks": ["AERO"],
+      "profiles": [],
+      "tags": ["structures", "FEM", "composites"],
+      "prereqs": [],
+      "desc": "Aerostructures analysis: thin-walled beams, torsion, composite laminates, buckling.",
+      "assessment": "Written exam."
+    },
+    {
+      "code": "MW2343",
+      "name": "Aircraft Propulsion",
+      "ec": 6,
+      "quarters": [2],
+      "span": 1,
+      "type": "core",
+      "tracks": ["AERO"],
+      "profiles": [],
+      "tags": ["propulsion", "turbomachinery", "engine cycle"],
+      "prereqs": ["MW2341"],
+      "desc": "Gas turbine engine thermodynamic cycles, compressors, turbines, combustion.",
+      "assessment": "Written exam + oral."
+    },
+    {
+      "code": "MW2344",
+      "name": "Aircraft Design",
+      "ec": 8,
+      "quarters": [2],
+      "span": 1,
+      "type": "profile",
+      "tracks": ["AERO"],
+      "profiles": ["APD", "ASD"],
+      "tags": ["aircraft design", "MDO"],
+      "prereqs": ["MW2340", "MW2341"],
+      "desc": "Conceptual and preliminary aircraft design project. Iterative MDO with aerodynamics, structures, and propulsion coupling.",
+      "assessment": "Group design report + presentation."
+    },
+    {
+      "code": "LRT-001",
+      "name": "Orbital Mechanics",
+      "ec": 6,
+      "quarters": [1],
+      "span": 1,
+      "type": "core",
+      "tracks": ["SPACE"],
+      "profiles": [],
+      "tags": ["orbital mechanics", "astrodynamics", "Kepler"],
+      "prereqs": [],
+      "desc": "Two-body problem, orbital elements, manoeuvres, perturbations, interplanetary trajectories.",
+      "assessment": "Written exam."
+    },
+    {
+      "code": "LRT-002",
+      "name": "Spacecraft Systems Engineering",
+      "ec": 6,
+      "quarters": [1],
+      "span": 1,
+      "type": "core",
+      "tracks": ["SPACE"],
+      "profiles": [],
+      "tags": ["systems engineering", "spacecraft", "subsystems"],
+      "prereqs": [],
+      "desc": "Spacecraft subsystems: power, thermal, ADCS, communications. System trade studies.",
+      "assessment": "Group project + exam."
+    },
+    {
+      "code": "LRT-003",
+      "name": "Rocket Propulsion",
+      "ec": 6,
+      "quarters": [2],
+      "span": 1,
+      "type": "profile",
+      "tracks": ["SPACE"],
+      "profiles": ["SYS"],
+      "tags": ["rockets", "propellants", "nozzle"],
+      "prereqs": [],
+      "desc": "Chemical propulsion: rocket equation, nozzle design, liquid and solid propellant systems.",
+      "assessment": "Written exam."
+    },
+    {
+      "code": "LRT-004",
+      "name": "Mission Analysis and Design",
+      "ec": 6,
+      "quarters": [2],
+      "span": 1,
+      "type": "profile",
+      "tracks": ["SPACE"],
+      "profiles": ["MIS"],
+      "tags": ["mission design", "trajectory", "systems"],
+      "prereqs": ["LRT-001"],
+      "desc": "End-to-end mission design: launch window, trajectory optimisation, payload sizing.",
+      "assessment": "Computational project + report."
+    },
+    {
+      "code": "MW-EL-001",
+      "name": "Computational Aerodynamics",
+      "ec": 4,
+      "quarters": [3],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "profiles": [],
+      "tags": ["CFD", "RANS", "OpenFOAM"],
+      "prereqs": ["MW2341"],
+      "desc": "CFD for aerospace: RANS turbulence modelling, grid generation, validation with OpenFOAM.",
+      "assessment": "Computational assignment + oral."
+    },
+    {
+      "code": "MW-EL-002",
+      "name": "Aeroelasticity",
+      "ec": 4,
+      "quarters": [3],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "profiles": [],
+      "tags": ["aeroelasticity", "flutter", "divergence"],
+      "prereqs": ["MW2341", "MW2342"],
+      "desc": "Static and dynamic aeroelasticity: divergence, flutter, gust response. Panel and strip methods.",
+      "assessment": "Written exam."
+    },
+    {
+      "code": "MW-EL-003",
+      "name": "Autonomous Systems",
+      "ec": 4,
+      "quarters": [4],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "profiles": [],
+      "tags": ["autonomous", "AI", "control", "UAV"],
+      "prereqs": [],
+      "desc": "Autonomous flight: planning, perception, machine learning for aerospace applications.",
+      "assessment": "Project + oral."
+    },
+    {
+      "code": "MW-EL-004",
+      "name": "Lightweight Design",
+      "ec": 4,
+      "quarters": [3],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "profiles": [],
+      "tags": ["lightweight", "topology optimization", "composites"],
+      "prereqs": ["MW2342"],
+      "desc": "Topology optimisation, multi-material design, advanced composites for weight-critical structures.",
+      "assessment": "Design project."
+    }
+  ]
+}

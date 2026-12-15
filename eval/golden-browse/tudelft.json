@@ -1,0 +1,41 @@
+{
+  "_note": "Browse 'For me' profiles for scripts/eval-browse.mjs (browse-relevance spec §5, P0.4). Same format as tum.json. Written by Claude on 2026-10-02 from course names only; not human-verified. Labels written by the team measure agreement with the team, not with students.",
+  "profiles": [
+    {
+      "id": "tud-propulsion",
+      "typed": ["propulsion engineer for jet engines", "combustion and turbomachinery", "Python"],
+      "role": "PROPULSION",
+      "judgements": { "AE4238": 3, "AE4206-24": 3, "AE4262": 3, "AE4263": 3, "AE4903": 2, "AE4261-26": 2, "AE4140": 1, "AE4870A": 1 }
+    },
+    {
+      "id": "tud-flight-control",
+      "typed": ["flight control and autopilots", "nonlinear and robust control", "MATLAB, Simulink"],
+      "role": "GNC",
+      "judgements": { "AE4301": 3, "AE4301P": 3, "AE4311": 3, "AE4351": 3, "AE4320": 2, "AE4304": 2, "SC42001": 2, "AE4902": 1, "AE4314-21": 1 }
+    },
+    {
+      "id": "tud-composite-structures",
+      "typed": ["composite aircraft structures", "fatigue and structural integrity", "FEM"],
+      "role": "STRESS",
+      "judgements": { "AE4ASM510": 3, "AE4ASM109": 3, "AE4ASM005": 3, "AE4ASM504": 3, "AE4ASM106": 2, "AE4ASM511": 2, "AE4ASM010": 2, "AE4ASM110-22": 1, "AE4ASM520": 1, "ME44106": 1 }
+    },
+    {
+      "id": "tud-aero-cfd",
+      "typed": ["aerodynamics and CFD", "turbulence simulation", "OpenFOAM"],
+      "role": "AERO_CFD",
+      "judgements": { "AE4202": 3, "AE4136-24": 3, "AE4139": 3, "AE4130-22": 2, "AE4120": 2, "ME45030": 2, "ME45155": 2, "AE4135": 1, "AE4143": 1 }
+    },
+    {
+      "id": "tud-space",
+      "typed": ["satellite missions and astrodynamics", "orbit determination", "Python"],
+      "role": "ASTRO",
+      "judgements": { "AE4874-I": 3, "AE4868-25": 3, "AE4872": 3, "AE4894": 3, "AE4889": 2, "AE4902": 2, "AE4S12-23": 1, "AE4898": 1 }
+    },
+    {
+      "id": "tud-drones",
+      "typed": ["autonomous micro air vehicles", "drones and robotics", "Python, C++"],
+      "role": "UAV",
+      "judgements": { "AE4317": 3, "AE4324": 2, "AE4350": 2, "AE4353": 2, "RO47002": 1, "RO47019": 1, "AE4301": 1 }
+    }
+  ]
+}

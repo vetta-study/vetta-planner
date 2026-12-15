@@ -1,0 +1,161 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.4.15/schema.json",
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "files": {
+    "includes": [
+      "api/**/*.js",
+      "db/**/*.js",
+      "src/**/*.{js,jsx}",
+      "scripts/**/*.{js,mjs}"
+    ],
+    "maxSize": 2097152
+  },
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineWidth": 120,
+    "lineEnding": "lf"
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "recommended": true,
+      "correctness": {
+        "noUnusedVariables": "warn",
+        "noUnusedImports": "warn",
+        "noUndeclaredVariables": "error"
+      }
+    }
+  },
+  "javascript": {
+    "formatter": {
+      "quoteStyle": "double",
+      "trailingCommas": "es5"
+    }
+  },
+  "overrides": [
+    {
+      "includes": [
+        "scripts/**"
+      ],
+      "linter": {
+        "rules": {
+          "suspicious": {
+            "noAssignInExpressions": "off"
+          }
+        }
+      }
+    },
+    {
+      "includes": [
+        "src/App.jsx",
+        "src/lib/plannerStorage.js",
+        "src/hooks/usePlanEdits.js",
+        "src/components/steps/**",
+        "src/components/PlanBOverlay.jsx",
+        "src/components/PlannerPeriodGrid.jsx",
+        "src/components/PrintPlan.jsx",
+        "src/data/**",
+        "src/i18n/**"
+      ],
+      "formatter": {
+        "enabled": false
+      },
+      "assist": {
+        "actions": {
+          "source": {
+            "organizeImports": "off"
+          }
+        }
+      }
+    },
+    {
+      "includes": [
+        "src/App.jsx",
+        "src/lib/plannerStorage.js",
+        "src/hooks/usePlanEdits.js",
+        "src/components/steps/**",
+        "src/components/PlanBOverlay.jsx",
+        "src/components/PlannerPeriodGrid.jsx",
+        "src/components/PrintPlan.jsx"
+      ],
+      "linter": {
+        "rules": {
+          "complexity": {
+            "useArrowFunction": "off"
+          },
+          "style": {
+            "useTemplate": "off"
+          },
+          "correctness": {
+            "useExhaustiveDependencies": "warn",
+            "useHookAtTopLevel": "warn",
+            "noInnerDeclarations": "warn"
+          },
+          "a11y": {
+            "useButtonType": "warn",
+            "noLabelWithoutControl": "warn",
+            "useSemanticElements": "warn",
+            "noSvgWithoutTitle": "warn",
+            "useAriaPropsSupportedByRole": "warn",
+            "noStaticElementInteractions": "warn",
+            "noRedundantRoles": "warn",
+            "noInteractiveElementToNoninteractiveRole": "warn"
+          }
+        }
+      }
+    },
+    {
+      "includes": [
+        "src/routeGuards.jsx",
+        "src/main.jsx"
+      ],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "useHookAtTopLevel": "off"
+          }
+        }
+      }
+    },
+    {
+      "includes": [
+        "src/**/*.test.{js,jsx}",
+        "src/**/*.dom.test.{js,jsx}"
+      ],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "useHookAtTopLevel": "off",
+            "useExhaustiveDependencies": "off"
+          }
+        }
+      }
+    },
+    {
+      "includes": [
+        "src/components/cards/PlanCard.jsx"
+      ],
+      "linter": {
+        "rules": {
+          "a11y": {
+            "noNoninteractiveTabindex": "off"
+          }
+        }
+      }
+    }
+  ],
+  "assist": {
+    "enabled": true,
+    "actions": {
+      "source": {
+        "organizeImports": "on"
+      }
+    }
+  }
+}

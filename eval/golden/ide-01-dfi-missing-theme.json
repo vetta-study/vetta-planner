@@ -1,0 +1,2316 @@
+{
+  "id": "ide-01-dfi-missing-theme",
+  "description": "TU Delft IDE (tudelft-ide) DfI student, two-year plan (periodCount 8), 115 EC: every compulsory course, the graduation project at Y2 Q3, an elective studio, 30 EC of free electives, but only 2 of the 3 DfI theme courses (10 of 15 EC). The answer is a third DfI theme course, not an IPD/SPD one. rulesConfig is what getServerRulesConfig returns for DfI (track-scoped minimums, expectedCompulsoryCodes, codePrefix IDEM). IDE spec S10.",
+  "_cachedResponseNote": "PLACEHOLDER: the cachedResponse below is hand-written, not a recorded model answer. It only proves the grader/verifier path. Per spec S10 (round 2, N7) this case must be run live ONCE with founder-approved spend (EVAL_LIVE=1 EVAL_CASE=ide-01-dfi-missing-theme) and the real response recorded here before the PR-B merge.",
+  "tenant": "tudelft-ide",
+  "tenantId": null,
+  "periodCount": 8,
+  "plan": [
+    {
+      "course": {
+        "code": "IDEM4101",
+        "name": "Delft Lectures on Design",
+        "ec": 5,
+        "quarters": [
+          1
+        ],
+        "span": 1,
+        "type": "core",
+        "tracks": [
+          "IPD",
+          "DFI",
+          "SPD",
+          "SPD24"
+        ],
+        "tags": [
+          "faculty-core"
+        ],
+        "prereqs": [],
+        "id": 29408,
+        "profiles": []
+      },
+      "assignedQ": 1,
+      "displayType": "core"
+    },
+    {
+      "course": {
+        "code": "IDEM1101",
+        "name": "Human-Centered Design and Beyond",
+        "ec": 5,
+        "quarters": [
+          1
+        ],
+        "span": 1,
+        "type": "core",
+        "tracks": [
+          "DFI"
+        ],
+        "tags": [
+          "programme-course"
+        ],
+        "prereqs": [],
+        "id": 29411,
+        "profiles": []
+      },
+      "assignedQ": 1,
+      "displayType": "core"
+    },
+    {
+      "course": {
+        "code": "IDEM1100",
+        "name": "Dare to Design Studio",
+        "ec": 10,
+        "quarters": [
+          1
+        ],
+        "span": 2,
+        "type": "core",
+        "tracks": [
+          "DFI"
+        ],
+        "tags": [
+          "design-studio"
+        ],
+        "prereqs": [],
+        "id": 29410,
+        "profiles": []
+      },
+      "assignedQ": 1,
+      "displayType": "core"
+    },
+    {
+      "course": {
+        "code": "IDEM1102-26",
+        "name": "Consequences of Design",
+        "ec": 5,
+        "quarters": [
+          2
+        ],
+        "span": 1,
+        "type": "core",
+        "tracks": [
+          "DFI"
+        ],
+        "tags": [
+          "programme-course"
+        ],
+        "prereqs": [],
+        "id": 29412,
+        "profiles": []
+      },
+      "assignedQ": 2,
+      "displayType": "core"
+    },
+    {
+      "course": {
+        "code": "IDEM1103-25",
+        "name": "Research to/for/through Design",
+        "ec": 5,
+        "quarters": [
+          2
+        ],
+        "span": 1,
+        "type": "core",
+        "tracks": [
+          "DFI"
+        ],
+        "tags": [
+          "programme-course"
+        ],
+        "prereqs": [],
+        "id": 29413,
+        "profiles": []
+      },
+      "assignedQ": 2,
+      "displayType": "core"
+    },
+    {
+      "course": {
+        "code": "IDEM4201",
+        "name": "Design Processes and Practices",
+        "ec": 5,
+        "quarters": [
+          3
+        ],
+        "span": 1,
+        "type": "core",
+        "tracks": [
+          "IPD",
+          "DFI",
+          "SPD",
+          "SPD24"
+        ],
+        "tags": [
+          "faculty-core"
+        ],
+        "prereqs": [],
+        "id": 29409,
+        "profiles": []
+      },
+      "assignedQ": 3,
+      "displayType": "core"
+    },
+    {
+      "course": {
+        "code": "IDEM1211",
+        "name": "Design for Emotion and Well-being",
+        "ec": 5,
+        "quarters": [
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "tracks": [],
+        "tags": [
+          "theme-course"
+        ],
+        "prereqs": [],
+        "category": "theme_dfi",
+        "id": 29414,
+        "profiles": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "IDEM1210-25",
+        "name": "Multi-Sensory Design Studio",
+        "ec": 10,
+        "quarters": [
+          3
+        ],
+        "span": 2,
+        "type": "elective",
+        "tracks": [
+          "DFI"
+        ],
+        "tags": [
+          "design-studio"
+        ],
+        "prereqs": [],
+        "category": "elective_studio",
+        "id": 29423,
+        "profiles": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "IDEM1212-25",
+        "name": "Assessment for Impact",
+        "ec": 5,
+        "quarters": [
+          4
+        ],
+        "span": 1,
+        "type": "elective",
+        "tracks": [],
+        "tags": [
+          "theme-course"
+        ],
+        "prereqs": [],
+        "category": "theme_dfi",
+        "id": 29415,
+        "profiles": []
+      },
+      "assignedQ": 4,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "IDEM101",
+        "name": "Advanced Service Thinking and Design Practice",
+        "ec": 5,
+        "quarters": [
+          1
+        ],
+        "span": 1,
+        "type": "elective",
+        "tracks": [],
+        "tags": [
+          "faculty-elective"
+        ],
+        "prereqs": [],
+        "id": 29426,
+        "profiles": []
+      },
+      "assignedQ": 5,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "IDEM102",
+        "name": "Build Your Start-up 1: Idea Validation",
+        "ec": 5,
+        "quarters": [
+          1
+        ],
+        "span": 1,
+        "type": "elective",
+        "tracks": [],
+        "tags": [
+          "faculty-elective"
+        ],
+        "prereqs": [],
+        "id": 29427,
+        "profiles": []
+      },
+      "assignedQ": 5,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "IDEM202",
+        "name": "Advanced Visualisation for Design",
+        "ec": 5,
+        "quarters": [
+          1
+        ],
+        "span": 1,
+        "type": "elective",
+        "tracks": [],
+        "tags": [
+          "faculty-elective"
+        ],
+        "prereqs": [],
+        "id": 29432,
+        "profiles": []
+      },
+      "assignedQ": 5,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "IDEM103",
+        "name": "Build Your Start-up 2: Prototyping",
+        "ec": 5,
+        "quarters": [
+          2
+        ],
+        "span": 1,
+        "type": "elective",
+        "tracks": [],
+        "tags": [
+          "faculty-elective"
+        ],
+        "prereqs": [],
+        "id": 29428,
+        "profiles": []
+      },
+      "assignedQ": 6,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "IDEM105",
+        "name": "Exploring Design Intelligence",
+        "ec": 5,
+        "quarters": [
+          2
+        ],
+        "span": 1,
+        "type": "elective",
+        "tracks": [],
+        "tags": [
+          "faculty-elective"
+        ],
+        "prereqs": [],
+        "id": 29430,
+        "profiles": []
+      },
+      "assignedQ": 6,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "IDEM201",
+        "name": "Advanced Visualisation for Communication",
+        "ec": 5,
+        "quarters": [
+          2
+        ],
+        "span": 1,
+        "type": "elective",
+        "tracks": [],
+        "tags": [
+          "faculty-elective"
+        ],
+        "prereqs": [],
+        "id": 29431,
+        "profiles": []
+      },
+      "assignedQ": 6,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "IDEM1001",
+        "name": "Graduation Project DfI",
+        "ec": 30,
+        "quarters": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "span": 2,
+        "type": "core",
+        "tracks": [
+          "DFI"
+        ],
+        "tags": [
+          "graduation"
+        ],
+        "prereqs": [],
+        "category": "thesis",
+        "id": 29472,
+        "profiles": [],
+        "earliestPeriod": 7
+      },
+      "assignedQ": 7,
+      "displayType": "core"
+    }
+  ],
+  "rulesConfig": {
+    "minTotalEC": 120,
+    "maxTotalEC": 120,
+    "maxTotalECHard": 125,
+    "maxTotalECAdvice": 120,
+    "y1Only": false,
+    "quarterLabel": "Q",
+    "quarterOverloadEC": 20,
+    "quarterUnderloadEC": 10,
+    "checkCompulsoryCodes": true,
+    "aiHeuristics": {
+      "targetPeriod": null,
+      "targetPeriodFloorEc": null,
+      "defaultPeriodEc": 10,
+      "ecBandBufferEc": 8,
+      "codePrefix": "IDEM"
+    },
+    "planStructure": {
+      "modes": [
+        "fullTime"
+      ],
+      "baseCount": 8,
+      "customMin": 8,
+      "customMax": 8,
+      "periodsPerYear": 4
+    },
+    "categoryMinimums": [
+      {
+        "category": "theme_dfi",
+        "label": "DfI theme courses (choose 3)",
+        "min": 15,
+        "tracks": [
+          "DFI"
+        ]
+      },
+      {
+        "category": "elective_studio",
+        "label": "Elective design studio (choose 1)",
+        "min": 10,
+        "tracks": [
+          "DFI",
+          "SPD",
+          "SPD24"
+        ]
+      },
+      {
+        "category": "thesis",
+        "label": "Graduation project",
+        "min": 30,
+        "max": 30
+      }
+    ],
+    "trackCode": "DFI",
+    "prereqsEnforced": false,
+    "borrowedElectives": false,
+    "trackEquivalentCodes": [
+      "IDEM3104"
+    ],
+    "expectedCompulsoryCodes": [
+      "IDEM4101",
+      "IDEM4201",
+      "IDEM1101",
+      "IDEM1102-26",
+      "IDEM1103-25",
+      "IDEM1100",
+      "IDEM1001"
+    ]
+  },
+  "allCourses": [
+    {
+      "code": "IDEM4101",
+      "name": "Delft Lectures on Design",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "core",
+      "tracks": [
+        "IPD",
+        "DFI",
+        "SPD",
+        "SPD24"
+      ],
+      "tags": [
+        "faculty-core"
+      ],
+      "prereqs": [],
+      "id": 29408,
+      "profiles": []
+    },
+    {
+      "code": "IDEM4201",
+      "name": "Design Processes and Practices",
+      "ec": 5,
+      "quarters": [
+        3
+      ],
+      "span": 1,
+      "type": "core",
+      "tracks": [
+        "IPD",
+        "DFI",
+        "SPD",
+        "SPD24"
+      ],
+      "tags": [
+        "faculty-core"
+      ],
+      "prereqs": [],
+      "id": 29409,
+      "profiles": []
+    },
+    {
+      "code": "IDEM2101",
+      "name": "Advanced Product Engineering",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "core",
+      "tracks": [
+        "IPD"
+      ],
+      "tags": [
+        "programme-course"
+      ],
+      "prereqs": [],
+      "id": 29477,
+      "profiles": []
+    },
+    {
+      "code": "IDEM2102",
+      "name": "Cognitive and Psychological Foundations for Product Design",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "core",
+      "tracks": [
+        "IPD"
+      ],
+      "tags": [
+        "programme-course"
+      ],
+      "prereqs": [],
+      "id": 29478,
+      "profiles": []
+    },
+    {
+      "code": "IDEM2103",
+      "name": "Empirical Design Research",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "core",
+      "tracks": [
+        "IPD"
+      ],
+      "tags": [
+        "programme-course"
+      ],
+      "prereqs": [],
+      "id": 29479,
+      "profiles": []
+    },
+    {
+      "code": "IDEM1101",
+      "name": "Human-Centered Design and Beyond",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "core",
+      "tracks": [
+        "DFI"
+      ],
+      "tags": [
+        "programme-course"
+      ],
+      "prereqs": [],
+      "id": 29411,
+      "profiles": []
+    },
+    {
+      "code": "IDEM1102-26",
+      "name": "Consequences of Design",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "core",
+      "tracks": [
+        "DFI"
+      ],
+      "tags": [
+        "programme-course"
+      ],
+      "prereqs": [],
+      "id": 29412,
+      "profiles": []
+    },
+    {
+      "code": "IDEM1103-25",
+      "name": "Research to/for/through Design",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "core",
+      "tracks": [
+        "DFI"
+      ],
+      "tags": [
+        "programme-course"
+      ],
+      "prereqs": [],
+      "id": 29413,
+      "profiles": []
+    },
+    {
+      "code": "IDEM3101",
+      "name": "Foresight and Backcasting",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "core",
+      "tracks": [
+        "SPD",
+        "SPD24"
+      ],
+      "tags": [
+        "programme-course"
+      ],
+      "prereqs": [],
+      "id": 29541,
+      "profiles": []
+    },
+    {
+      "code": "IDEM3102-26",
+      "name": "Qualitative Insights for Strategic Design",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "core",
+      "tracks": [
+        "SPD"
+      ],
+      "tags": [
+        "programme-course"
+      ],
+      "prereqs": [],
+      "replaces": [
+        "IDEM3102"
+      ],
+      "id": 29542,
+      "profiles": []
+    },
+    {
+      "code": "IDEM3103-26",
+      "name": "Deep Dive into Organisations",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "core",
+      "tracks": [
+        "SPD"
+      ],
+      "tags": [
+        "programme-course"
+      ],
+      "prereqs": [],
+      "id": 29543,
+      "profiles": []
+    },
+    {
+      "code": "IDEM3104",
+      "name": "Driving Innovation through Quantitative Data",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "core",
+      "tracks": [
+        "SPD"
+      ],
+      "tags": [
+        "programme-course"
+      ],
+      "prereqs": [],
+      "replaces": [
+        "IDEM3202"
+      ],
+      "id": 29545,
+      "profiles": []
+    },
+    {
+      "code": "IDEM2100-25",
+      "name": "Products Now Studio",
+      "ec": 10,
+      "quarters": [
+        1
+      ],
+      "span": 2,
+      "type": "core",
+      "tracks": [
+        "IPD"
+      ],
+      "tags": [
+        "design-studio"
+      ],
+      "prereqs": [],
+      "id": 29476,
+      "profiles": []
+    },
+    {
+      "code": "IDEM2200",
+      "name": "Product Futures Studio",
+      "ec": 10,
+      "quarters": [
+        3
+      ],
+      "span": 2,
+      "type": "core",
+      "tracks": [
+        "IPD"
+      ],
+      "tags": [
+        "design-studio"
+      ],
+      "prereqs": [],
+      "id": 29489,
+      "profiles": []
+    },
+    {
+      "code": "IDEM1100",
+      "name": "Dare to Design Studio",
+      "ec": 10,
+      "quarters": [
+        1
+      ],
+      "span": 2,
+      "type": "core",
+      "tracks": [
+        "DFI"
+      ],
+      "tags": [
+        "design-studio"
+      ],
+      "prereqs": [],
+      "id": 29410,
+      "profiles": []
+    },
+    {
+      "code": "IDEM3100-25",
+      "name": "Strategic Design Studio",
+      "ec": 10,
+      "quarters": [
+        1
+      ],
+      "span": 2,
+      "type": "core",
+      "tracks": [
+        "SPD",
+        "SPD24"
+      ],
+      "tags": [
+        "design-studio"
+      ],
+      "prereqs": [],
+      "id": 29540,
+      "profiles": []
+    },
+    {
+      "code": "IDEM2211",
+      "name": "AI Products and Services",
+      "ec": 5,
+      "quarters": [
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_ipd",
+      "id": 29480,
+      "profiles": []
+    },
+    {
+      "code": "IDEM2224",
+      "name": "Repair and Recycling!",
+      "ec": 5,
+      "quarters": [
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_ipd",
+      "replaces": [
+        "IDEM309"
+      ],
+      "id": 29237,
+      "profiles": []
+    },
+    {
+      "code": "IDEM2231-26",
+      "name": "Material Driven Design",
+      "ec": 5,
+      "quarters": [
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_ipd",
+      "id": 29486,
+      "profiles": []
+    },
+    {
+      "code": "IDEM2212",
+      "name": "Intelligent Industrial Systems",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_ipd",
+      "id": 29481,
+      "profiles": []
+    },
+    {
+      "code": "IDEM2213",
+      "name": "Data-Centric Design for Connected Products",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_ipd",
+      "id": 29482,
+      "profiles": []
+    },
+    {
+      "code": "IDEM2221",
+      "name": "Strategic Integration of Sustainability in Design",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_ipd",
+      "id": 29483,
+      "profiles": []
+    },
+    {
+      "code": "IDEM2223-25",
+      "name": "Design Approaches for Sustainability",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_ipd",
+      "id": 29485,
+      "profiles": []
+    },
+    {
+      "code": "IDEM2232",
+      "name": "Computational Design",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_ipd",
+      "id": 29487,
+      "profiles": []
+    },
+    {
+      "code": "IDEM2233",
+      "name": "Fundamentals of Biodesign",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_ipd",
+      "id": 29488,
+      "profiles": []
+    },
+    {
+      "code": "IDEM1211",
+      "name": "Design for Emotion and Well-being",
+      "ec": 5,
+      "quarters": [
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_dfi",
+      "id": 29414,
+      "profiles": []
+    },
+    {
+      "code": "IDEM1221",
+      "name": "Social Design",
+      "ec": 5,
+      "quarters": [
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_dfi",
+      "id": 29417,
+      "profiles": []
+    },
+    {
+      "code": "IDEM1231",
+      "name": "Design Futures",
+      "ec": 5,
+      "quarters": [
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_dfi",
+      "id": 29420,
+      "profiles": []
+    },
+    {
+      "code": "IDEM1212-25",
+      "name": "Assessment for Impact",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_dfi",
+      "id": 29415,
+      "profiles": []
+    },
+    {
+      "code": "IDEM1213-26",
+      "name": "Behavioral Design",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_dfi",
+      "id": 39561,
+      "profiles": []
+    },
+    {
+      "code": "IDEM1222",
+      "name": "Designing Transformation",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_dfi",
+      "id": 29418,
+      "profiles": []
+    },
+    {
+      "code": "IDEM1232",
+      "name": "More-than-Human-Design",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_dfi",
+      "id": 29421,
+      "profiles": []
+    },
+    {
+      "code": "IDEM1233",
+      "name": "Design Justice and Emerging Technologies",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_dfi",
+      "id": 29422,
+      "profiles": []
+    },
+    {
+      "code": "IDEM3213",
+      "name": "Brand Experience Across Technologies",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_spd",
+      "id": 29548,
+      "profiles": []
+    },
+    {
+      "code": "IDEM3223",
+      "name": "Sustainable Consumer Behaviour",
+      "ec": 5,
+      "quarters": [
+        2,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_spd",
+      "id": 29551,
+      "profiles": []
+    },
+    {
+      "code": "IDEM3211",
+      "name": "Technology and Strategic Design",
+      "ec": 5,
+      "quarters": [
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_spd",
+      "id": 29546,
+      "profiles": []
+    },
+    {
+      "code": "IDEM3221",
+      "name": "Societal Missions: Theory and Practice",
+      "ec": 5,
+      "quarters": [
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_spd",
+      "id": 29549,
+      "profiles": []
+    },
+    {
+      "code": "IDEM3212",
+      "name": "Tech-enabled Entrepreneurship",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_spd",
+      "id": 29547,
+      "profiles": []
+    },
+    {
+      "code": "IDEM3222",
+      "name": "Responsible Marketing",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_spd",
+      "id": 29550,
+      "profiles": []
+    },
+    {
+      "code": "IDEM1210-25",
+      "name": "Multi-Sensory Design Studio",
+      "ec": 10,
+      "quarters": [
+        3
+      ],
+      "span": 2,
+      "type": "elective",
+      "tracks": [
+        "DFI"
+      ],
+      "tags": [
+        "design-studio"
+      ],
+      "prereqs": [],
+      "category": "elective_studio",
+      "id": 29423,
+      "profiles": []
+    },
+    {
+      "code": "IDEM1230-25",
+      "name": "Speculative Design Studio",
+      "ec": 10,
+      "quarters": [
+        3
+      ],
+      "span": 2,
+      "type": "elective",
+      "tracks": [
+        "DFI"
+      ],
+      "tags": [
+        "design-studio"
+      ],
+      "prereqs": [],
+      "category": "elective_studio",
+      "id": 29424,
+      "profiles": []
+    },
+    {
+      "code": "IDEM4220-25",
+      "name": "Systemic Design Studio",
+      "ec": 10,
+      "quarters": [
+        3
+      ],
+      "span": 2,
+      "type": "elective",
+      "tracks": [
+        "DFI",
+        "SPD",
+        "SPD24"
+      ],
+      "tags": [
+        "design-studio"
+      ],
+      "prereqs": [],
+      "category": "elective_studio",
+      "id": 29425,
+      "profiles": []
+    },
+    {
+      "code": "IDEM3210-25",
+      "name": "Tech-enabled Innovation Studio",
+      "ec": 10,
+      "quarters": [
+        3
+      ],
+      "span": 2,
+      "type": "elective",
+      "tracks": [
+        "SPD",
+        "SPD24"
+      ],
+      "tags": [
+        "design-studio"
+      ],
+      "prereqs": [],
+      "category": "elective_studio",
+      "id": 29552,
+      "profiles": []
+    },
+    {
+      "code": "IDEM2001",
+      "name": "Graduation Project IPD",
+      "ec": 30,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 2,
+      "type": "core",
+      "tracks": [
+        "IPD"
+      ],
+      "tags": [
+        "graduation"
+      ],
+      "prereqs": [],
+      "category": "thesis",
+      "id": 29536,
+      "profiles": [],
+      "earliestPeriod": 7
+    },
+    {
+      "code": "IDEM1001",
+      "name": "Graduation Project DfI",
+      "ec": 30,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 2,
+      "type": "core",
+      "tracks": [
+        "DFI"
+      ],
+      "tags": [
+        "graduation"
+      ],
+      "prereqs": [],
+      "category": "thesis",
+      "id": 29472,
+      "profiles": [],
+      "earliestPeriod": 7
+    },
+    {
+      "code": "IDEM3001",
+      "name": "Graduation Project SPD",
+      "ec": 30,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 2,
+      "type": "core",
+      "tracks": [
+        "SPD"
+      ],
+      "tags": [
+        "graduation"
+      ],
+      "prereqs": [],
+      "category": "thesis",
+      "id": 29600,
+      "profiles": [],
+      "earliestPeriod": 7
+    },
+    {
+      "code": "IDEM3000",
+      "name": "Graduation Project SPD (2024 programme)",
+      "ec": 30,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 2,
+      "type": "core",
+      "tracks": [
+        "SPD24"
+      ],
+      "tags": [
+        "graduation"
+      ],
+      "prereqs": [],
+      "category": "thesis",
+      "id": 37902,
+      "profiles": [],
+      "earliestPeriod": 7
+    },
+    {
+      "code": "IDEM101",
+      "name": "Advanced Service Thinking and Design Practice",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29426,
+      "profiles": []
+    },
+    {
+      "code": "IDEM102",
+      "name": "Build Your Start-up 1: Idea Validation",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29427,
+      "profiles": []
+    },
+    {
+      "code": "IDEM103",
+      "name": "Build Your Start-up 2: Prototyping",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29428,
+      "profiles": []
+    },
+    {
+      "code": "IDEM104",
+      "name": "Creative Facilitation",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29429,
+      "profiles": []
+    },
+    {
+      "code": "IDEM105",
+      "name": "Exploring Design Intelligence",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29430,
+      "profiles": []
+    },
+    {
+      "code": "IDEM201",
+      "name": "Advanced Visualisation for Communication",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29431,
+      "profiles": []
+    },
+    {
+      "code": "IDEM202",
+      "name": "Advanced Visualisation for Design",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29432,
+      "profiles": []
+    },
+    {
+      "code": "IDEM203",
+      "name": "Biomechanics",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29433,
+      "profiles": []
+    },
+    {
+      "code": "IDEM204",
+      "name": "Child and Play Perspectives",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29434,
+      "profiles": []
+    },
+    {
+      "code": "IDEM208",
+      "name": "Design in Health: Theory en Practice",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29435,
+      "profiles": []
+    },
+    {
+      "code": "IDEM212-25",
+      "name": "Food and Eating Design",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29437,
+      "profiles": []
+    },
+    {
+      "code": "IDEM214-26",
+      "name": "Designing Lifestyles: From Insight to Impact",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29438,
+      "profiles": []
+    },
+    {
+      "code": "IDEM215",
+      "name": "Lighting Design",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29439,
+      "profiles": []
+    },
+    {
+      "code": "IDEM216",
+      "name": "PerForm the Unseen",
+      "ec": 5,
+      "quarters": [
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29440,
+      "profiles": []
+    },
+    {
+      "code": "IDEM217",
+      "name": "Strategic Automotive",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29441,
+      "profiles": []
+    },
+    {
+      "code": "IDEM218",
+      "name": "Systemic Automotive Design",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29442,
+      "profiles": []
+    },
+    {
+      "code": "IDEM219",
+      "name": "Videography",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29443,
+      "profiles": []
+    },
+    {
+      "code": "IDEM220",
+      "name": "When Images Remain - The art and science of reading pictures",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29444,
+      "profiles": []
+    },
+    {
+      "code": "IDEM221",
+      "name": "Making and Prototyping Skills",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29445,
+      "profiles": []
+    },
+    {
+      "code": "IDEM301",
+      "name": "Animated Materials",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29446,
+      "profiles": []
+    },
+    {
+      "code": "IDEM303",
+      "name": "Computational Fabrication and MetaMaterials",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29447,
+      "profiles": []
+    },
+    {
+      "code": "IDEM305-26",
+      "name": "Designing Responsible AI",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29448,
+      "profiles": []
+    },
+    {
+      "code": "IDEM307",
+      "name": "Generative AI and Design",
+      "ec": 5,
+      "quarters": [
+        1
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29449,
+      "profiles": []
+    },
+    {
+      "code": "IDEM308",
+      "name": "Graduation Launchpad",
+      "ec": 5,
+      "quarters": [
+        2,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29450,
+      "profiles": []
+    },
+    {
+      "code": "IDEM310",
+      "name": "Life Cycle Assessment Methods",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "replaces": [
+        "IDEM2222"
+      ],
+      "id": 38790,
+      "profiles": []
+    },
+    {
+      "code": "IDEM400",
+      "name": "Internship",
+      "ec": 15,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "internship"
+      ],
+      "prereqs": [],
+      "id": 29457,
+      "profiles": []
+    },
+    {
+      "code": "IDEM401",
+      "name": "BlueDot: Design Contest",
+      "ec": 3,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29452,
+      "profiles": []
+    },
+    {
+      "code": "IDEM402",
+      "name": "BlueDot: Organisation",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29453,
+      "profiles": []
+    },
+    {
+      "code": "IDEM403",
+      "name": "Research (3 ECTS)",
+      "ec": 3,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29454,
+      "profiles": []
+    },
+    {
+      "code": "IDEM404",
+      "name": "Research (5 ECTS)",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29455,
+      "profiles": []
+    },
+    {
+      "code": "IDEM405",
+      "name": "Project ExP",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29458,
+      "profiles": []
+    },
+    {
+      "code": "IDEM406",
+      "name": "Project Organisation: Skills (2 EC)",
+      "ec": 2,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29459,
+      "profiles": []
+    },
+    {
+      "code": "IDEM407",
+      "name": "Project Organisation: Skills (3 EC)",
+      "ec": 3,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29460,
+      "profiles": []
+    },
+    {
+      "code": "IDEM408",
+      "name": "Project Organisation: Social Strengthening (2 EC)",
+      "ec": 2,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29461,
+      "profiles": []
+    },
+    {
+      "code": "IDEM409",
+      "name": "Project Organisation: Social Strengthening (3 EC)",
+      "ec": 3,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29462,
+      "profiles": []
+    },
+    {
+      "code": "IDEM410",
+      "name": "Project Organisation: Future Career (2 EC)",
+      "ec": 2,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29463,
+      "profiles": []
+    },
+    {
+      "code": "IDEM411",
+      "name": "Project Organisation: Future Career (3 EC)",
+      "ec": 3,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29464,
+      "profiles": []
+    },
+    {
+      "code": "IDEM412",
+      "name": "Project Organisation: Education (2 EC)",
+      "ec": 2,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29465,
+      "profiles": []
+    },
+    {
+      "code": "IDEM413",
+      "name": "Project Organisation: Education (3 EC)",
+      "ec": 3,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29466,
+      "profiles": []
+    },
+    {
+      "code": "IDEM414",
+      "name": "Project Organisation: Education (5 EC)",
+      "ec": 5,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29467,
+      "profiles": []
+    },
+    {
+      "code": "IDEM415",
+      "name": "Design Contest (2 EC)",
+      "ec": 2,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29468,
+      "profiles": []
+    },
+    {
+      "code": "IDEM416",
+      "name": "Design Contest (3 EC)",
+      "ec": 3,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 29469,
+      "profiles": []
+    },
+    {
+      "code": "IDEM419",
+      "name": "Submitting and Presenting a Paper",
+      "ec": 3,
+      "quarters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 38803,
+      "profiles": []
+    },
+    {
+      "code": "IDEM3102",
+      "name": "Research Methods for Strategic Design (until 2025-26)",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "core",
+      "tracks": [
+        "SPD24"
+      ],
+      "tags": [
+        "programme-course"
+      ],
+      "prereqs": [],
+      "id": 12642,
+      "profiles": []
+    },
+    {
+      "code": "IDEM3103",
+      "name": "Deep Dive into Organisations (until 2025-26)",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "core",
+      "tracks": [
+        "SPD24"
+      ],
+      "tags": [
+        "programme-course"
+      ],
+      "prereqs": [],
+      "id": 12643,
+      "profiles": []
+    },
+    {
+      "code": "IDEM3201",
+      "name": "Qualitative Research Methods for Strategic Design (until 2025-26)",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_spd",
+      "id": 12644,
+      "profiles": []
+    },
+    {
+      "code": "IDEM3202",
+      "name": "Quantitative Research Methods for Strategic Design (until 2025-26)",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_spd",
+      "id": 12645,
+      "profiles": []
+    },
+    {
+      "code": "IDEM309",
+      "name": "Repair and Recycling! (until 2025-26)",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "faculty-elective"
+      ],
+      "prereqs": [],
+      "id": 12921,
+      "profiles": []
+    },
+    {
+      "code": "IDEM1223",
+      "name": "Position and Roles of Designers (until 2025-26)",
+      "ec": 5,
+      "quarters": [
+        2
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_dfi",
+      "id": 12926,
+      "profiles": []
+    },
+    {
+      "code": "IDEM2222",
+      "name": "Life Cycle Assessment Methods (until 2025-26)",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "tags": [
+        "theme-course"
+      ],
+      "prereqs": [],
+      "category": "theme_ipd",
+      "profiles": []
+    }
+  ],
+  "intent": {
+    "trackCode": "DFI",
+    "profileCode": "",
+    "interests": "interaction design, user research",
+    "ambitions": "Become an interaction designer",
+    "skills": "prototyping, user interviews",
+    "trackName": "Design for Interaction",
+    "profileName": ""
+  },
+  "track": "DFI",
+  "profile": "",
+  "promptOpts": {
+    "tenantName": "TU Delft IDE",
+    "trackName": "Design for Interaction",
+    "profileName": ""
+  },
+  "cachedResponse": "{\"reasoning\":\"The plan is one DfI theme course short of the 15 EC theme minimum. IDEM1231 runs in Q3 and fits the interaction-design interest.\",\"courses\":[{\"code\":\"IDEM1231\",\"reason\":\"Third DfI theme course, closes the theme minimum\"}],\"remove\":[]}",
+  "expectations": [
+    {
+      "type": "verifierOk"
+    },
+    {
+      "type": "noUnknownCodes"
+    },
+    {
+      "type": "mustIncludeTag",
+      "value": "theme_dfi"
+    },
+    {
+      "type": "mustNotInclude",
+      "value": [
+        "IDEM2211",
+        "IDEM2100-25",
+        "IDEM2001",
+        "IDEM3211"
+      ]
+    },
+    {
+      "type": "maxEC",
+      "value": 120
+    }
+  ]
+}

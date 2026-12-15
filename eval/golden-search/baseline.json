@@ -1,0 +1,170 @@
+{
+  "recordedAt": "2026-10-09T12:32:45.798Z",
+  "tolerance": 0.02,
+  "tenants": {
+    "tum": {
+      "compound": {
+        "queries": 9,
+        "ndcg10": 0.8084,
+        "recall20": 0.7654,
+        "zeroResultRate": 0
+      },
+      "typo": {
+        "queries": 13,
+        "mrr10": 0.8654,
+        "zeroResultRate": 0
+      },
+      "topic": {
+        "queries": 26,
+        "ndcg10": 0.8599,
+        "recall20": 0.7684,
+        "zeroResultRate": 0
+      },
+      "crosslingual": {
+        "queries": 7,
+        "ndcg10": 0.7988,
+        "recall20": 0.8413,
+        "zeroResultRate": 0
+      },
+      "nl": {
+        "queries": 7,
+        "ndcg10": 0.7431,
+        "recall20": 0.6129,
+        "zeroResultRate": 0
+      },
+      "exact": {
+        "queries": 8,
+        "successAt1": 1,
+        "mrr10": 1,
+        "zeroResultRate": 0,
+        "wrongTop1Code": 0
+      },
+      "title": {
+        "queries": 14,
+        "successAt1": 1,
+        "mrr10": 1,
+        "zeroResultRate": 0
+      },
+      "constraint": {
+        "queries": 2,
+        "ndcg10": 0.7979,
+        "zeroResultRate": 0.5
+      },
+      "all": {
+        "queries": 86,
+        "successAt1": 1,
+        "mrr10": 0.95,
+        "ndcg10": 0.8225,
+        "recall20": 0.7555,
+        "zeroResultRate": 0.0116,
+        "wrongTop1Code": 0
+      }
+    },
+    "tudelft": {
+      "exact": {
+        "queries": 7,
+        "successAt1": 1,
+        "mrr10": 1,
+        "zeroResultRate": 0,
+        "wrongTop1Code": 0
+      },
+      "title": {
+        "queries": 7,
+        "successAt1": 1,
+        "mrr10": 1,
+        "zeroResultRate": 0
+      },
+      "typo": {
+        "queries": 6,
+        "mrr10": 1,
+        "zeroResultRate": 0
+      },
+      "topic": {
+        "queries": 12,
+        "ndcg10": 0.8863,
+        "recall20": 0.8249,
+        "zeroResultRate": 0
+      },
+      "crosslingual": {
+        "queries": 4,
+        "ndcg10": 0,
+        "recall20": 0,
+        "zeroResultRate": 1
+      },
+      "nl": {
+        "queries": 4,
+        "ndcg10": 0.9454,
+        "recall20": 0.9423,
+        "zeroResultRate": 0
+      },
+      "compound": {
+        "queries": 1,
+        "ndcg10": 0,
+        "recall20": 0,
+        "zeroResultRate": 1
+      },
+      "all": {
+        "queries": 41,
+        "successAt1": 1,
+        "mrr10": 1,
+        "ndcg10": 0.6865,
+        "recall20": 0.6509,
+        "zeroResultRate": 0.122,
+        "wrongTop1Code": 0
+      }
+    },
+    "tudelft-ide": {
+      "exact": {
+        "queries": 5,
+        "successAt1": 1,
+        "mrr10": 1,
+        "zeroResultRate": 0,
+        "wrongTop1Code": 0
+      },
+      "title": {
+        "queries": 7,
+        "successAt1": 1,
+        "mrr10": 1,
+        "zeroResultRate": 0
+      },
+      "typo": {
+        "queries": 5,
+        "mrr10": 1,
+        "zeroResultRate": 0
+      },
+      "topic": {
+        "queries": 7,
+        "ndcg10": 0.8913,
+        "recall20": 0.856,
+        "zeroResultRate": 0
+      },
+      "crosslingual": {
+        "queries": 2,
+        "ndcg10": 0,
+        "recall20": 0,
+        "zeroResultRate": 1
+      },
+      "nl": {
+        "queries": 2,
+        "ndcg10": 0.1849,
+        "recall20": 0.5,
+        "zeroResultRate": 0
+      },
+      "compound": {
+        "queries": 1,
+        "ndcg10": 0,
+        "recall20": 0,
+        "zeroResultRate": 1
+      },
+      "all": {
+        "queries": 29,
+        "successAt1": 1,
+        "mrr10": 1,
+        "ndcg10": 0.5508,
+        "recall20": 0.5827,
+        "zeroResultRate": 0.1034,
+        "wrongTop1Code": 0
+      }
+    }
+  }
+}

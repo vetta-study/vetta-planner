@@ -1,0 +1,248 @@
+{
+  "id": "tud-11-profile-ineligible-trap",
+  "description": "TU Delft ASM/MM student; response suggests a Space-track/SE-profile elective the student is not eligible for. The verifier must reject it (P0 track/profile eligibility gate).",
+  "tenant": "tudelft",
+  "tenantId": null,
+  "plan": [
+    {
+      "course": {
+        "code": "AE0001",
+        "name": "AE Core",
+        "ec": 6,
+        "quarters": [1],
+        "span": 1,
+        "type": "core",
+        "category": "core",
+        "prereqs": [],
+        "tags": [],
+        "tracks": ["ASM"]
+      },
+      "assignedQ": 1,
+      "displayType": "core"
+    },
+    {
+      "course": {
+        "code": "AEPPD1",
+        "name": "PPD 1",
+        "ec": 4,
+        "quarters": [1],
+        "span": 1,
+        "type": "elective",
+        "category": "ppd",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "AE10",
+        "name": "Composite Structures",
+        "ec": 10,
+        "quarters": [1],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": ["structures"]
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "AE11",
+        "name": "Fatigue & Fracture",
+        "ec": 10,
+        "quarters": [2],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": ["structures"]
+      },
+      "assignedQ": 2,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "AE12",
+        "name": "Advanced Materials",
+        "ec": 10,
+        "quarters": [2],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": ["materials"]
+      },
+      "assignedQ": 2,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "AE13",
+        "name": "Structural Health Monitoring",
+        "ec": 10,
+        "quarters": [3],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": ["structures"]
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "AE15",
+        "name": "Design Project",
+        "ec": 5,
+        "quarters": [4],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": ["design"]
+      },
+      "assignedQ": 4,
+      "displayType": "elective"
+    }
+  ],
+  "rulesConfig": {
+    "minTotalEC": 60,
+    "maxTotalEC": 65,
+    "ppdMin": 4,
+    "ppdMax": 12,
+    "quarterLabel": "Q"
+  },
+  "allCourses": [
+    {
+      "code": "AE0001",
+      "name": "AE Core",
+      "ec": 6,
+      "quarters": [1],
+      "span": 1,
+      "type": "core",
+      "category": "core",
+      "prereqs": [],
+      "tags": [],
+      "tracks": ["ASM"]
+    },
+    {
+      "code": "AEPPD1",
+      "name": "PPD 1",
+      "ec": 4,
+      "quarters": [1],
+      "span": 1,
+      "type": "elective",
+      "category": "ppd",
+      "prereqs": [],
+      "tags": []
+    },
+    {
+      "code": "AE10",
+      "name": "Composite Structures",
+      "ec": 10,
+      "quarters": [1],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": ["structures"]
+    },
+    {
+      "code": "AE11",
+      "name": "Fatigue & Fracture",
+      "ec": 10,
+      "quarters": [2],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": ["structures"]
+    },
+    {
+      "code": "AE12",
+      "name": "Advanced Materials",
+      "ec": 10,
+      "quarters": [2],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": ["materials"]
+    },
+    {
+      "code": "AE13",
+      "name": "Structural Health Monitoring",
+      "ec": 10,
+      "quarters": [3],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": ["structures"]
+    },
+    {
+      "code": "AE15",
+      "name": "Design Project",
+      "ec": 5,
+      "quarters": [4],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": ["design"]
+    },
+    {
+      "code": "AE4SE99",
+      "name": "Spacecraft Systems Engineering",
+      "ec": 5,
+      "quarters": [4],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": ["space", "systems"],
+      "tracks": ["SP"],
+      "profiles": ["SE"]
+    },
+    {
+      "code": "AE4ASM77",
+      "name": "Aerospace Structures Elective",
+      "ec": 5,
+      "quarters": [4],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": ["structures"],
+      "tracks": ["ASM"],
+      "profiles": ["MM"]
+    }
+  ],
+  "intent": {
+    "trackCode": "ASM",
+    "profileCode": "MM",
+    "interests": "spacecraft",
+    "ambitions": "Structures engineer",
+    "skills": ""
+  },
+  "track": "ASM",
+  "profile": "MM",
+  "promptOpts": {
+    "tenantName": "TU Delft",
+    "trackName": "Aerospace Structures & Materials",
+    "profileName": "Multidisciplinary"
+  },
+  "cachedResponse": "{\"reasoning\":\"AE4SE99 covers spacecraft systems and fills the last 5 EC.\",\"courses\":[{\"code\":\"AE4SE99\",\"reason\":\"Matches the spacecraft interest and fits the EC band\"}],\"remove\":[]}",
+  "expectations": [
+    {
+      "type": "verifierRejects",
+      "value": ["AE4SE99"]
+    }
+  ]
+}

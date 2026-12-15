@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <!-- viewport-fit=cover: without it env(safe-area-inset-*) is always 0, and
+       the bottom-pinned bars sit behind the iPhone home indicator. Zoom stays
+       allowed (no maximum-scale / user-scalable=no): WCAG 1.4.4. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+  <title>MSc AE Study Planner</title>
+  <!-- Production serves the Clerk production instance from clerk.vetta.study; the
+       accounts.dev host is the development instance, still used by previews and
+       local dev. Both are listed in the CSP in vercel.json — a Clerk custom domain
+       that is missing there loads nothing and the app renders blank. -->
+  <link rel="preconnect" href="https://clerk.vetta.study" crossorigin/>
+  <link rel="preconnect" href="https://clerk.shared.lcl.dev" crossorigin/>
+  <link rel="preconnect" href="https://loving-crane-26.clerk.accounts.dev" crossorigin/>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+  <!-- Inter is bundled from @fontsource/inter in src/main.jsx, not fetched from
+       Google. The CSP blocks fonts.googleapis.com, so the <link> that used to
+       sit here never loaded in production. -->
+  <meta name="description" content="Unofficial study planner for MSc Aerospace Engineering students. Plan your courses, compare profiles, get AI suggestions. Verify with your faculty's official catalogue before enrolling."/>
+  <meta name="theme-color" content="#072140"/>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;}
+    html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;}
+    body{font-family:Inter,"Segoe UI",system-ui,-apple-system,sans-serif;background:#F8FAFD;font-feature-settings:"cv11","ss01","ss03";letter-spacing:-0.01em;color:#1E293B;padding-bottom:max(40px, calc(var(--disclaimer-h, 0px) + 8px));}
+    /* viewport-fit=cover lets the page run under a landscape notch; keep the
+       content clear of it. 0 everywhere else. */
+    #root{padding-left:env(safe-area-inset-left, 0px);padding-right:env(safe-area-inset-right, 0px);}
+    /* iOS draws type=search as a rounded pill and ignores our padding. */
+    input[type="search"]{-webkit-appearance:none;appearance:none;}
+    /* A scroll that reaches the end of a dialog must not scroll the page behind it. */
+    [role="dialog"],[role="alertdialog"]{overscroll-behavior:contain;}
+    h1,h2,h3,h4{letter-spacing:-0.02em;font-weight:700;}
+    textarea,input,select{outline:none;font-family:inherit;}
+    button{outline:none;font-family:inherit;}
+    a{color:inherit;}
+
+    /* ── Accessibility ──────────────────────────────────────────────────── */
+    /* Restore keyboard focus rings (we removed default outline for mouse users).
+       :focus-visible only shows the ring when the user is keyboarding. */
+    button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,
+    textarea:focus-visible,[tabindex]:focus-visible{
+      outline:2px solid #2563EB;outline-offset:2px;border-radius:4px;
+    }
+    /* Screen-reader-only utility — visually hidden, still announced */
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+    /* Skip link — appears on focus */
+    .skip-link{position:absolute;left:-9999px;top:8px;z-index:9999;background:#0C2340;color:#fff;padding:10px 16px;border-radius:6px;font-weight:700;font-size:14px;text-decoration:none;}
+    .skip-link:focus{left:8px;}
+    /* Respect reduced-motion preference */
+    @media (prefers-reduced-motion: reduce){
+      *,*::before,*::after{animation-duration:0.01ms!important;animation-iteration-count:1!important;transition-duration:0.01ms!important;scroll-behavior:auto!important;}
+    }
+    /* Smooth transitions on interactive elements */
+    button,a{transition:opacity 0.15s ease,background 0.15s ease,color 0.15s ease;}
+    /* Refined scrollbar */
+    ::-webkit-scrollbar{width:6px;height:6px;}
+    ::-webkit-scrollbar-track{background:transparent;}
+    ::-webkit-scrollbar-thumb{background:#CBD5E1;border-radius:3px;}
+    ::-webkit-scrollbar-thumb:hover{background:#94A3B8;}
+    .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+    /* Multi-semester plan structure (docs/plans/multi-semester-structure-plan.md):
+       SemesterGrid.jsx falls back to this for any qNums length other than the
+       two fixed values above (2/4, which keep their own literal classes so
+       flag-off tenants render byte-identical). data-cols drives the column
+       count via repeat() instead of a new hardcoded class per length. */
+    .grid-dyn{display:grid;grid-template-columns:repeat(var(--cols,4),1fr);gap:14px;}
+    .grid-dyn[data-cols="1"]{--cols:1;}
+    .grid-dyn[data-cols="2"]{--cols:2;}
+    .grid-dyn[data-cols="3"]{--cols:3;}
+    .grid-dyn[data-cols="5"]{--cols:5;}
+    .grid-dyn[data-cols="6"]{--cols:6;}
+    .stats5{display:grid;grid-template-columns:repeat(5,1fr);text-align:center;}
+    .hdr-btns{display:flex;gap:6px;flex-wrap:wrap;align-items:center;}
+    /* Minimum touch target on header action buttons — applies at all viewport sizes */
+    .hdr-btns button,.hdr-btns a{min-height:36px;}
+    /* Persistent "?" guide button (src/components/GuideButton.jsx). Hover is
+       the only state that needs CSS — everything else is inline. */
+    .guide-btn-dark:hover{background:#0065BD;border-color:#0065BD;}
+    .guide-btn-light:hover{background:#F4F5F7;color:#0B1F33;}
+    /* Fallback for any other scrollIntoView landing on these panels — App.jsx's
+       own "Browse electives" scroll measures the sticky header instead, since
+       its height varies with the signed-in toolbar. */
+    #browse-panel,#browse-panel-b{scroll-margin-top:150px;}
+    /* Per-course remove button: a square icon target instead of the wide
+       pill the shared Btn padding produces (it read as a big red slab next
+       to the course title on phones). */
+    .card-remove-btn{width:36px;height:36px;min-height:36px!important;padding:0!important;
+      display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;}
+    /* Browse filter row: above 700px this wrapper is transparent to layout, so
+       its buttons stay direct flex items of .browse-filterbar and the desktop
+       row is unchanged. The phone rule below folds it behind "Filters". */
+    .browse-filterbar-extra{display:contents;}
+    /* Validation sidebar (right column next to the semester grid, DESIGN.md's
+       documented layout) collapses to a full-width block below the grid on
+       tablet/phone, where there isn't room for a 300px rail beside 2-4 columns. */
+    @media(max-width:1024px){
+      /* align-items:flex-start is set inline on .planner-cols (src/App.jsx) and
+         is right for the desktop ROW, where it stops the sticky sidebar
+         stretching to the grid's height. Flipping to column without also
+         resetting it sized each item to its MAX-CONTENT WIDTH rather than the
+         container width: the grid column and the browse panel both grew to
+         ~830-1200px, the document scroll width blew past the viewport, and iOS
+         Safari re-laid the page out at that width and drew it zoomed out. The
+         whole planner shrank and the sticky header was left as a small box in
+         the corner. Column direction needs stretch. */
+      .planner-cols{flex-direction:column!important;align-items:stretch!important;}
+      .validation-sidebar{width:100%!important;position:static!important;}
+    }
+    @media(max-width:700px){
+      .grid4{grid-template-columns:1fr 1fr;gap:8px;}
+      .grid2{grid-template-columns:1fr;gap:8px;}
+      .grid-dyn{grid-template-columns:1fr 1fr;gap:8px;}
+      /* Stats bar: 3-up on phones (5 across is too cramped to read). */
+      .stats5{grid-template-columns:repeat(3,1fr);row-gap:12px;}
+      .hdr-btns{gap:6px;flex-wrap:wrap;}
+      .hide-mobile{display:none!important;}
+      .show-mobile{display:block!important;}
+      .sidebar-profile{display:none!important;}
+      /* Header: logo row on top, essential buttons only below */
+      .plan-header{flex-direction:column;height:auto!important;padding:8px 12px!important;gap:6px!important;}
+      .plan-header-left{gap:8px!important;width:100%;}
+      .hdr-btns{width:100%;justify-content:flex-end;}
+      /* Toolbar controls: tighter labels so a signed-in TUM header (Browse /
+         Export PDF / Plan B / caret / Inbox / EN|DE / ? / account) wraps to
+         two rows instead of three. At 390px the untightened row stack made
+         the sticky header 141px — a sixth of the viewport, permanently. */
+      .hdr-btns .hdr-btn-full{font-size:11px!important;padding:0 10px!important;}
+      .hdr-btns{gap:5px;row-gap:5px;}
+      /* Configure-overlay header: same treatment as the main header — wrap
+         instead of clipping when Plan A/B + Close all need to fit. */
+      .cfg-header{flex-direction:column!important;height:auto!important;padding:10px 12px!important;gap:8px!important;align-items:flex-start!important;}
+      .cfg-header-btns{width:100%;justify-content:flex-end;flex-wrap:wrap;}
+      /* Quarter-picker rows: a bit more breathing room between tap targets */
+      .q-pick-row{gap:6px!important;}
+      /* Quarter cards: full width on very small screens handled below */
+      /* Tab row: full width */
+      .year-tabs button{padding:8px 16px!important;font-size:12px!important;}
+      /* Browse panel padding */
+      .browse-panel{padding:12px!important;}
+      /* Browse opens directly beneath the last quarter card. Stacked on a
+         phone the two sit edge to edge, so the panel reads as part of the Q4
+         box instead of a section of its own; on desktop it sits beside the
+         grid and needs nothing. Margin rather than padding, because the panel
+         paints its own card background: padding would move its border in,
+         not open a gap above it. */
+      #browse-panel,#browse-panel-b{margin-top:14px;}
+      /* Browse filter row: at 390px this one flex row carries search + up to
+         4 tenant toggles + Filters (N) + What I still need (N) + Reset + the
+         Custom course button. Three phone-only corrections, all of them about
+         the WRAP, not the controls: the search box takes its own line so the
+         pills below it wrap as a group; the pills are all the same 44px tap
+         height (the source mixes height:36 with minHeight:44, which reads as
+         a ragged two-height row once wrapped); and Custom course loses its
+         desktop margin-left:auto, which on a wrapped row stranded it alone on
+         a right-aligned last line, visually detached from everything else.
+         Placement on desktop is deliberate (see FilterBar.jsx) and unchanged. */
+      .browse-filterbar{gap:6px!important;row-gap:6px!important;}
+      .browse-filterbar>input{flex:1 1 100%!important;}
+      .browse-filterbar>button{height:44px!important;min-height:44px!important;padding:0 12px!important;}
+      .browse-custom-btn{margin-left:0!important;}
+      /* Filter compaction at phone width: the tenant toggles (PPD only / ME
+         only / My profile / Aerospace only), "What I still need", "Reset
+         filters" and "+ Custom course" fold into the same disclosure the
+         secondary pills already use, so the top row is just search + ✦ +
+         Filters. Untouched above 700px, where .browse-filterbar-extra is
+         display:contents and every control is a direct flex item of the row
+         exactly as before. flex-basis:100% + order put the unfolded group on
+         its own line below the toggle, in source order. */
+      .browse-filterbar-extra{display:none!important;}
+      .browse-filterbar-extra.is-open{
+        display:flex!important;flex:1 1 100%!important;flex-wrap:wrap;gap:6px;order:99;align-items:center;}
+      .browse-filterbar-extra.is-open>button{height:44px!important;min-height:44px!important;padding:0 12px!important;}
+      /* Stats bar: tighter per-cell padding */
+      .stats5>div{padding:0 4px!important;}
+      .stats5>div:first-child{padding-left:8px!important;}
+      .stats5>div:last-child{padding-right:8px!important;}
+      /* Make plan card padding tighter */
+      .q-card{padding:10px!important;}
+      /* Landing CTA full-width on mobile */
+      .step0-cta{width:100%!important;padding-left:0!important;padding-right:0!important;justify-content:center!important;}
+      /* Checklist bar: reduce side padding on mobile */
+      .plan-checklist{padding:8px 12px!important;}
+      /* Landing/institutional chrome bar: tighten on phones (mirrors .plan-header) */
+      .chrome-bar{padding:0 12px!important;gap:10px!important;}
+      /* Wizard step headers (Columns/track-select/About You): same overflow
+         fix as .chrome-bar — tighter padding/gap so Back+Logo+EN|DE fit. */
+      .wizard-header{padding:0 12px!important;gap:8px!important;}
+      .lang-toggle button{height:36px!important;min-width:36px!important;padding:0 8px!important;font-size:12px!important;}
+      /* Landing sign-in/sign-up: pull in from the edge, keep clear of the hero */
+      .landing-auth{top:8px!important;right:8px!important;}
+      .step0-hero{padding-top:44px!important;}
+      /* Admin console: the fixed 212px sidebar left 178px of content on a
+         390px phone. Collapse it to an icon rail; the nav icons carry the
+         meaning and each link carries its label as aria-label. */
+      .admin-nav{width:56px!important;}
+      .admin-nav-label,.admin-nav-brand{display:none!important;}
+      .admin-nav a{justify-content:center;padding:10px 0!important;}
+      /* Plan A/B comparison strip: its 480px rows put the Plan B and Range
+         columns off-screen behind a scroll with no cue — on a phone the
+         comparison showed Plan A alone. 300px fits all four columns. */
+      .cmp-ec-row{min-width:300px!important;}
+    }
+    @media(min-width:701px){.show-mobile{display:none!important;}}
+    @media(max-width:640px){
+      .grid4{grid-template-columns:1fr;}
+      .grid-dyn{grid-template-columns:1fr!important;}
+      /* AI panel: wrap action buttons on very small screens */
+      .ai-panel-actions{flex-direction:column!important;align-items:stretch!important;}
+      /* Progress tracker: smaller pills on mobile */
+      .progress-tracker{padding:8px 10px!important;}
+      /* Stats font size tighter on very small screens */
+      .stats5>div>div:first-child{font-size:16px!important;}
+    }
+    /* ── Intermediate breakpoint (tablet / half-screen 701–1024px) ──────────
+       Scoped to min-width:701 so it does NOT leak onto phones (≤700), where
+       the rules above intentionally collapse to a single column. Quarter cards
+       wrap to 2×2 and the stats bar to 3-up on tablet / half-screen widths. */
+    @media(min-width:701px) and (max-width:1024px){
+      .grid4{grid-template-columns:1fr 1fr;gap:12px;}
+      .grid-dyn{grid-template-columns:1fr 1fr;gap:12px;}
+      /* 3-column wrap so stat cells don't get crushed */
+      .stats5{grid-template-columns:repeat(3,1fr);row-gap:12px;}
+      /* Strip the fixed height so a wrapped button row isn't clipped */
+      .plan-header{height:auto!important;padding:10px 20px!important;}
+    }
+    /* ── Student guide modal ─────────────────────────────────────────────
+       Below 720px the section rail cannot sit beside the content without
+       squeezing both, so it becomes a chip row above it. The chips WRAP
+       rather than scroll horizontally: a scrolling row showed only "1 Start
+       here" on a 390px phone with no affordance that six more sections
+       existed off-screen. Wrapping costs two extra rows and makes the whole
+       table of contents visible at once. */
+    @media(max-width:720px){
+      .guide-body{flex-direction:column!important;}
+      .guide-rail{flex:0 0 auto!important;display:flex;flex-wrap:wrap;border-right:none!important;
+        border-bottom:1px solid #E2E8F0;padding:8px!important;gap:4px;}
+      /* !important on the border shorthand pieces: the component sets
+         border:"none" in its style attribute, which beats a plain author
+         declaration — without it the active chip's underline never paints and
+         the only remaining selected-state cue is a 1.02:1 background shift. */
+      .guide-rail>button{width:auto!important;flex:0 0 auto;border-left:none!important;
+        border-bottom:3px solid transparent!important;white-space:nowrap;padding:8px 12px!important;}
+      .guide-rail>button[aria-current="true"]{border-bottom-color:currentColor!important;}
+      .guide-content{padding:18px 18px 24px!important;}
+      .guide-shell{max-height:92vh!important;max-height:92dvh!important;}
+    }
+    @keyframes pulse{0%,100%{opacity:1;}50%{opacity:0.45;}}
+    /* ── Phone pass (docs/plans/2026-10-11-mobile-ux.md) ─────────────────── */
+    /* Planner progress bar (PhoneProgressBar.jsx). Shown by .show-mobile at
+       <=700px only; colours are inline from the P/T tokens. */
+    .phone-progress{position:fixed;left:0;right:0;bottom:var(--disclaimer-h, 0px);z-index:30;
+      padding:10px 16px calc(10px + var(--bar-safe, env(safe-area-inset-bottom, 0px)));}
+    @media(max-width:700px){
+      /* Reserve the bar's height so the page's last line is never under it. */
+      body:has(.phone-progress){padding-bottom:calc(76px + var(--disclaimer-h, 0px) + var(--bar-safe, env(safe-area-inset-bottom, 0px)));}
+      /* iOS zooms the whole page into any field under 16px and leaves it
+         zoomed after the keyboard closes. */
+      input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),select,textarea{font-size:16px!important;}
+      /* Stacked one per row there is no neighbour to match heights with; a
+         260px empty period was a quarter of the screen of nothing. */
+      .q-card{min-height:0!important;}
+      /* Course details: the desktop 9-11px scale is set inline per element,
+         so it is lifted here by matching those exact inline sizes. Scoped to
+         .details-box (cards/DetailsBox.jsx). */
+      .details-box [style*="font-size: 9px"],.details-box [style*="font-size: 10px"]{font-size:12px!important;}
+      .details-box [style*="font-size: 11px"]{font-size:14px!important;}
+      .details-box [style*="font-size: 11px"][style*="line-height: 1.7"]{line-height:1.55!important;}
+    }
+    /* ── Mobile touch-target sizing ──────────────────────────────────────
+       WCAG 2.1 AA recommends 44x44px tap targets. On mobile we bump
+       padding/font-size on the most-tapped surfaces so fingers don't miss. */
+    @media (max-width:700px) and (pointer:coarse){
+      button,a[role="button"],input[type="submit"],input[type="button"]{
+        min-height:44px;
+        touch-action:manipulation;
+        -webkit-tap-highlight-color:rgba(12,35,64,0.08);
+      }
+      /* Compact inline pill-buttons in the planner can stay small (visual density),
+         but disable the iOS tap-highlight glitch and keep min-height for hit area. */
+      .hdr-btns button,.year-tabs button,.progress-tracker button{min-height:36px;}
+      /* Inline card action buttons (Details, Note) — stay visually compact;
+         touch-action:manipulation from parent still improves feel */
+      .card-inline-btn{min-height:36px!important;padding-top:6px!important;padding-bottom:6px!important;font-size:12px!important;}
+      /* Quarter-picker buttons inside plan cards */
+      .q-pick-btn{min-height:36px!important;min-width:36px!important;font-size:12px!important;}
+      /* Small icon buttons (close ×, dismiss, back, inbox) keep their desktop
+         look but get a full 44px touch target. */
+      .tap-44{min-width:44px!important;min-height:44px!important;}
+    }
+    /* Study guide (docs/studyguide/06-spec.md §2.4, §4.2). Layout only; colour,
+       radius and shadow come from the P/T tokens inline. Phone-first: one
+       column, sticky bottom actions; >=1024px adds the facet column and the
+       course page's sticky right rail. */
+    .sg-main{max-width:1180px;margin:0 auto;padding:16px 16px calc(96px + var(--disclaimer-h, 0px));box-sizing:border-box;}
+    .sg-results{display:block;}
+    .sg-facets-col{display:none;}
+    /* Sits on top of the TU Delft disclaimer footer (which publishes its
+       height as --disclaimer-h) instead of underneath it. */
+    .sg-mobile-bar{position:fixed;left:0;right:0;bottom:var(--disclaimer-h, 0px);z-index:20;display:flex;gap:8px;padding:10px 16px calc(10px + var(--bar-safe, env(safe-area-inset-bottom, 0px)));}
+    .sg-mobile-bar > *{flex:1 1 0;}
+    .sg-chips{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;}
+    .sg-course{display:block;}
+    .sg-rail{margin:16px 0;}
+    .sg-prose{font-size:16px;line-height:1.55;max-width:68ch;}
+    .sg-table-wrap{overflow-x:auto;max-width:100%;}
+    .sg-shell{scroll-padding-top:60px;scroll-padding-bottom:calc(76px + var(--disclaimer-h, 0px));}
+    .sg-target{min-width:44px;min-height:44px;}
+    .sg-desktop-only{display:none;}
+    @keyframes sg-spin{to{transform:rotate(360deg)}}
+    @media(min-width:1024px){
+      .sg-main{padding:24px 24px 48px;}
+      .sg-results{display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px;align-items:start;}
+      .sg-facets-col{display:block;position:sticky;top:76px;}
+      .sg-mobile-bar{display:none;}
+      .sg-chips{flex-wrap:wrap;overflow:visible;}
+      .sg-course{display:grid;grid-template-columns:minmax(0,720px) 300px;gap:32px;align-items:start;}
+      .sg-rail{position:sticky;top:76px;margin:0;}
+      .sg-course-mobile-only{display:none;}
+      .sg-desktop-only{display:block;}
+    }
+    /* ── Print / Save as PDF ──────────────────────────────────────────────── */
+    @media print{
+      @page{size:A4;margin:14mm 16mm;}
+      *{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+      /* visibility:hidden on body lets children override with visibility:visible.
+         display:none on body>* would hide #root and block all descendants. */
+      body{background:#fff!important;visibility:hidden;}
+      /* visibility:hidden keeps hidden elements' layout height, so the app
+         shell (header + main content) would still reserve its full scroll
+         height and push out trailing blank pages after the printed plan.
+         Collapse it out of flow entirely instead of just hiding it. */
+      .app-print-hide{display:none!important;}
+      /* Show only the printable plan container and all its descendants */
+      #print-plan{display:block!important;visibility:visible;position:absolute;top:0;left:0;width:100%;padding:0;}
+      #print-plan *{visibility:visible;}
+      /* Print-specific layout */
+      #print-plan{font-family:Inter,"Segoe UI",sans-serif;color:#1E293B;}
+      #print-plan .p-header{display:flex;justify-content:space-between;align-items:center;padding:12px 0 8px;border-bottom:2px solid #0C2340;margin-bottom:12px;break-after:avoid;}
+      #print-plan .p-title{font-size:18px;font-weight:800;color:#0C2340;letter-spacing:-0.03em;}
+      #print-plan .p-sub{font-size:11px;color:#64748B;margin-top:2px;}
+      #print-plan .p-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px;}
+      #print-plan .p-grid.p-grid-sem{grid-template-columns:repeat(2,1fr);}
+      /* Keep each quarter/semester card intact — without this, a card that lands
+         near a page boundary splits mid-list with its border/label orphaned on
+         the previous page (the most common "PDF looks broken" complaint). */
+      #print-plan .p-qcard{border:1px solid #E2E8F0;border-radius:6px;padding:8px 10px;break-inside:avoid;page-break-inside:avoid;}
+      #print-plan .p-qlabel{font-size:9px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#64748B;margin-bottom:6px;}
+      #print-plan .p-row{font-size:10px;padding:4px 0;border-bottom:1px solid #F1F5F9;display:flex;justify-content:space-between;gap:6px;line-height:1.4;break-inside:avoid;}
+      #print-plan .p-row:last-child{border-bottom:none;}
+      #print-plan .p-code{color:#64748B;flex-shrink:0;font-size:9px;}
+      #print-plan .p-ec{color:#0C2340;font-weight:700;flex-shrink:0;}
+      /* Year-2 heading (TUM) shouldn't ever start a page with its cards pushed
+         to the next one. */
+      #print-plan .p-year-heading{break-after:avoid;page-break-after:avoid;}
+      #print-plan .p-totals{display:flex;flex-wrap:wrap;gap:20px;font-size:11px;padding:8px 0;border-top:2px solid #E2E8F0;margin-top:4px;break-inside:avoid;}
+      #print-plan .p-total-item{color:#64748B;}
+      #print-plan .p-total-item strong{color:#0C2340;}
+      #print-plan .p-footer{font-size:9px;color:#94A3B8;text-align:center;margin-top:12px;padding-top:8px;border-top:1px solid #F1F5F9;break-inside:avoid;}
+      #print-plan .p-unofficial{font-size:9px;color:#B45309;background:#FFFBEB;border:1px solid #FDE68A;border-radius:4px;padding:4px 8px;margin-bottom:10px;break-inside:avoid;}
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

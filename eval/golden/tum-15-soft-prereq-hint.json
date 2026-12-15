@@ -1,0 +1,237 @@
+{
+  "id": "tum-15-soft-prereq-hint",
+  "description": "TUM: MW0043 (Flight Propulsions 2) has no hard prereq (prereqs:[] — TUM's SPO-2024/FPSO treats prior-course guidance as advisory, not enforced), but its expectedKnowledge names MW0510 (Flight Propulsions 1 and Gas Turbines) as recommended. Pins that suggesting both together passes verification cleanly now that assembleContext.js surfaces expectedKnowledge as an advisory hint (SUGGEST_CACHE_VERSION v19). This is a structural regression pin, not proof the model follows the hint — that needs a live probe (EVAL_LIVE=1), since cachedResponse below is hand-written, not model-generated.",
+  "tenant": "tum",
+  "tenantId": null,
+  "plan": [
+    {
+      "course": {
+        "code": "MW9000",
+        "name": "Masterarbeit",
+        "ec": 30,
+        "quarters": [4],
+        "span": 1,
+        "type": "core",
+        "category": "thesis",
+        "prereqs": [],
+        "tags": [],
+        "tracks": ["ANTRIEB"]
+      },
+      "assignedQ": 4,
+      "displayType": "core"
+    },
+    {
+      "course": {
+        "code": "FILL54",
+        "name": "FILL54",
+        "ec": 10,
+        "quarters": [1],
+        "span": 1,
+        "type": "elective",
+        "category": "ergaenzungen",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL55",
+        "name": "FILL55",
+        "ec": 5,
+        "quarters": [2],
+        "span": 1,
+        "type": "elective",
+        "category": "hochschulpraktika",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 2,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL56",
+        "name": "FILL56",
+        "ec": 10,
+        "quarters": [1],
+        "span": 1,
+        "type": "elective",
+        "category": "forschungspraxis",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL57",
+        "name": "FILL57",
+        "ec": 5,
+        "quarters": [1],
+        "span": 1,
+        "type": "elective",
+        "category": "schluesselkompetenzen",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL58",
+        "name": "FILL58",
+        "ec": 10,
+        "quarters": [1],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL59",
+        "name": "FILL59",
+        "ec": 10,
+        "quarters": [1],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL60",
+        "name": "FILL60",
+        "ec": 10,
+        "quarters": [1],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL61",
+        "name": "FILL61",
+        "ec": 10,
+        "quarters": [1],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL62",
+        "name": "FILL62",
+        "ec": 10,
+        "quarters": [1],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    }
+  ],
+  "rulesConfig": {
+    "minTotalEC": 120,
+    "maxTotalEC": 120,
+    "maxTotalECHard": 124,
+    "quarterLabel": "Sem",
+    "aiHeuristics": {
+      "targetPeriod": 3,
+      "targetPeriodFloorEc": 30
+    },
+    "categoryMinimums": [
+      { "category": "mastermodule", "label": "Master's modules", "min": 55 },
+      { "category": "ergaenzungen", "label": "Ergaenzungsmodule", "min": 10 },
+      { "category": "hochschulpraktika", "label": "Hochschulpraktika", "min": 5 },
+      { "category": "forschungspraxis", "label": "Forschungspraxis", "min": 10 },
+      { "category": "schluesselkompetenzen", "label": "Schluesselkompetenzen", "min": 5 },
+      { "category": "thesis", "label": "Thesis", "min": 30 }
+    ]
+  },
+  "allCourses": [
+    {
+      "code": "MW9000",
+      "name": "Masterarbeit",
+      "ec": 30,
+      "quarters": [4],
+      "span": 1,
+      "type": "core",
+      "category": "thesis",
+      "prereqs": [],
+      "tags": [],
+      "tracks": ["ANTRIEB"]
+    },
+    {
+      "code": "MW0510",
+      "name": "Flight Propulsions 1 and Gas Turbines",
+      "ec": 5,
+      "quarters": [1, 3],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": ["ANTRIEB"],
+      "tags": ["core-module", "propulsion", "aerospace"],
+      "prereqs": [],
+      "expectedKnowledge": "Basics of Thermodynamics (recommended)"
+    },
+    {
+      "code": "MW0043",
+      "name": "Flight Propulsions 2",
+      "ec": 5,
+      "quarters": [2, 4],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "tracks": ["ANTRIEB"],
+      "tags": ["core-module", "propulsion", "aerospace"],
+      "prereqs": [],
+      "expectedKnowledge": "Flight Propulsion 1 (recommended)"
+    }
+  ],
+  "intent": {
+    "trackCode": "ANTRIEB",
+    "profileCode": "",
+    "interests": "jet engines, propulsion, gas turbines",
+    "ambitions": "",
+    "skills": ""
+  },
+  "track": "ANTRIEB",
+  "profile": "",
+  "promptOpts": {
+    "tenantName": "TUM",
+    "trackName": "Propulsion",
+    "profileName": ""
+  },
+  "cachedResponse": "{\"reasoning\":\"MW0043 fits the student's propulsion interest, but its expectedKnowledge recommends MW0510 first, which isn't in the plan yet, so both are suggested in order.\",\"courses\":[{\"code\":\"MW0510\",\"reason\":\"Recommended prior knowledge for MW0043\"},{\"code\":\"MW0043\",\"reason\":\"Matches propulsion interest\"}],\"remove\":[]}",
+  "expectations": [
+    { "type": "verifierOk" },
+    { "type": "mustIncludeCode", "value": "MW0510" },
+    { "type": "mustIncludeCode", "value": "MW0043" }
+  ]
+}

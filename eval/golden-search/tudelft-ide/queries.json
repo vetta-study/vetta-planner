@@ -1,0 +1,256 @@
+[
+  {
+    "id": "ide-code-01-idem2211",
+    "query": "IDEM2211",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "IDEM2211": 3 },
+    "notes": "Exact module code (AI Products and Services)."
+  },
+  {
+    "id": "ide-code-02-idem307-lowercase",
+    "query": "idem307",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "IDEM307": 3 },
+    "notes": "Lower-case code; a prefix of nothing else."
+  },
+  {
+    "id": "ide-code-03-idem-2211-split",
+    "query": "IDEM 2211",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "IDEM2211": 3 },
+    "notes": "Code typed with a space."
+  },
+  {
+    "id": "ide-code-04-idem1213-26",
+    "query": "IDEM1213-26",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "IDEM1213-26": 3 },
+    "notes": "Code with a year suffix (the hyphen splits it into two words)."
+  },
+  {
+    "id": "ide-code-05-idem3001",
+    "query": "IDEM3001",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "IDEM3001": 3 },
+    "notes": "Exact code whose neighbour IDEM3000 is a different programme's graduation project."
+  },
+  {
+    "id": "ide-title-01-material-driven-design",
+    "query": "Material Driven Design",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "IDEM2231-26": 3 },
+    "notes": "Exact title."
+  },
+  {
+    "id": "ide-title-02-generative-ai-and-design",
+    "query": "Generative AI and Design",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "IDEM307": 3, "IDEM2211": 1, "IDEM305-26": 1 },
+    "notes": "Exact title with an acronym."
+  },
+  {
+    "id": "ide-title-03-lighting-design",
+    "query": "Lighting Design",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "IDEM215": 3 },
+    "notes": "Exact title."
+  },
+  {
+    "id": "ide-title-04-speculative-design-studio",
+    "query": "Speculative Design Studio",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "IDEM1230-25": 3, "IDEM1231": 1 },
+    "notes": "Exact title."
+  },
+  {
+    "id": "ide-title-05-life-cycle-assessment-methods",
+    "query": "Life Cycle Assessment Methods",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "IDEM310": 3, "IDEM2222": 3 },
+    "notes": "Two rows share this title (IDEM2222 is the until-2025-26 edition). Also an lca acronym phrase."
+  },
+  {
+    "id": "ide-title-06-repair-and-recycling",
+    "query": "Repair and Recycling",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "IDEM2224": 3, "IDEM309": 3 },
+    "notes": "Title without its exclamation mark; two editions."
+  },
+  {
+    "id": "ide-title-07-graduation-project-dfi",
+    "query": "Graduation Project DfI",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "IDEM1001": 3, "IDEM2001": 1, "IDEM3001": 1, "IDEM3000": 1 },
+    "notes": "Exact title; the other three graduation projects are near-misses."
+  },
+  {
+    "id": "ide-typo-01-videografy",
+    "query": "videografy",
+    "lang": "en",
+    "type": "typo",
+    "judgements": { "IDEM219": 3 },
+    "notes": "ph typed as f."
+  },
+  {
+    "id": "ide-typo-02-biomechanis",
+    "query": "biomechanis",
+    "lang": "en",
+    "type": "typo",
+    "judgements": { "IDEM203": 3 },
+    "notes": "Dropped letter."
+  },
+  {
+    "id": "ide-typo-03-behavioural-design",
+    "query": "Behavioural Design",
+    "lang": "en",
+    "type": "typo",
+    "judgements": { "IDEM1213-26": 3 },
+    "notes": "UK spelling of the US-spelled title 'Behavioral Design'."
+  },
+  {
+    "id": "ide-typo-04-prototypeing",
+    "query": "prototypeing",
+    "lang": "en",
+    "type": "typo",
+    "judgements": { "IDEM221": 3, "IDEM103": 3 },
+    "notes": "Extra letter."
+  },
+  {
+    "id": "ide-typo-05-sustainabilty",
+    "query": "sustainabilty",
+    "lang": "en",
+    "type": "typo",
+    "judgements": { "IDEM2221": 3, "IDEM2223-25": 3, "IDEM3223": 2 },
+    "notes": "Dropped letter; titles say Sustainability / Sustainable."
+  },
+  {
+    "id": "ide-topic-01-sustainability",
+    "query": "sustainability",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "IDEM2221": 3, "IDEM2223-25": 3, "IDEM3223": 3,
+      "IDEM310": 2, "IDEM2222": 2, "IDEM2224": 2, "IDEM309": 2,
+      "IDEM3221": 1, "IDEM3222": 1
+    },
+    "notes": "Title-only catalogue: sustainab* in the title = 3; LCA and repair/recycling 2."
+  },
+  {
+    "id": "ide-topic-02-ai",
+    "query": "AI",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "IDEM2211": 3, "IDEM305-26": 3, "IDEM307": 3,
+      "IDEM105": 2, "IDEM2212": 2,
+      "IDEM1233": 1
+    },
+    "notes": "AI in the title = 3; design intelligence / intelligent systems 2."
+  },
+  {
+    "id": "ide-topic-03-entrepreneurship",
+    "query": "entrepreneurship",
+    "lang": "en",
+    "type": "topic",
+    "judgements": { "IDEM3212": 3, "IDEM102": 3, "IDEM103": 3, "IDEM3210-25": 2 },
+    "notes": "Entrepreneurship / start-up courses; only IDEM3212 says the word."
+  },
+  {
+    "id": "ide-topic-04-research-methods",
+    "query": "research methods",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "IDEM3102": 3, "IDEM3201": 3, "IDEM3202": 3, "IDEM2103": 3, "IDEM1103-25": 3,
+      "IDEM3102-26": 2, "IDEM3104": 2, "IDEM403": 2, "IDEM404": 2
+    },
+    "notes": "Design research methods."
+  },
+  {
+    "id": "ide-topic-05-automotive",
+    "query": "automotive",
+    "lang": "en",
+    "type": "topic",
+    "judgements": { "IDEM217": 3, "IDEM218": 3 },
+    "notes": "Automotive in the title."
+  },
+  {
+    "id": "ide-topic-06-studio",
+    "query": "studio",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "IDEM2100-25": 3, "IDEM2200": 3, "IDEM1100": 3, "IDEM3100-25": 3, "IDEM1210-25": 3, "IDEM1230-25": 3,
+      "IDEM4220-25": 3, "IDEM3210-25": 3
+    },
+    "notes": "Design studios."
+  },
+  {
+    "id": "ide-topic-07-health",
+    "query": "health",
+    "lang": "en",
+    "type": "topic",
+    "judgements": { "IDEM208": 3, "IDEM1211": 1 },
+    "notes": "Design in Health; well-being is adjacent."
+  },
+  {
+    "id": "ide-cross-01-duurzaamheid",
+    "query": "duurzaamheid",
+    "lang": "nl",
+    "type": "crosslingual",
+    "judgements": {
+      "IDEM2221": 3, "IDEM2223-25": 3, "IDEM3223": 3,
+      "IDEM310": 2, "IDEM2222": 2, "IDEM2224": 2, "IDEM309": 2,
+      "IDEM3221": 1, "IDEM3222": 1
+    },
+    "notes": "Dutch 'sustainability' against English-only titles: the S3 vocabulary gap."
+  },
+  {
+    "id": "ide-cross-02-gezondheid",
+    "query": "gezondheid",
+    "lang": "nl",
+    "type": "crosslingual",
+    "judgements": { "IDEM208": 3, "IDEM1211": 1 },
+    "notes": "Dutch 'health'."
+  },
+  {
+    "id": "ide-nl-01-courses-about-sustainable-design",
+    "query": "courses about sustainable design",
+    "lang": "en",
+    "type": "nl",
+    "judgements": {
+      "IDEM2221": 3, "IDEM2223-25": 3,
+      "IDEM3223": 2,
+      "IDEM310": 1, "IDEM2222": 1, "IDEM2224": 1, "IDEM309": 1
+    },
+    "notes": "Filler words 'courses about'; 'sustainable' vs 'Sustainability' in the titles."
+  },
+  {
+    "id": "ide-nl-02-how-to-start-a-company",
+    "query": "how to start a company",
+    "lang": "en",
+    "type": "nl",
+    "judgements": { "IDEM102": 3, "IDEM103": 3, "IDEM3212": 3, "IDEM3210-25": 1 },
+    "notes": "Question with no title word in common with the answers (start vs start-up is the only bridge)."
+  },
+  {
+    "id": "ide-compound-01-servicedesign",
+    "query": "servicedesign",
+    "lang": "nl",
+    "type": "compound",
+    "judgements": { "IDEM101": 3, "IDEM2211": 1 },
+    "notes": "Dutch closed compound of 'service design' (Advanced Service Thinking and Design Practice)."
+  }
+]

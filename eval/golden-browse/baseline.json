@@ -1,0 +1,26 @@
+{
+  "recordedAt": "2026-10-02T06:25:16.461Z",
+  "caveat": "Labels written by the team measure agreement with the team, not with students.",
+  "tenants": {
+    "tum": {
+      "profiles": 10,
+      "profilePrecision5": 0.58,
+      "profileNdcg10": 0.5662,
+      "queries": 80,
+      "queryPrecision5": 0.559,
+      "queryNdcg10": 0.8831,
+      "zeroResults": 1,
+      "conversationalNdcg10": 0.7339
+    },
+    "tudelft": {
+      "profiles": 6,
+      "profilePrecision5": 0.7667,
+      "profileNdcg10": 0.806,
+      "queries": 41,
+      "queryPrecision5": 0.4889,
+      "queryNdcg10": 0.8257,
+      "zeroResults": 5,
+      "conversationalNdcg10": 0.8902
+    }
+  }
+}

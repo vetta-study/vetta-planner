@@ -1,0 +1,21 @@
+{
+  "_comment": "Files allowed to hardcode the \"tum\"/\"tudelft\" tenant slugs as string literals. Per docs/archive/multitenant-plan.md Phase 5: everything else in src/ and api/ must read tenant behavior from the DB-backed rules_config/feature_flags/display_config instead. Paths are relative to the repo root. Update src/lib/tenantSlugGuard.test.js's own file/directory exclusions (scripts/, tests/, *.test.js) alongside this list, not instead of it.",
+  "files": [
+    "src/components/UnofficialDisclaimer.jsx",
+    "src/data/index.js",
+    "src/lib/guideSeen.js",
+    "src/lib/tenant.js",
+    "src/lib/tenantFlags.js",
+    "src/main.jsx",
+    "src/pages/AdminPlanDetail.jsx"
+  ],
+  "_deferred": {
+    "_comment": "Known, deliberate Phase 4 scope-down survivors (see commit 40e0a93) — not yet folded into display_config. Listed here (not deleted from the allowlist) so a future Phase 4b has a checklist instead of needing to re-discover these via grep.",
+    "src/main.jsx": "pre-hydration document.title/favicon/theme-color + corporate webfont loading, still slug-keyed — moving this post-hydration needs new display_config fields (themeColor/favicon/pageTitle) plus visual verification of the load-flash timing change.",
+    "src/pages/AdminPlanDetail.jsx": "renders TUM_QN by slug for a specific plan's term labels — admin-only surface, needs the viewed plan's own tenant display_config rather than the current-page tenant."
+  },
+  "_temporary": {
+    "_comment": "Deliberate, dated hardcodes that exist to migrate EXISTING browsers off an old localStorage/schema shape. Unlike the _deferred entries these are not tenant behaviour and will never need a line adding for a new tenant — they are one-off history, and each carries the condition under which it should be deleted outright rather than generalised.",
+    "src/lib/guideSeen.js": "adoptLegacyKey() moves the pre-tenant-scoping guideSeen flag onto the tum key. Only TUM had a student guide while the unscoped key was written, so the slug is a statement about the past, not a branch on the current tenant. Delete the function, this entry and the allowlist line together once the GUIDE_SEEN_PREFIX version is bumped past v1 (that bump re-shows the guide to everyone anyway, which makes the migration moot)."
+  }
+}

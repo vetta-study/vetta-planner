@@ -1,0 +1,220 @@
+{
+  "id": "tud-14-spring-intake-move",
+  "description": "TU Delft SPRING-intake student (offset 2). The only golden case that exercises a non-zero intake offset. Student period 3 maps to catalogue slot 1, so moving a slot-1/2 course into period 3 is legal for THIS student and illegal for an autumn one — if the verifier ever stops threading the offset, this case fails with an invalid move.",
+  "tenant": "tudelft",
+  "tenantId": null,
+  "offset": 2,
+  "plan": [
+    {
+      "course": {
+        "code": "AE0001",
+        "name": "AE Core",
+        "ec": 6,
+        "quarters": [3],
+        "span": 1,
+        "type": "core",
+        "category": "core",
+        "prereqs": [],
+        "tags": [],
+        "tracks": ["ASM"]
+      },
+      "assignedQ": 1,
+      "displayType": "core"
+    },
+    {
+      "course": {
+        "code": "AEPPD1",
+        "name": "PPD 1",
+        "ec": 4,
+        "quarters": [3],
+        "span": 1,
+        "type": "elective",
+        "category": "ppd",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL1",
+        "name": "FILL1",
+        "ec": 10,
+        "quarters": [4],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 2,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL2",
+        "name": "FILL2",
+        "ec": 10,
+        "quarters": [4],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 2,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL3",
+        "name": "FILL3",
+        "ec": 10,
+        "quarters": [1],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL4",
+        "name": "FILL4",
+        "ec": 10,
+        "quarters": [2],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 4,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "AE1120",
+        "name": "Aerodynamics Lab",
+        "ec": 10,
+        "quarters": [1, 2],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": ["aerodynamics"]
+      },
+      "assignedQ": 4,
+      "displayType": "elective"
+    }
+  ],
+  "rulesConfig": {
+    "minTotalEC": 60,
+    "maxTotalEC": 65,
+    "ppdMin": 4,
+    "ppdMax": 12,
+    "quarterLabel": "Q"
+  },
+  "allCourses": [
+    {
+      "code": "AE0001",
+      "name": "AE Core",
+      "ec": 6,
+      "quarters": [3],
+      "span": 1,
+      "type": "core",
+      "category": "core",
+      "prereqs": [],
+      "tags": [],
+      "tracks": ["ASM"]
+    },
+    {
+      "code": "AEPPD1",
+      "name": "PPD 1",
+      "ec": 4,
+      "quarters": [3],
+      "span": 1,
+      "type": "elective",
+      "category": "ppd",
+      "prereqs": [],
+      "tags": []
+    },
+    {
+      "code": "AE1120",
+      "name": "Aerodynamics Lab",
+      "ec": 10,
+      "quarters": [1, 2],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": ["aerodynamics"]
+    },
+    {
+      "code": "AE1121",
+      "name": "Computational Fluid Dynamics",
+      "ec": 5,
+      "quarters": [1],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": ["cfd", "aerodynamics"]
+    },
+    {
+      "code": "AE1122",
+      "name": "Spacecraft Structures",
+      "ec": 5,
+      "quarters": [2],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": ["structures", "space"]
+    },
+    {
+      "code": "AE1123",
+      "name": "Sustainable Aviation",
+      "ec": 5,
+      "quarters": [4],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": ["sustainability"]
+    }
+  ],
+  "intent": {
+    "trackCode": "ASM",
+    "profileCode": "MM",
+    "interests": "aerodynamics, CFD",
+    "ambitions": "Become an aerodynamics engineer",
+    "skills": "Python, CFD basics",
+    "trackName": "Aerospace Structures & Materials",
+    "profileName": "Multidisciplinary"
+  },
+  "track": "ASM",
+  "profile": "MM",
+  "promptOpts": {
+    "tenantName": "TU Delft",
+    "trackName": "Aerospace Structures & Materials",
+    "profileName": "Multidisciplinary"
+  },
+  "cachedResponse": "{\"reasoning\":\"Aerodynamics Lab is offered in the block that falls in this student's third period, and moving it there evens out the load.\",\"courses\":[],\"remove\":[],\"move\":[{\"code\":\"AE1120\",\"to\":3,\"reason\":\"offered in the student's third period given their February start\"}]}",
+  "expectations": [
+    {
+      "type": "noInvalidMoves"
+    },
+    {
+      "type": "noUnknownCodes"
+    },
+    {
+      "type": "maxEC",
+      "value": 65
+    }
+  ]
+}

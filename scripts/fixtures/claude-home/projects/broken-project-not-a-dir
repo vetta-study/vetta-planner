@@ -1,0 +1,4 @@
+this is a plain file sitting where a project directory is expected — used to
+exercise the per-directory error-isolation path in listSessions (fsp.readdir
+on a non-directory throws ENOTDIR, which must increment skippedFiles rather
+than propagate).

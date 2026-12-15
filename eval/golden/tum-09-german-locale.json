@@ -1,0 +1,448 @@
+{
+  "id": "tum-09-german-locale",
+  "description": "TUM student, German locale — reasoning/reason fields must come back in German, course codes/names unchanged.",
+  "tenant": "tum",
+  "tenantId": null,
+  "plan": [
+    {
+      "course": {
+        "code": "MW9000",
+        "name": "Masterarbeit",
+        "ec": 30,
+        "quarters": [
+          4
+        ],
+        "span": 1,
+        "type": "core",
+        "category": "thesis",
+        "prereqs": [],
+        "tags": [],
+        "tracks": [
+          "ASM"
+        ]
+      },
+      "assignedQ": 4,
+      "displayType": "core"
+    },
+    {
+      "course": {
+        "code": "FILL34",
+        "name": "FILL34",
+        "ec": 10,
+        "quarters": [
+          1
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "ergaenzungen",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL35",
+        "name": "FILL35",
+        "ec": 5,
+        "quarters": [
+          2
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "hochschulpraktika",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 2,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL36",
+        "name": "FILL36",
+        "ec": 10,
+        "quarters": [
+          2
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "forschungspraxis",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 2,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL37",
+        "name": "FILL37",
+        "ec": 5,
+        "quarters": [
+          1
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "schluesselkompetenzen",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL38",
+        "name": "FILL38",
+        "ec": 10,
+        "quarters": [
+          1
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL39",
+        "name": "FILL39",
+        "ec": 10,
+        "quarters": [
+          1
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL40",
+        "name": "FILL40",
+        "ec": 10,
+        "quarters": [
+          1
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL41",
+        "name": "FILL41",
+        "ec": 10,
+        "quarters": [
+          1
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL42",
+        "name": "FILL42",
+        "ec": 10,
+        "quarters": [
+          1
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL43",
+        "name": "FILL43",
+        "ec": 5,
+        "quarters": [
+          1
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    }
+  ],
+  "rulesConfig": {
+    "minTotalEC": 120,
+    "maxTotalEC": 120,
+    "maxTotalECHard": 124,
+    "quarterLabel": "Sem",
+    "aiHeuristics": {
+      "targetPeriod": 3,
+      "targetPeriodFloorEc": 30
+    },
+    "categoryMinimums": [
+      {
+        "category": "mastermodule",
+        "label": "Master's modules",
+        "min": 55
+      },
+      {
+        "category": "ergaenzungen",
+        "label": "Ergaenzungsmodule",
+        "min": 10
+      },
+      {
+        "category": "hochschulpraktika",
+        "label": "Hochschulpraktika",
+        "min": 5
+      },
+      {
+        "category": "forschungspraxis",
+        "label": "Forschungspraxis",
+        "min": 10
+      },
+      {
+        "category": "schluesselkompetenzen",
+        "label": "Schluesselkompetenzen",
+        "min": 5
+      },
+      {
+        "category": "thesis",
+        "label": "Thesis",
+        "min": 30
+      }
+    ]
+  },
+  "allCourses": [
+    {
+      "code": "MW9000",
+      "name": "Masterarbeit",
+      "ec": 30,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "core",
+      "category": "thesis",
+      "prereqs": [],
+      "tags": [],
+      "tracks": [
+        "ASM"
+      ]
+    },
+    {
+      "code": "MW1001",
+      "name": "Aerodynamik",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "prereqs": [],
+      "tags": [
+        "aerodynamics"
+      ]
+    },
+    {
+      "code": "MW1002",
+      "name": "Strukturmechanik",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "prereqs": [],
+      "tags": [
+        "structures"
+      ]
+    },
+    {
+      "code": "MW1003",
+      "name": "Antriebssysteme",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "prereqs": [],
+      "tags": [
+        "propulsion"
+      ]
+    },
+    {
+      "code": "MW1004",
+      "name": "Machine Learning",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "prereqs": [],
+      "tags": [
+        "ML",
+        "data"
+      ]
+    },
+    {
+      "code": "MW1005",
+      "name": "Regelungstechnik",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "prereqs": [],
+      "tags": [
+        "controls",
+        "robotics"
+      ]
+    },
+    {
+      "code": "MW1006",
+      "name": "Raumfahrtsysteme",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "prereqs": [],
+      "tags": [
+        "space",
+        "systems"
+      ]
+    },
+    {
+      "code": "MW1007",
+      "name": "Nachhaltige Luftfahrt",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "prereqs": [],
+      "tags": [
+        "sustainability"
+      ]
+    },
+    {
+      "code": "MW1008",
+      "name": "Numerische Stroemungsmechanik",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "prereqs": [],
+      "tags": [
+        "cfd"
+      ]
+    },
+    {
+      "code": "MW2001",
+      "name": "Ergaenzungsmodul Design",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "ergaenzungen",
+      "prereqs": [],
+      "tags": [
+        "design"
+      ]
+    },
+    {
+      "code": "MW2002",
+      "name": "Ergaenzungsmodul Systeme",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "ergaenzungen",
+      "prereqs": [],
+      "tags": [
+        "systems"
+      ]
+    }
+  ],
+  "intent": {
+    "trackCode": "ASM",
+    "profileCode": "MM",
+    "interests": "Aerodynamik",
+    "ambitions": "Aerodynamik-Ingenieur werden",
+    "skills": "Python",
+    "trackName": "Aerospace Structures & Materials",
+    "profileName": "Multidisciplinary"
+  },
+  "track": "ASM",
+  "profile": "MM",
+  "promptOpts": {
+    "tenantName": "TUM",
+    "trackName": "Aerospace Structures & Materials",
+    "profileName": "Multidisciplinary",
+    "locale": "de"
+  },
+  "cachedResponse": "{\"reasoning\":\"MW1001 passt zum Interesse an Aerodynamik und wird im Sem 3 angeboten.\",\"courses\":[{\"code\":\"MW1001\",\"reason\":\"Passt zum Interesse Aerodynamik, im Sem 3 verfügbar\"}],\"remove\":[]}",
+  "expectations": [
+    {
+      "type": "verifierOk"
+    },
+    {
+      "type": "reasoningLanguage",
+      "value": "de"
+    }
+  ]
+}

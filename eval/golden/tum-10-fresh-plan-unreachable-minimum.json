@@ -1,0 +1,81 @@
+{
+  "id": "tum-10-fresh-plan-unreachable-minimum",
+  "description": "TUM student on a brand-new plan whose catalogue cannot reach the EC minimum in one pass. The suggestion is valid and must be SERVED, not rejected: this is the regression where every suggestion on an incomplete plan came back as a 422 with the courses blanked (verifier `ok` conflated 'bad suggestion' with 'unfinished plan').",
+  "tenant": "tum",
+  "tenantId": null,
+  "plan": [],
+  "rulesConfig": {
+    "minTotalEC": 60,
+    "maxTotalEC": 65,
+    "quarterLabel": "Sem"
+  },
+  "allCourses": [
+    {
+      "code": "MW1001",
+      "name": "Aerodynamik",
+      "ec": 6,
+      "quarters": [
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": [
+        "aerodynamics"
+      ]
+    },
+    {
+      "code": "MW1002",
+      "name": "Leichtbau",
+      "ec": 6,
+      "quarters": [
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": [
+        "structures"
+      ]
+    },
+    {
+      "code": "MW1003",
+      "name": "Flugmechanik",
+      "ec": 5,
+      "quarters": [
+        4
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": [
+        "flight"
+      ]
+    }
+  ],
+  "message": "I just started — what should I take?",
+  "promptOpts": {
+    "tenantName": "TUM",
+    "trackName": "Aerospace",
+    "profileName": "Multidisciplinary"
+  },
+  "cachedResponse": "{\"reasoning\":\"Starting with two Sem 3 electives that fit an aerodynamics interest.\",\"courses\":[{\"code\":\"MW1001\",\"reason\":\"Core aerodynamics foundation\"},{\"code\":\"MW1002\",\"reason\":\"Structures complement\"}],\"remove\":[]}",
+  "expectations": [
+    {
+      "type": "suggestionUsable"
+    },
+    {
+      "type": "minAddedCourses",
+      "value": 1
+    },
+    {
+      "type": "noUnknownCodes"
+    },
+    {
+      "type": "prereqsRespected"
+    }
+  ]
+}

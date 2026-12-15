@@ -1,0 +1,2966 @@
+{
+  "id": "prof-03-ambiguous-name",
+  "description": "TU Delft, 'architect', en. Deliberately ambiguous role name (building-architect vs software-architect vs solution-architect all plausible ESCO matches). Only pins that a route-persistable profile results and provenance stays bounded -- NOT the specific escoUri, since which ESCO occupation the model/ESCO search actually resolves to is itself non-deterministic and not the property under test here.",
+  "profession": "architect",
+  "tenant": "tudelft",
+  "locale": "en",
+  "fixtures": {
+    "https://ec.europa.eu/esco/api/search?language=en&limit=5&text=architect&type=occupation": {
+      "status": 200,
+      "body": {
+        "total": 28,
+        "offset": 0,
+        "limit": 5,
+        "text": "architect",
+        "language": "en",
+        "type": [
+          "occupation"
+        ],
+        "isInScheme": null,
+        "facet": null,
+        "_links": {
+          "self": {
+            "href": "https://ec.europa.eu/esco/api/search?text=architect&type=occupation&limit=5&offset=0&full=false&viewObsolete=false&language=en"
+          },
+          "next": {
+            "href": "https://ec.europa.eu/esco/api/search?text=architect&type=occupation&limit=5&offset=1&full=false&viewObsolete=false&language=en"
+          }
+        },
+        "_embedded": {
+          "results": [
+            {
+              "className": "Occupation",
+              "classId": "http://data.europa.eu/esco/model#Occupation",
+              "uri": "http://data.europa.eu/esco/occupation/efa81635-9125-4276-8902-9deb12170ea7",
+              "searchHit": "Interior architects create plans of the interior of a home, building or other structure. They determine the specifications and distribution of the space. Interior architects combine an understanding of space with a sense for aesthetics in order to create a harmonious interior design. They draw architectural drawings using computer-aided equipment and software, or using conventional methods like paper and pen.",
+              "title": "interior architect",
+              "preferredLabel": {
+                "de": "Innenarchitekt/Innenarchitektin",
+                "no": "interiørarkitekt",
+                "fi": "sisustusarkkitehti",
+                "en-us": "interior architect",
+                "pt": "Arquiteto de interiores/Arquiteta de interiores",
+                "bg": "архитект, интериор",
+                "lt": "interjero architektas",
+                "hr": "arhitekt/arhitektica interijera",
+                "lv": "interjera arhitekts",
+                "fr": "architecte d’intérieur",
+                "hu": "belsőépítész",
+                "sk": "interiérový architekt/interiérová architektka",
+                "sl": "arhitekt/arhitektka za notranjo opremo",
+                "ga": "ailtire intí",
+                "sv": "inredningsarkitekt",
+                "el": "αρχιτέκτονας εσωτερικών χώρων",
+                "mt": "arkitett tal-bini interjuri",
+                "en": "interior architect",
+                "is": "innanhússarkitekt",
+                "it": "architetto d’interni/architetta d’interni",
+                "es": "interiorista",
+                "et": "sisearhitekt",
+                "cs": "interiérový architekt/interiérová architektka",
+                "ar": "مهندس معماري داخلي / مهندسة معمارية داخلية",
+                "pl": "architekt wnętrz",
+                "da": "indendørsarkitekt",
+                "ro": "arhitect de interior/arhitectă de interior",
+                "nl": "interieurarchitect"
+              },
+              "code": "2161.1.1",
+              "isInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations",
+                "http://data.europa.eu/esco/concept-scheme/occupations"
+              ],
+              "broaderOccupation": [
+                "http://data.europa.eu/esco/occupation/8c3f536e-ba66-4321-ba40-363dc39f129b"
+              ],
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/efa81635-9125-4276-8902-9deb12170ea7&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/efa81635-9125-4276-8902-9deb12170ea7",
+                  "title": "interior architect"
+                }
+              }
+            },
+            {
+              "className": "Occupation",
+              "classId": "http://data.europa.eu/esco/model#Occupation",
+              "uri": "http://data.europa.eu/esco/occupation/8c3f536e-ba66-4321-ba40-363dc39f129b",
+              "searchHit": "residential architect",
+              "title": "architect",
+              "preferredLabel": {
+                "de": "Architekt/Architektin",
+                "no": "arkitekt",
+                "fi": "arkkitehti",
+                "en-us": "architect",
+                "pt": "Arquiteto/Arquiteta",
+                "bg": "архитект",
+                "lt": "architektas",
+                "hr": "arhitekt/arhitektica",
+                "lv": "arhitekts",
+                "fr": "architecte",
+                "hu": "építész",
+                "sk": "architekt/architektka",
+                "sl": "arhitekt/arhitektka",
+                "ga": "ailtire",
+                "sv": "arkitekt",
+                "el": "αρχιτέκτονας",
+                "mt": "arkitett",
+                "en": "architect",
+                "is": "arkitekt",
+                "it": "architetto/architetta",
+                "es": "arquitecto/arquitecta",
+                "et": "arhitekt",
+                "cs": "architekt/architektka",
+                "ar": "مهندس معماري / مهندسة معمارية",
+                "pl": "architekt",
+                "da": "arkitekt",
+                "ro": "arhitect/arhitectă",
+                "nl": "architect"
+              },
+              "isTopConceptInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations"
+              ],
+              "code": "2161.1",
+              "isInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations",
+                "http://data.europa.eu/esco/concept-scheme/occupations"
+              ],
+              "broaderIscoGroup": [
+                "http://data.europa.eu/esco/isco/C2161"
+              ],
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/8c3f536e-ba66-4321-ba40-363dc39f129b&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/8c3f536e-ba66-4321-ba40-363dc39f129b",
+                  "title": "architect"
+                }
+              }
+            },
+            {
+              "className": "Occupation",
+              "classId": "http://data.europa.eu/esco/model#Occupation",
+              "uri": "http://data.europa.eu/esco/occupation/e1c72b5f-4c5c-487c-a6df-e84b64a51dae",
+              "searchHit": "ICT system architects design architecture, components, modules, interfaces, and data for a multi-components system to meet specified requirements.",
+              "title": "ICT system architect",
+              "preferredLabel": {
+                "de": "IT-Systemarchitekt/IT-Systemarchitektin",
+                "no": "IKT-systemarkitekt",
+                "fi": "ICT-järjestelmäarkkitehti",
+                "en-us": "ICT system architect",
+                "pt": "Arquiteto de sistemas informáticos/Arquiteta de sistemas informáticos",
+                "bg": "архитект на ИКТ системи/архитектка на ИКТ системи",
+                "lt": "informacinių ir ryšių technologijų sistemų architektas",
+                "hr": "IKT sistem arhitekt/arhitektica",
+                "lv": "IKT sistēmu arhitekts",
+                "fr": "concepteur de systèmes informatiques/conceptrice de systèmes informatiques",
+                "hu": "IT rendszermérnök",
+                "sk": "architekt/architektka systémov IT",
+                "sl": "načrtovalec /načrtovalka sistema IKT",
+                "ga": "ailtire córas TFC",
+                "sv": "systemarkitekt",
+                "el": "σχεδιαστής πληροφοριακών συστημάτων/σχεδιάστρια πληροφοριακών συστημάτων",
+                "mt": "arkitett tas-sistema tal-ICT",
+                "en": "ICT system architect",
+                "is": "kerfishönnuður upplýsinga- og fjarskiptatæknisviðs",
+                "it": "architetto di sistemi TIC",
+                "es": "arquitecto de sistemas de TIC/arquitecta de sistemas de TIC",
+                "et": "IKT-süsteemide arhitekt",
+                "cs": "architekt systémů ICT/architektka systémů ICT",
+                "ar": "مهندس نظم تكنولوجيا المعلومات والاتصالات / مهندسة نظم تكنولوجيا المعلومات والاتصالات",
+                "pl": "projektant systemów informacyjno-telekomunikacyjnych",
+                "da": "IKT-systemarkitekt",
+                "ro": "arhitect de sistem în domeniul TIC/arhitectă de sistem în domeniul TIC",
+                "nl": "ict system architect"
+              },
+              "isTopConceptInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations"
+              ],
+              "code": "2511.13",
+              "isInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations",
+                "http://data.europa.eu/esco/concept-scheme/occupations"
+              ],
+              "broaderIscoGroup": [
+                "http://data.europa.eu/esco/isco/C2511"
+              ],
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/e1c72b5f-4c5c-487c-a6df-e84b64a51dae&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/e1c72b5f-4c5c-487c-a6df-e84b64a51dae",
+                  "title": "ICT system architect"
+                }
+              }
+            },
+            {
+              "className": "Occupation",
+              "classId": "http://data.europa.eu/esco/model#Occupation",
+              "uri": "http://data.europa.eu/esco/occupation/5a58da2b-2fa0-40d4-a9f5-fead48e7de88",
+              "searchHit": "naval vessel architect",
+              "title": "naval architect",
+              "preferredLabel": {
+                "de": "Schiffsarchitekt/Schiffsarchitektin",
+                "no": "marin arkitekt",
+                "fi": "laivanrakennusinsinööri",
+                "en-us": "naval architect",
+                "pt": "Arquiteto naval/Arquiteta naval",
+                "bg": "конструктор на плавателни съдове",
+                "lt": "laivų architektas",
+                "hr": "projektant konstruktor / projektantica konstruktorica broda",
+                "lv": "kuģu būves inženieris",
+                "fr": "architecte naval/architecte navale",
+                "hu": "hajótervező mérnök",
+                "sk": "námorný architekt/námorná architektka",
+                "sl": "arhitekt/arhitektka v ladjedelništvu",
+                "ga": "ailtire cabhlaigh",
+                "sv": "civilingenjör, farkostteknik",
+                "el": "ναυπηγός",
+                "mt": "arkitett navali",
+                "en": "naval architect",
+                "is": "skipasmíðaarkitekt",
+                "it": "architetto navale/architetta navale",
+                "es": "arquitecto naval/arquitecta naval",
+                "et": "laevaarhitekt",
+                "cs": "lodní architekt/lodní architektka",
+                "ar": "مهندس معماري بحري / مهندسة معمارية بحرية",
+                "pl": "inżynier budownictwa okrętowego",
+                "da": "skibsbygmester",
+                "ro": "arhitect naval",
+                "nl": "scheepsarchitect"
+              },
+              "code": "2144.1.14",
+              "isInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations",
+                "http://data.europa.eu/esco/concept-scheme/occupations"
+              ],
+              "broaderOccupation": [
+                "http://data.europa.eu/esco/occupation/579254cf-6d69-4889-9000-9c79dc568644"
+              ],
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/5a58da2b-2fa0-40d4-a9f5-fead48e7de88&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/5a58da2b-2fa0-40d4-a9f5-fead48e7de88",
+                  "title": "naval architect"
+                }
+              }
+            },
+            {
+              "className": "Occupation",
+              "classId": "http://data.europa.eu/esco/model#Occupation",
+              "uri": "http://data.europa.eu/esco/occupation/e0b544dd-b621-4126-a55e-054af25c6ea0",
+              "searchHit": "network architects",
+              "title": "ICT network architect",
+              "preferredLabel": {
+                "de": "IT-Netzwerkarchitekt/IT-Netzwerkarchitektin",
+                "no": "IKT-nettverksarkitekt",
+                "fi": "ICT-verkkoarkkitehti",
+                "en-us": "ICT network architect",
+                "pt": "Arquiteto de redes informáticas/Arquiteta de redes informáticas",
+                "bg": "архитект на ИКТ мрежи/архитектка на ИКТ мрежи",
+                "lt": "informacinių ir ryšių technologijų tinklo architektas",
+                "hr": "arhitekt/arhitektica IKT mreža",
+                "lv": "IKT tīklu arhitekts",
+                "fr": "architecte de réseau",
+                "hu": "IKT hálózati mérnök",
+                "sk": "sieťový architekt/sieťová architektka",
+                "sl": "omrežni načrtovalec IKT/omrežna načrtovalka IKT",
+                "ga": "ailtire líonraí TFC",
+                "sv": "it-nätverksarkitekt",
+                "el": "αρχιτέκτονας δικτύων ΤΠΕ/αρχιτεκτόνισσα δικτύων ΤΠΕ",
+                "mt": "arkitett tan-netwerk tal-ICT",
+                "en": "ICT network architect",
+                "is": "nethönnuður upplýsinga- og fjarskiptatækni",
+                "it": "architetto di rete informatica",
+                "es": "arquitecto de redes de TIC/arquitecta de redes de TIC",
+                "et": "IKT võrguarhitekt",
+                "cs": "síťový architekt ICT/síťová architektka ICT",
+                "ar": "مهندس شبكة تكنولوجيا المعلومات والاتصالات / مهندسة شبكة تكنولوجيا المعلومات والاتصالات",
+                "pl": "projektant sieci informacyjno-telekomunikacyjnej",
+                "da": "arkitekt af IKT-netværk",
+                "ro": "arhitect de rețea de TIC/arhitectă de rețea de TIC",
+                "nl": "ict network architect"
+              },
+              "isTopConceptInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations"
+              ],
+              "code": "2523.2",
+              "isInScheme": [
+                "http://data.europa.eu/esco/concept-scheme/member-occupations",
+                "http://data.europa.eu/esco/concept-scheme/occupations"
+              ],
+              "broaderIscoGroup": [
+                "http://data.europa.eu/esco/isco/C2523"
+              ],
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/e0b544dd-b621-4126-a55e-054af25c6ea0&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/e0b544dd-b621-4126-a55e-054af25c6ea0",
+                  "title": "ICT network architect"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "https://ec.europa.eu/esco/api/resource/occupation?language=en&uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2F8c3f536e-ba66-4321-ba40-363dc39f129b": {
+      "status": 200,
+      "body": {
+        "className": "Occupation",
+        "classId": "http://data.europa.eu/esco/model#Occupation",
+        "uri": "http://data.europa.eu/esco/occupation/8c3f536e-ba66-4321-ba40-363dc39f129b",
+        "title": "architect",
+        "referenceLanguage": [
+          "en"
+        ],
+        "preferredLabel": {
+          "no": "arkitekt",
+          "de": "Architekt/Architektin",
+          "fi": "arkkitehti",
+          "en-us": "architect",
+          "pt": "Arquiteto/Arquiteta",
+          "bg": "архитект",
+          "lt": "architektas",
+          "hr": "arhitekt/arhitektica",
+          "lv": "arhitekts",
+          "fr": "architecte",
+          "hu": "építész",
+          "sk": "architekt/architektka",
+          "sl": "arhitekt/arhitektka",
+          "ga": "ailtire",
+          "sv": "arkitekt",
+          "mt": "arkitett",
+          "el": "αρχιτέκτονας",
+          "en": "architect",
+          "is": "arkitekt",
+          "it": "architetto/architetta",
+          "es": "arquitecto/arquitecta",
+          "et": "arhitekt",
+          "cs": "architekt/architektka",
+          "ar": "مهندس معماري / مهندسة معمارية",
+          "pl": "architekt",
+          "da": "arkitekt",
+          "ro": "arhitect/arhitectă",
+          "nl": "architect"
+        },
+        "alternativeLabel": {
+          "de": [
+            "Architekt",
+            "Architektin"
+          ],
+          "pt": [
+            "Arquiteta de edifícios",
+            "Arquiteto de edifícios",
+            "Arquiteta",
+            "Arquiteto"
+          ],
+          "bg": [
+            "интериорна архитектка",
+            "архитектка",
+            "главен архитект",
+            "архитект",
+            "строителна проектантка",
+            "главна архитектка",
+            "архитект, интериор",
+            "интериорен архитект",
+            "архитектка, интериор",
+            "строителен проектант"
+          ],
+          "mt": [
+            "disinjatur tal-bini",
+            "arkitett tal-interjuri",
+            "disinjatriċi tal-bini"
+          ],
+          "el": [
+            "αρχιτέκτων μηχανικός",
+            "αρχιτέκτων",
+            "αρχιτεκτόνισσα",
+            "αρχιτέκτονας"
+          ],
+          "lt": [
+            "architektė",
+            "statybos projektuotojas",
+            "interjero architektas"
+          ],
+          "en": [
+            "architectural designer",
+            "architects",
+            "residential architect",
+            "architectural planner",
+            "commercial architect",
+            "building designer",
+            "urban architect"
+          ],
+          "lv": [
+            "arhitekte",
+            "arhitekta palīgs",
+            "arhitekts"
+          ],
+          "hr": [
+            "arhitektica",
+            "arhitekt",
+            "projektantica arhitekture",
+            "inženjer arhitekture",
+            "projektant arhitekture",
+            "inženjerka arhitekture"
+          ],
+          "it": [
+            "architetto",
+            "architetta",
+            "progettista di immobili"
+          ],
+          "hu": [
+            "építészmérnök",
+            "építőmérnök",
+            "mélyépítő mérnök",
+            "belsőépítész"
+          ],
+          "es": [
+            "arquitecta",
+            "arquitecto"
+          ],
+          "cs": [
+            "architektka",
+            "architekt"
+          ],
+          "sk": [
+            "architektka",
+            "architekt"
+          ],
+          "sl": [
+            "arhitekt",
+            "arhitektka"
+          ],
+          "pl": [
+            "architekt wnętrz"
+          ],
+          "da": [
+            "bygningstegner"
+          ],
+          "ro": [
+            "arhitect de interior",
+            "arhitectă",
+            "arhitectă clădiri",
+            "arhitect clădiri",
+            "arhitect",
+            "arhitectă de interior"
+          ],
+          "nl": [
+            "bouwkundig architecte",
+            "bouwkundig architect",
+            "stedenbouwkundig architecte",
+            "stedenbouwkundig architect",
+            "ingenieur-architect",
+            "bouwkundig ingenieur (bouwkundig architect)",
+            "architect",
+            "architecte",
+            "architect bouw",
+            "architecte bouw"
+          ]
+        },
+        "preferredTerm": {
+          "et": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "arhitekt"
+          },
+          "ro": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "arhitect/arhitectă"
+          },
+          "el": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "αρχιτέκτονας"
+          },
+          "lt": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male"
+            ],
+            "label": "architektas"
+          },
+          "it": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "architetto/architetta"
+          },
+          "mt": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "arkitett"
+          },
+          "pl": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "architekt"
+          },
+          "en": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "architect"
+          },
+          "fr": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "architecte"
+          },
+          "cs": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "architekt/architektka"
+          },
+          "es": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "arquitecto/arquitecta"
+          },
+          "sl": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "arhitekt/arhitektka"
+          },
+          "hr": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "arhitekt/arhitektica"
+          },
+          "is": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "arkitekt"
+          },
+          "no": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "arkitekt"
+          },
+          "ga": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "ailtire"
+          },
+          "sk": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "architekt/architektka"
+          },
+          "lv": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "arhitekts"
+          },
+          "da": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "arkitekt"
+          },
+          "bg": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "архитект"
+          },
+          "de": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "Architekt/Architektin"
+          },
+          "sv": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "arkitekt"
+          },
+          "nl": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male"
+            ],
+            "label": "architect"
+          },
+          "pt": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "Arquiteto/Arquiteta"
+          },
+          "ar": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "مهندس معماري / مهندسة معمارية"
+          },
+          "hu": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "építész"
+          },
+          "en-us": {
+            "roles": [
+              "neutral"
+            ],
+            "label": "architect"
+          },
+          "fi": {
+            "roles": [
+              "neutral",
+              "male",
+              "standard male",
+              "female",
+              "standard female"
+            ],
+            "label": "arkkitehti"
+          }
+        },
+        "alternativeTerms": {
+          "en": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "architectural designer"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "urban architect"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "commercial architect"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "architects"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "residential architect"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "architectural planner"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "building designer"
+            }
+          ],
+          "pt": [
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "Arquiteto de edifícios"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "Arquiteto"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "Arquiteta"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "Arquiteta de edifícios"
+            }
+          ],
+          "nl": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "stedenbouwkundig architect"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "ingenieur-architect"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "architect"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "architecte bouw"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "bouwkundig architecte"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "stedenbouwkundig architecte"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "architecte"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "architect bouw"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "bouwkundig architect"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "bouwkundig ingenieur (bouwkundig architect)"
+            }
+          ],
+          "sk": [
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "architekt"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "architektka"
+            }
+          ],
+          "it": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "progettista di immobili"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "architetto"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "architetta"
+            }
+          ],
+          "lt": [
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "statybos projektuotojas"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "interjero architektas"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "architektė"
+            }
+          ],
+          "sl": [
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "arhitektka"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "arhitekt"
+            }
+          ],
+          "bg": [
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "архитектка, интериор"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "главен архитект"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "архитектка"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "интериорен архитект"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "архитект, интериор"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "строителна проектантка"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "строителен проектант"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male"
+              ],
+              "label": "архитект"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "интериорна архитектка"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "главна архитектка"
+            }
+          ],
+          "el": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "αρχιτέκτονας"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "αρχιτέκτων μηχανικός"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "αρχιτεκτόνισσα"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "αρχιτέκτων"
+            }
+          ],
+          "hr": [
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "projektantica arhitekture"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "projektant arhitekture"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "arhitekt"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "arhitektica"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "inženjer arhitekture"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "inženjerka arhitekture"
+            }
+          ],
+          "de": [
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "Architektin"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "Architekt"
+            }
+          ],
+          "ro": [
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "arhitectă de interior"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "arhitectă clădiri"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "arhitect clădiri"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "arhitect"
+            },
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "arhitect de interior"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "arhitectă"
+            }
+          ],
+          "mt": [
+            {
+              "roles": [
+                "male"
+              ],
+              "label": "disinjatur tal-bini"
+            },
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "arkitett tal-interjuri"
+            },
+            {
+              "roles": [
+                "female"
+              ],
+              "label": "disinjatriċi tal-bini"
+            }
+          ],
+          "cs": [
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "architekt"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "architektka"
+            }
+          ],
+          "es": [
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "arquitecta"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "arquitecto"
+            }
+          ],
+          "pl": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "architekt wnętrz"
+            }
+          ],
+          "lv": [
+            {
+              "roles": [
+                "neutral"
+              ],
+              "label": "arhitekta palīgs"
+            },
+            {
+              "roles": [
+                "female",
+                "standard female"
+              ],
+              "label": "arhitekte"
+            },
+            {
+              "roles": [
+                "male",
+                "standard male"
+              ],
+              "label": "arhitekts"
+            }
+          ],
+          "hu": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "építészmérnök"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "belsőépítész"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "mélyépítő mérnök"
+            },
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "építőmérnök"
+            }
+          ],
+          "da": [
+            {
+              "roles": [
+                "neutral",
+                "male",
+                "female"
+              ],
+              "label": "bygningstegner"
+            }
+          ]
+        },
+        "description": {
+          "de": {
+            "literal": "Architekten/Architektinnen untersuchen, entwerfen und beaufsichtigen den Bau und die Entwicklung von Gebäuden, städtischen Räumen, Infrastrukturprojekten und sozialen Räumen. Bei ihren Entwürfen berücksichtigen sie die Umgebung und die lokal geltenden Rechtsvorschriften sowie verschiedene Faktoren, z. B. Funktionalität, Ästhetik, Kosten, öffentliche Gesundheit und Sicherheit. Sie kennen soziale Kontexte und Umweltfaktoren, zu denen auch die Beziehungen zwischen Menschen und Gebäuden und zwischen Gebäuden und der Umwelt gehören. Sie beteiligen sich an multidisziplinären Projekten, die auf die Entwicklung des sozialen Gefüges eines geografischen Gebiets und die Förderung von Projekten der sozialen Stadtentwicklung ausgerichtet sind. ",
+            "mimetype": "plain/text"
+          },
+          "no": {
+            "literal": "Arkitekter undersøker, prosjekterer og har tilsyn med byggingen og utviklingen av bygninger, byområder, infrastrukturprosjekter og sosiale rom. De tegner i samsvar med omgivelsene og gjeldende forskrifter i særlige geografiske områder og tar hensyn til faktorer som funksjon, estetikk, kostnad, folkehelse og sikkerhet. De er oppmerksom på sosiale kontekster og miljøfaktorer, herunder relasjonene mellom mennesker og bygninger, og mellom bygninger og miljøet. De deltar i tverrfaglige prosjekter for å utvikle den sosiale strukturen i et geografisk område og fremme sosiale byutviklingsprosjekter. ",
+            "mimetype": "plain/text"
+          },
+          "en-us": {
+            "literal": "Architects investigate, design, and oversee the construction and development of buildings, urban spaces, infrastructure projects, and social spaces. They design in accordance with the surroundings and regulations applicable in specific geographic areas, taking into account factors that include function, esthetics , costs, and public health and safety. They are aware of social contexts and environmental factors, which include the relationships between people and buildings, and buildings and the environment. They engage in multidisciplinary projects aimed at developing the social fabric of a geographic area and advancing in social urbanizm projects. ",
+            "mimetype": "plain/text"
+          },
+          "fi": {
+            "literal": "Arkkitehdit tutkivat, suunnittelevat ja valvovat rakennusten, kaupunkitilojen, infrastruktuurihankkeiden ja sosiaalisten tilojen rakentamista ja kehittämistä. He tekevät suunnittelutyötään ympäristön ja tietyillä maantieteellisillä alueilla sovellettavien säädösten mukaisesti ja ottavat huomioon toiminnan, esteettisyyden, kustannukset sekä kansanterveyden ja turvallisuuden. He tuntevat sosiaaliset olosuhteet ja ympäristötekijät, joihin kuuluvat ihmisten ja rakennusten sekä rakennusten ja ympäristön väliset suhteet. He osallistuvat monialaisiin hankkeisiin, joiden tavoitteena on kehittää maantieteellisen alueen yhteiskuntarakennetta ja edistää yhteiskuntarakentamisen hankkeita. ",
+            "mimetype": "plain/text"
+          },
+          "pt": {
+            "literal": "Os arquitetos investigam, concebem e supervisionam a construção e o desenvolvimento de edifícios, espaços urbanos, projetos de infraestruturas e espaços sociais. Realizam o seu trabalho de conceção de acordo com o contexto circundante e as regras aplicáveis em áreas geográficas específicas, tendo em conta fatores como as funções, a estética, os custos e a saúde e segurança públicas. Têm conhecimento dos contextos sociais e dos fatores ambientais, nomeadamente as relações entre as pessoas e os edifícios e entre os edifícios e o ambiente. Participam em projetos pluridisciplinares destinados a desenvolver o tecido social de uma área geográfica e a promover projetos no domínio do urbanismo social. ",
+            "mimetype": "plain/text"
+          },
+          "bg": {
+            "literal": "Архитектите проучват, проектират и надзирават строенето и благоустрояването на сгради, градски пространства, инфраструктурни проекти и социални пространства. Те създават проекти в съответствие със средата и разпоредбите, приложими в специфичните географски райони, като вземат предвид факторите, които включват функцията, естетиката, разходите и общественото здраве и безопасност. Разбират социалния контекст и факторите на околната среда, които включват отношенията между хората и сградите, както и сградите и околната среда. Поемат мултидисциплинарни проекти, насочени към развитието на социалната структура на даден географски район и постигането на напредък в проекти по социално градоустройство. ",
+            "mimetype": "plain/text"
+          },
+          "lt": {
+            "literal": "Architektai tyrinėja, projektuoja ir prižiūri pastatų, miesto erdvių, infrastruktūros projektų ir socialinių erdvių statybą ir plėtrą. Jie projektuoja paisydami konkrečių geografinių vietovių aplinkos ir laikydamiesi jose taikomų teisės aktų, taip pat atsižvelgdami į tokius veiksnius kaip funkcija, estetika, sąnaudos ir visuomenės sveikata bei sauga. Jie supranta socialinį kontekstą ir aplinkos veiksnius, kaip antai žmonių ir pastatų bei pastatų ir aplinkos ryšį. Jie vykdo daug sričių apimančius projektus, kuriais siekiama vystyti socialinę struktūrą geografinėje vietovėje ir tobulinti socialinio miestų planavimo projektus. ",
+            "mimetype": "plain/text"
+          },
+          "hr": {
+            "literal": "Arhitekti istražuju, projektiraju i nadziru izgradnju i razvoj zgrada, urbanih prostora, infrastrukturnih projekata i društvenih prostora. Projektiraju u skladu s okolinom i propisima koji se primjenjuju u posebnim zemljopisnim područjima, uzimajući u obzir čimbenike koji obuhvaćaju funkciju, estetiku, troškove te javno zdravlje i sigurnost. Svjesni su društvenih konteksta i okolišnih čimbenika, koji obuhvaćaju odnose između ljudi i zgrada te zgrada i okoliša. Sudjeluju u multidisciplinarnim projektima čiji je cilj razvoj društvene strukture zemljopisnog područja i napredovanje u projektima socijalnog urbanizma. ",
+            "mimetype": "plain/text"
+          },
+          "lv": {
+            "literal": "Arhitekti pēta, projektē un pārrauga ēku, pilsētu teritoriju, infrastruktūras projektu un sociālo telpu būvniecību un attīstīšanu. Viņi izstrādā maketus, ņemot vērā apkārtējo vidi un noteikumus, ko piemēro konkrētos ģeogrāfiskos apgabalos, kā arī ņemot vērā tādus faktorus kā funkcionalitāte, estētika, izmaksas un sabiedrības veselība un drošība. Viņi ir informēti par sociālajiem apstākļiem un vides faktoriem, kas ietver saikni starp cilvēkiem un ēkām, kā arī ēkām un vidi. Viņi piedalās daudznozaru projektos ar mērķi attīstīt ģeogrāfisko teritoriju sociālo struktūru un veicināt urbānās sociālās kustības projektus. ",
+            "mimetype": "plain/text"
+          },
+          "fr": {
+            "literal": "Les architectes étudient, conçoivent et supervisent la construction et le développement des bâtiments, des espaces urbains, des projets d’infrastructure et des espaces sociaux. Ils/elles les conçoivent conformément aux environnements et à la réglementation applicable dans certaines zones géographiques, en tenant compte de facteurs tels que la fonction, l’esthétique, les coûts, ainsi que la santé et la sécurité publiques. Ils/elles connaissent les contextes sociaux et les facteurs environnementaux, y compris les relations entre les personnes et les bâtiments, ainsi qu’entre les bâtiments et l’environnement. Ils/elles participent à des projets pluridisciplinaires visant à développer le tissu social d’une zone géographique et à faire progresser les projets d’urbanisme social. ",
+            "mimetype": "plain/text"
+          },
+          "hu": {
+            "literal": "Az építészek feladata az épületek, a városi területek, az infrastrukturális projektek és a szociális terek építésének és fejlesztésének vizsgálata, megtervezése és felügyelete. A tervezést a környezettel és a konkrét földrajzi területeken alkalmazandó rendeletekkel összhangban végzik, figyelembe véve a funkciót, az esztétikát, a költségeket, a közegészségügyet és a biztonságot. Ismerik a társadalmi összefüggéseket és a környezeti tényezőket, köztük az emberek és épületek, valamint az épületek és a környezet közötti kapcsolatokat. Multidiszciplináris projekteket valósítanak meg, amelyek célja egy földrajzi terület társadalmi szerkezetének alakítása és a szociális városfejlesztési projektek előmozdítása. ",
+            "mimetype": "plain/text"
+          },
+          "sk": {
+            "literal": "Architekti skúmajú, navrhujú a kontrolujú výstavbu a rozvoj budov, mestských priestorov, projektov infraštruktúry a sociálnych priestorov. Vypracúvajú návrhy v súlade s okolitými podmienkami a predpismi platnými v konkrétnych geografických oblastiach, pričom zohľadňujú faktory, ktoré zahŕňajú funkciu, estetiku, náklady, verejné zdravie a bezpečnosť. Uvedomujú si sociálny kontext a environmentálne faktory, medzi ktoré patria vzťahy medzi ľuďmi a budovami a vzťahy medzi budovami a životným prostredím. Zapájajú sa do multidisciplinárnych projektov zameraných na rozvoj sociálnej štruktúry danej geografickej oblasti a napredovanie v projektoch sociálnej urbanistiky. ",
+            "mimetype": "plain/text"
+          },
+          "sl": {
+            "literal": "Arhitekti/arhitektke raziskujejo, načrtujejo in nadzorujejo gradnjo in razvoj zgradb, mestnih prostorov, infrastrukturnih projektov in skupnih prostorov. Načrtujejo v skladu z okoljem in predpisi, ki se uporabljajo na določenih geografskih območjih, ob upoštevanju dejavnikov, ki vključujejo funkcijo, estetiko, stroške ter javno zdravje in varnost. Poznajo družbene okvire in okoljske dejavnike, ki vključujejo odnose med ljudmi in stavbami ter stavbe in okolje. Sodelujejo v večdisciplinarnih projektih, katerih cilj je razviti družbeno strukturo geografskega območja in pospešiti projekte družbenega urbanizma. ",
+            "mimetype": "plain/text"
+          },
+          "ga": {
+            "literal": "Déanann ailtirí imscrúdú, dearadh agus maoirsiú ar dhéanamh agus forbairt foirgneamh, spásanna uirbeacha, tionscadal bonneagair, agus spásanna sóisialta. Ceapadh iad i gcomhréir leis an timpeallacht agus leis na rialacháin is infheidhme i limistéir gheografacha shonracha, agus na fachtóirí ar a bhfuil feidhm, aeistéitic, costais, agus sláinte agus sábháilteacht phoiblí san áireamh iontu á gcur san áireamh. Is eol dóibh na comhthéacsanna sóisialta agus na tosca comhshaoil, lena n-áirítear an caidreamh idir daoine agus foirgnimh, agus foirgnimh agus an comhshaol. Glacann siad le tionscadail ildisciplíneacha a bhfuil sé mar aidhm leo creatlach shóisialta limistéir gheografaigh a fhorbairt agus tionscadail de chuid an daonlathais shóisialta a chur chun cinn. ",
+            "mimetype": "plain/text"
+          },
+          "sv": {
+            "literal": "Arkitekter undersöker, projekterar och övervakar uppförande och utveckling av byggnader, stadsområden, infrastrukturprojekt och sociala områden. De projekterar i enlighet med de omgivningar och bestämmelser som är aktuella i vissa geografiska områden, med hänsyn till faktorer såsom funktion, estetik, kostnader samt folkhälsa och säkerhet. De är medvetna om sociala förhållanden och miljöfaktorer, bl.a. förhållandet mellan människor och byggnader, byggnader och miljö. De deltar i sektorsövergripande projekt som syftar till att utveckla den sociala strukturen i ett geografiskt område och främja sociala urbaniseringsprojekt. ",
+            "mimetype": "plain/text"
+          },
+          "el": {
+            "literal": "Οι αρχιτέκτονες ερευνούν, σχεδιάζουν και επιβλέπουν την κατασκευή και την ανάπτυξη κτιρίων, αστικών χώρων, έργων υποδομής και κοινωνικών χώρων. Σχεδιάζουν σύμφωνα με το περιβάλλον και τους κανονισμούς που ισχύουν σε συγκεκριμένες γεωγραφικές περιοχές, λαμβάνοντας υπόψη παράγοντες όπως η λειτουργία, η αισθητική, το κόστος και η δημόσια υγεία και ασφάλεια. Έχουν επίγνωση του κοινωνικού πλαισίου και των περιβαλλοντικών παραγόντων, που περιλαμβάνουν τις σχέσεις μεταξύ ανθρώπων και κτιρίων, καθώς και μεταξύ κτιρίων και περιβάλλοντος. Συμμετέχουν σε πολυτομεακά σχέδια που αποσκοπούν στην ανάπτυξη του κοινωνικού ιστού μιας γεωγραφικής περιοχής και στην προώθηση των σχεδίων κοινωνικής πολεοδομίας. ",
+            "mimetype": "plain/text"
+          },
+          "mt": {
+            "literal": "L-arkitetti jinvestigaw, ifasslu, u jissorveljaw il-kostruzzjoni u l-iżvilupp ta’ bini, spazji urbani, proġetti ta’ infrastruttura, u spazji soċjali. Huma jfasslu skont l-inħawi u r-regolamenti applikabbli f’żoni ġeografiċi speċifiċi, filwaqt li jqisu fatturi li jinkludu l-funzjoni, l-estetika, l-ispejjeż, u s-saħħa u s-sikurezza pubblika. Huma konxji minn kuntesti soċjali u fatturi ambjentali, li jinkludu r-relazzjonijiet bejn in-nies u l-bini, u l-bini u l-ambjent. Huma jimpenjaw ruħhom fi proġetti multidixxiplinari li għandhom l-għan li jiżviluppaw in-nisġa soċjali ta’ żona ġeografika u li javvanzaw fi proġetti soċjali tal-urbaniżmu. ",
+            "mimetype": "plain/text"
+          },
+          "en": {
+            "literal": "Architects investigate, design, and oversee the construction and development of buildings, urban spaces, infrastructure projects, and social spaces. They design in accordance with the surroundings and regulations applicable in specific geographic areas, taking into account factors that include function, aesthetics, costs, and public health and safety. They are aware of social contexts and environmental factors, which include the relationships between people and buildings, and buildings and the environment. They engage in multidisciplinary projects aimed at developing the social fabric of a geographic area and advancing in social urbanism projects. ",
+            "mimetype": "plain/text"
+          },
+          "is": {
+            "literal": "Arkitektar rannsaka, hanna og hafa umsjón með smíði og þróun bygginga, þéttbýlissvæða, verkefna á sviði innviða og félagslegra rýma. Þeir hanna í samræmi við það umhverfi og reglur sem gilda á tilteknum landsvæðum að teknu tilliti til þátta á borð við starfsemi, fagurfræði, kostnað og lýðheilsu og öryggi. Þeir eru meðvitaðir um félagslega þætti og umhverfisþætti sem fela í sér tengsl milli fólks og bygginga og bygginga og umhverfis. Þeir taka þátt í þverfaglegum verkefnum sem miða að því að þróa félagslega skipan landfræðilegs svæðis og framfara í félagslegum þéttbýlisverkefnum. ",
+            "mimetype": "plain/text"
+          },
+          "it": {
+            "literal": "Gli architetti studiano, progettano e supervisionano la costruzione e lo sviluppo di edifici, spazi urbani, progetti infrastrutturali e spazi sociali. Elaborano i progetti in base all’ambiente circostante e alle normative applicabili in specifiche aree geografiche, tenendo conto di fattori che includono la funzione, l’estetica, i costi e la salute e la sicurezza pubblica. Conoscono i contesti sociali e i fattori ambientali, comprese le relazioni tra le persone e gli edifici e tra gli edifici e l’ambiente. Si impegnano in progetti multidisciplinari volti a sviluppare il tessuto sociale di un’area geografica e a promuovere progetti di urbanistica sociale. ",
+            "mimetype": "plain/text"
+          },
+          "es": {
+            "literal": "Los arquitectos investigan, diseñan y supervisan la construcción y el desarrollo de edificios, espacios urbanos, proyectos de infraestructuras y espacios sociales. Elaboran sus planos de conformidad con el entorno y las normativas aplicables en zonas geográficas específicas, teniendo en cuenta factores que incluyen la función, la estética y los costes, así como la salud y la seguridad públicas. Conocen los contextos sociales y los factores medioambientales, entre los que figuran la relación de las personas con los edificios, así como la de los edificios con el medio ambiente. Llevan a cabo proyectos multidisciplinares destinados a desarrollar el tejido social de una zona geográfica y a avanzar en proyectos urbanísticos sociales. ",
+            "mimetype": "plain/text"
+          },
+          "et": {
+            "literal": "Arhitektid uurivad, kavandavad ja juhendavad hoonete, linnaruumide, taristuprojektide ja ühiskondlike ruumide ehitamist ja arendamist. Nad projekteerivad vastavalt ümbrusele ja konkreetses geograafilises piirkonnas kehtivatele normidele, võttes arvesse funktsiooni, esteetikat, kulusid ning üldsuse tervist ja ohutust. Nad on teadlikud sotsiaalsest kontekstist ja keskkonnateguritest, mis hõlmavad inimeste ja hoonete ning hoonete ja keskkonna vahelisi suhteid. Nad osalevad multidistsiplinaarsetes projektides, mille eesmärk on arendada geograafilise piirkonna sotsiaalset struktuuri ja edendada sotsiaalse urbanismi projekte. ",
+            "mimetype": "plain/text"
+          },
+          "cs": {
+            "literal": "Architekti zkoumají, navrhují a dohlížejí na výstavbu a rozvoj budov, městských prostor, infrastrukturních projektů a sociálních prostor. Vytvářejí návrhy v souladu s okolím a s předpisy platnými v dané zeměpisné oblasti a zohledňují faktory, které zahrnují funkčnost, estetiku, náklady, veřejné zdraví a bezpečnost. Jsou si vědomi společenského kontextu a environmentálních faktorů, mezi něž patří vztahy mezi lidmi a budovami a budovami a životním prostředím. Zabývají se multidisciplinárními projekty zaměřenými na rozvoj sociální struktury zeměpisné oblasti a prosazování projektů v oblasti sociálního urbanismu. ",
+            "mimetype": "plain/text"
+          },
+          "ar": {
+            "literal": "يقوم المهندسون المعماريون بدراسة وتصميم والإشراف على إنشاء وتطوير المباني والمساحات الحضرية ومشروعات البنية التحتية والمساحات الاجتماعية. وهم يُصممون وفقًا لما يحيط بهم من بيئات ولوائح مُطبّقة في مناطق جغرافية معينة، مع الأخذ بعين الاعتبار العوامل التي تشمل الوظيفة والجماليات والتكاليف والصحة والسلامة العامة. فهم على دراية بالسياقات الاجتماعية والعوامل البيئية التي تشمل العلاقات بين الأشخاص والمباني والمباني والبيئة. وهم يشاركون في مشروعات متعددة التخصصات تهدف إلى تطوير النسيج الاجتماعي لمنطقة جغرافية والتقدم في مشاريع حضرية اجتماعية. ",
+            "mimetype": "plain/text"
+          },
+          "pl": {
+            "literal": "Architekci badają, projektują i monitorują budowę i rozwój budynków, przestrzeni miejskich, projektów infrastrukturalnych i przestrzeni społecznej. Projektują zgodnie z otoczeniem i przepisami mającymi zastosowanie w określonych obszarach geograficznych, z uwzględnieniem czynników, które obejmują funkcję, estetykę, koszty oraz zdrowie i bezpieczeństwo publiczne. Są świadomi uwarunkowań społecznych i środowiskowych, w tym stosunków między ludźmi i budynkami oraz budynkami i środowiskiem. Angażują się w multidyscyplinarne projekty mające na celu rozwój struktury społecznej danego obszaru geograficznego i realizację projektów urbanizacyjnych. ",
+            "mimetype": "plain/text"
+          },
+          "ro": {
+            "literal": "Arhitecții analizează, proiectează și supraveghează construcția și dezvoltarea de clădiri, spații urbane, proiecte de infrastructură și spații sociale. Proiectează în conformitate cu împrejurimile și cu reglementările aplicabile în anumite zone geografice, ținând seama de factori precum funcția, estetica, costurile, sănătatea și siguranța publică. Cunosc contextele sociale și factorii de mediu, printre care se numără relațiile dintre oameni și clădiri, precum și dintre clădiri și mediu. Se ocupă de proiecte multidisciplinare care vizează dezvoltarea structurii sociale a unei zone geografice și realizarea de progrese în proiecte de urbanism social. ",
+            "mimetype": "plain/text"
+          },
+          "da": {
+            "literal": "Arkitekter forsker i, planlægger og fører tilsyn med opførelsen og udviklingen af bygninger, byrum, infrastrukturprojekter og fællesarealer. Deres arbejde tager afsæt i omgivelserne og de vedtægter, der gælder i specifikke geografiske områder, og inddrager faktorer såsom funktion, æstetik, omkostninger, folkesundhed og offentlig sikkerhed. De er opmærksomme på sociale sammenhænge og miljømæssige faktorer, som omfatter forholdet mellem mennesker og bygninger og bygninger og miljøet. De deltager i tværfaglige projekter, der har til formål at udvikle den sociale sammenhængskraft i et geografisk område og fremme sociale byplanlægningsprojekter. ",
+            "mimetype": "plain/text"
+          },
+          "nl": {
+            "literal": "Architecten onderzoeken, ontwerpen en zien toe op de bouw en ontwikkeling van gebouwen, stedelijke ruimten, infrastructuurprojecten en sociale ruimten. Zij ontwerpen in afstemming op de omgeving en de regelgeving die van toepassing is in specifieke geografische gebieden, rekening houdend met factoren zoals functie, esthetiek, kosten en volksgezondheid en veiligheid. Zij zijn zich bewust van de sociale context en milieufactoren, waaronder de relaties tussen mensen en gebouwen, en gebouwen en het milieu. Zij voeren multidisciplinaire projecten uit die gericht zijn op de ontwikkeling van de sociale structuur van een geografisch gebied en de bevordering van sociale urbanisatieprojecten. ",
+            "mimetype": "plain/text"
+          }
+        },
+        "status": "released",
+        "code": "2161.1",
+        "codes": [
+          {
+            "datatype": "",
+            "value": "2161.1"
+          }
+        ],
+        "_links": {
+          "self": {
+            "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/8c3f536e-ba66-4321-ba40-363dc39f129b&language=en",
+            "uri": "http://data.europa.eu/esco/occupation/8c3f536e-ba66-4321-ba40-363dc39f129b",
+            "title": "architect"
+          },
+          "isTopConceptInScheme": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/taxonomy?uri=http://data.europa.eu/esco/concept-scheme/member-occupations&language=en",
+              "uri": "http://data.europa.eu/esco/concept-scheme/member-occupations",
+              "title": "ESCO member occupations"
+            }
+          ],
+          "isInScheme": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/taxonomy?uri=http://data.europa.eu/esco/concept-scheme/member-occupations&language=en",
+              "uri": "http://data.europa.eu/esco/concept-scheme/member-occupations",
+              "title": "ESCO member occupations"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/taxonomy?uri=http://data.europa.eu/esco/concept-scheme/occupations&language=en",
+              "uri": "http://data.europa.eu/esco/concept-scheme/occupations",
+              "title": "ESCO Occupations"
+            }
+          ],
+          "regulatedProfessionNote": {
+            "href": "https://ec.europa.eu/esco/api/resource/concept?uri=http://data.europa.eu/esco/regulated-professions/regulated&language=en",
+            "uri": "http://data.europa.eu/esco/regulated-professions/regulated",
+            "title": "This occupation is covered by the Directive 2005/36/EC (and its amendments) on the recognition of professional qualifications. Further information on free movement of professionals. To see if and how this occupation is regulated in EU Member States, EEA countries or Switzerland please consult the Regulated Professions Database of the Commission. Regulated Professions Database: http://ec.europa.eu/growth/single-market/services/free-movement-professionals/qualifications-recognition_en"
+          },
+          "broaderIscoGroup": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/concept?uri=http://data.europa.eu/esco/isco/C2161&language=en",
+              "uri": "http://data.europa.eu/esco/isco/C2161",
+              "title": "Building architects",
+              "code": "2161"
+            }
+          ],
+          "narrowerOccupation": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/efa81635-9125-4276-8902-9deb12170ea7&language=en",
+              "uri": "http://data.europa.eu/esco/occupation/efa81635-9125-4276-8902-9deb12170ea7",
+              "title": "interior architect"
+            }
+          ],
+          "hasEssentialSkill": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/4ccf7d02-764c-4129-a1df-fa1dd2e12647&language=en",
+              "uri": "http://data.europa.eu/esco/skill/4ccf7d02-764c-4129-a1df-fa1dd2e12647",
+              "title": "meet building regulations",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/bd2102ea-c8d9-40f6-8327-211450120e96&language=en",
+              "uri": "http://data.europa.eu/esco/skill/bd2102ea-c8d9-40f6-8327-211450120e96",
+              "title": "integrate building requirements of clients in the architectural design",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/54660948-b811-49a9-874c-bf2be5f280a2&language=en",
+              "uri": "http://data.europa.eu/esco/skill/54660948-b811-49a9-874c-bf2be5f280a2",
+              "title": "satisfy technical requirements",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/bc5deb5a-5b54-4241-b52e-68389d9a1e92&language=en",
+              "uri": "http://data.europa.eu/esco/skill/bc5deb5a-5b54-4241-b52e-68389d9a1e92",
+              "title": "create architectural sketches",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/c24f8b78-95c2-4dd0-8314-0cddaeba0399&language=en",
+              "uri": "http://data.europa.eu/esco/skill/c24f8b78-95c2-4dd0-8314-0cddaeba0399",
+              "title": "write an architectural brief",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/68698869-c13c-4563-adc7-118b7644f45d&language=en",
+              "uri": "http://data.europa.eu/esco/skill/68698869-c13c-4563-adc7-118b7644f45d",
+              "title": "identify customer's needs",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/88680a21-57f9-46b6-8268-7d8e42aef849&language=en",
+              "uri": "http://data.europa.eu/esco/skill/88680a21-57f9-46b6-8268-7d8e42aef849",
+              "title": "architecture regulations",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/16d61c6a-30e8-49e2-abbb-d20879eb8afd&language=en",
+              "uri": "http://data.europa.eu/esco/skill/16d61c6a-30e8-49e2-abbb-d20879eb8afd",
+              "title": "design spatial layout of outdoor areas",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/9f5e899e-a53f-4b7a-a137-aade7fb18b86&language=en",
+              "uri": "http://data.europa.eu/esco/skill/9f5e899e-a53f-4b7a-a137-aade7fb18b86",
+              "title": "architectural theory",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/dae7b6eb-dea0-4298-9554-d951656e9389&language=en",
+              "uri": "http://data.europa.eu/esco/skill/dae7b6eb-dea0-4298-9554-d951656e9389",
+              "title": "design open spaces",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/be48353d-25c7-4f86-bea9-7b9e248fbc6e&language=en",
+              "uri": "http://data.europa.eu/esco/skill/be48353d-25c7-4f86-bea9-7b9e248fbc6e",
+              "title": "interpret technical requirements",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/bc54eee1-a858-4f80-afdc-0442a617ef50&language=en",
+              "uri": "http://data.europa.eu/esco/skill/bc54eee1-a858-4f80-afdc-0442a617ef50",
+              "title": "conduct field work",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/ee239d14-bfc8-4939-91ff-824b5814ff67&language=en",
+              "uri": "http://data.europa.eu/esco/skill/ee239d14-bfc8-4939-91ff-824b5814ff67",
+              "title": "integrate engineering principles in architectural design",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/c5afeb33-4291-44c9-a89a-373185d0bfef&language=en",
+              "uri": "http://data.europa.eu/esco/skill/c5afeb33-4291-44c9-a89a-373185d0bfef",
+              "title": "relationship between buildings, people and the environment",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/bf59255e-782a-4e83-a93c-6055cfdd8e7f&language=en",
+              "uri": "http://data.europa.eu/esco/skill/bf59255e-782a-4e83-a93c-6055cfdd8e7f",
+              "title": "draw blueprints",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/8981d38b-fbc1-4ebe-9300-2357fb71913a&language=en",
+              "uri": "http://data.europa.eu/esco/skill/8981d38b-fbc1-4ebe-9300-2357fb71913a",
+              "title": "integrate measures in architectural designs",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/6e16f998-7648-4ed0-8232-1b03722d1a53&language=en",
+              "uri": "http://data.europa.eu/esco/skill/6e16f998-7648-4ed0-8232-1b03722d1a53",
+              "title": "analyse problems for opportunities",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/3b64ab47-a874-403a-b781-7b23c2fc3c6c&language=en",
+              "uri": "http://data.europa.eu/esco/skill/3b64ab47-a874-403a-b781-7b23c2fc3c6c",
+              "title": "advise on building matters",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/a4c4c0b7-3dc4-4a6b-b1c8-6502cde56a14&language=en",
+              "uri": "http://data.europa.eu/esco/skill/a4c4c0b7-3dc4-4a6b-b1c8-6502cde56a14",
+              "title": "consider building constraints in architectural designs",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/3a0d4d83-6392-4a81-87f1-5b57b08110b5&language=en",
+              "uri": "http://data.europa.eu/esco/skill/3a0d4d83-6392-4a81-87f1-5b57b08110b5",
+              "title": "satisfy aesthetic requirements",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/b10c9a92-d6ff-40bc-ac64-4705949a2ac7&language=en",
+              "uri": "http://data.europa.eu/esco/skill/b10c9a92-d6ff-40bc-ac64-4705949a2ac7",
+              "title": "perform field research",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/76654176-5cc8-4cb3-b307-4ef1b6c2543c&language=en",
+              "uri": "http://data.europa.eu/esco/skill/76654176-5cc8-4cb3-b307-4ef1b6c2543c",
+              "title": "zoning codes",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/b22e46d7-1c5f-4837-943f-7f75531acc26&language=en",
+              "uri": "http://data.europa.eu/esco/skill/b22e46d7-1c5f-4837-943f-7f75531acc26",
+              "title": "identify necessary human resources",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/921f52c7-d977-4e84-8b62-adf64fed999f&language=en",
+              "uri": "http://data.europa.eu/esco/skill/921f52c7-d977-4e84-8b62-adf64fed999f",
+              "title": "develop architectural plans",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/48b68726-0fd6-4e03-a5eb-82236516ee7a&language=en",
+              "uri": "http://data.europa.eu/esco/skill/48b68726-0fd6-4e03-a5eb-82236516ee7a",
+              "title": "provide cost benefit analysis reports",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/615cfc39-797f-4229-8e92-159fcf8f3030&language=en",
+              "uri": "http://data.europa.eu/esco/skill/615cfc39-797f-4229-8e92-159fcf8f3030",
+              "title": "building codes",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/87de6e49-ca1c-42a4-8751-5ff0b991966b&language=en",
+              "uri": "http://data.europa.eu/esco/skill/87de6e49-ca1c-42a4-8751-5ff0b991966b",
+              "title": "negotiate with stakeholders",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/7f18039d-dfae-471b-9daa-507f6b2d2842&language=en",
+              "uri": "http://data.europa.eu/esco/skill/7f18039d-dfae-471b-9daa-507f6b2d2842",
+              "title": "urban planning",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/d74df140-eb69-43e2-bac9-1cafc824d702&language=en",
+              "uri": "http://data.europa.eu/esco/skill/d74df140-eb69-43e2-bac9-1cafc824d702",
+              "title": "execute feasibility study",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/b34e2ba1-9080-48c9-9b42-ee9192a4d3f1&language=en",
+              "uri": "http://data.europa.eu/esco/skill/b34e2ba1-9080-48c9-9b42-ee9192a4d3f1",
+              "title": "use CAD software",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/80c042de-bc1a-4d78-b266-35bc80ba3093&language=en",
+              "uri": "http://data.europa.eu/esco/skill/80c042de-bc1a-4d78-b266-35bc80ba3093",
+              "title": "architectural design",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/7c3cde53-9ff7-4e82-8396-13fdfadd3432&language=en",
+              "uri": "http://data.europa.eu/esco/skill/7c3cde53-9ff7-4e82-8396-13fdfadd3432",
+              "title": "design buildings",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            }
+          ],
+          "hasOptionalSkill": [
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/6181f475-110c-497c-a46d-ed2e14e7bc90&language=en",
+              "uri": "http://data.europa.eu/esco/skill/6181f475-110c-497c-a46d-ed2e14e7bc90",
+              "title": "ensure compliance with construction project deadline",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/7d092d81-d1e2-4c34-b3cb-c1c9f2e68b7d&language=en",
+              "uri": "http://data.europa.eu/esco/skill/7d092d81-d1e2-4c34-b3cb-c1c9f2e68b7d",
+              "title": "finish project within budget",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/1b73b2a7-aefc-49ef-8b30-b90ca7429984&language=en",
+              "uri": "http://data.europa.eu/esco/skill/1b73b2a7-aefc-49ef-8b30-b90ca7429984",
+              "title": "advise customers on building materials",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/2dfa5bd5-c87c-461c-bce9-69b2c58732bd&language=en",
+              "uri": "http://data.europa.eu/esco/skill/2dfa5bd5-c87c-461c-bce9-69b2c58732bd",
+              "title": "cartography",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/83fc0b2b-6cd2-46af-b1ff-d3fc83604c26&language=en",
+              "uri": "http://data.europa.eu/esco/skill/83fc0b2b-6cd2-46af-b1ff-d3fc83604c26",
+              "title": "energy efficiency",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388&language=en",
+              "uri": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388",
+              "title": "project management",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/ac51e567-2261-48c7-b0cb-97c07fc60b6c&language=en",
+              "uri": "http://data.europa.eu/esco/skill/ac51e567-2261-48c7-b0cb-97c07fc60b6c",
+              "title": "develop a specific interior design",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/34406889-f522-47a7-b60d-8545b36d73bb&language=en",
+              "uri": "http://data.europa.eu/esco/skill/34406889-f522-47a7-b60d-8545b36d73bb",
+              "title": "strive for harmonious architectural constructions",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/17996b4f-1302-4bd7-a4c7-912b74feccf0&language=en",
+              "uri": "http://data.europa.eu/esco/skill/17996b4f-1302-4bd7-a4c7-912b74feccf0",
+              "title": "fine arts",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/0afb2715-a6ee-4ad9-ac8a-fb904dd99b61&language=en",
+              "uri": "http://data.europa.eu/esco/skill/0afb2715-a6ee-4ad9-ac8a-fb904dd99b61",
+              "title": "participate in governmental tenders",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/790a335b-2005-4b8a-b6fe-47ff7701ebb7&language=en",
+              "uri": "http://data.europa.eu/esco/skill/790a335b-2005-4b8a-b6fe-47ff7701ebb7",
+              "title": "topography",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/20f57a7f-b90e-4403-8c77-5ddd89b5835b&language=en",
+              "uri": "http://data.europa.eu/esco/skill/20f57a7f-b90e-4403-8c77-5ddd89b5835b",
+              "title": "prepare lesson content",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/3dd3dfa7-51c0-40ef-af46-e2df300489f6&language=en",
+              "uri": "http://data.europa.eu/esco/skill/3dd3dfa7-51c0-40ef-af46-e2df300489f6",
+              "title": "monitor parameters' compliance in construction projects",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/692ace70-7f97-4214-92bd-88f7637d8a44&language=en",
+              "uri": "http://data.europa.eu/esco/skill/692ace70-7f97-4214-92bd-88f7637d8a44",
+              "title": "physics",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/bf5d77ad-e18c-48d8-83f0-bc79c011c74a&language=en",
+              "uri": "http://data.europa.eu/esco/skill/bf5d77ad-e18c-48d8-83f0-bc79c011c74a",
+              "title": "develop professional network",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/2839f191-cd94-49a9-ac16-46018066b8b2&language=en",
+              "uri": "http://data.europa.eu/esco/skill/2839f191-cd94-49a9-ac16-46018066b8b2",
+              "title": "liaise with local authorities",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/77a9c736-154e-4a19-8476-4246ed25fd54&language=en",
+              "uri": "http://data.europa.eu/esco/skill/77a9c736-154e-4a19-8476-4246ed25fd54",
+              "title": "historic architecture",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/c69587b4-05d3-45bb-b79b-9b85e6603fc2&language=en",
+              "uri": "http://data.europa.eu/esco/skill/c69587b4-05d3-45bb-b79b-9b85e6603fc2",
+              "title": "provide technical expertise",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/4c598891-db23-4b7c-9b39-233ba8eaf848&language=en",
+              "uri": "http://data.europa.eu/esco/skill/4c598891-db23-4b7c-9b39-233ba8eaf848",
+              "title": "landscape architecture",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/788df1e1-2991-455a-862e-062897f2a14e&language=en",
+              "uri": "http://data.europa.eu/esco/skill/788df1e1-2991-455a-862e-062897f2a14e",
+              "title": "make architectural mock-ups",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/4e09e2d2-e317-47d2-bf5e-1d6c66be3efc&language=en",
+              "uri": "http://data.europa.eu/esco/skill/4e09e2d2-e317-47d2-bf5e-1d6c66be3efc",
+              "title": "energy performance of buildings",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/e26e07ca-4a35-42e3-940d-e5868fd38fba&language=en",
+              "uri": "http://data.europa.eu/esco/skill/e26e07ca-4a35-42e3-940d-e5868fd38fba",
+              "title": "building materials industry",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/204713d1-a658-435b-b495-765866715755&language=en",
+              "uri": "http://data.europa.eu/esco/skill/204713d1-a658-435b-b495-765866715755",
+              "title": "construction legal systems",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/4339176e-3acd-4f7f-a5d9-445bee3d23f2&language=en",
+              "uri": "http://data.europa.eu/esco/skill/4339176e-3acd-4f7f-a5d9-445bee3d23f2",
+              "title": "mathematics",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/e541c69c-ea80-4b17-87cb-4001d0b9d303&language=en",
+              "uri": "http://data.europa.eu/esco/skill/e541c69c-ea80-4b17-87cb-4001d0b9d303",
+              "title": "assess environmental impact",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/194c05ed-253c-485a-8bf0-0c8de1aaafda&language=en",
+              "uri": "http://data.europa.eu/esco/skill/194c05ed-253c-485a-8bf0-0c8de1aaafda",
+              "title": "follow work schedule",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/c0733631-0c5e-4b5c-a291-aad52ca493ce&language=en",
+              "uri": "http://data.europa.eu/esco/skill/c0733631-0c5e-4b5c-a291-aad52ca493ce",
+              "title": "adapt existing designs to changed circumstances",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/8b8de60e-6f9e-4667-895a-80dd14fc4f4a&language=en",
+              "uri": "http://data.europa.eu/esco/skill/8b8de60e-6f9e-4667-895a-80dd14fc4f4a",
+              "title": "furniture wood types",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/5ef7eaab-a17d-479e-860f-04d00e1540e8&language=en",
+              "uri": "http://data.europa.eu/esco/skill/5ef7eaab-a17d-479e-860f-04d00e1540e8",
+              "title": "communicate with local residents",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/92721092-fe7c-4689-96bd-4f02385bc0e7&language=en",
+              "uri": "http://data.europa.eu/esco/skill/92721092-fe7c-4689-96bd-4f02385bc0e7",
+              "title": "manage contracts",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/2c71ffc8-dae9-4584-ae7f-5b3a78c8cc69&language=en",
+              "uri": "http://data.europa.eu/esco/skill/2c71ffc8-dae9-4584-ae7f-5b3a78c8cc69",
+              "title": "furniture trends",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/aaffe2b8-60b7-468c-8b21-477ef753c390&language=en",
+              "uri": "http://data.europa.eu/esco/skill/aaffe2b8-60b7-468c-8b21-477ef753c390",
+              "title": "prepare building permit applications",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/3c1af34b-4562-4c39-a30e-0812b84a147e&language=en",
+              "uri": "http://data.europa.eu/esco/skill/3c1af34b-4562-4c39-a30e-0812b84a147e",
+              "title": "use specialised design software",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/2c4b6914-4b97-4e35-85cb-e6602a8bb04a&language=en",
+              "uri": "http://data.europa.eu/esco/skill/2c4b6914-4b97-4e35-85cb-e6602a8bb04a",
+              "title": "carry out tendering",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/1de548e0-9535-4d2e-9d20-d4474c1ea813&language=en",
+              "uri": "http://data.europa.eu/esco/skill/1de548e0-9535-4d2e-9d20-d4474c1ea813",
+              "title": "oversee construction project",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/eb15dded-296d-4d7f-a5f4-549ece8b34fd&language=en",
+              "uri": "http://data.europa.eu/esco/skill/eb15dded-296d-4d7f-a5f4-549ece8b34fd",
+              "title": "architectural conservation",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/27a87847-f6cc-4e49-af0b-3d17da351af6&language=en",
+              "uri": "http://data.europa.eu/esco/skill/27a87847-f6cc-4e49-af0b-3d17da351af6",
+              "title": "advise legislators",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/d39a5880-7d0a-4573-9f70-a75ff875bf83&language=en",
+              "uri": "http://data.europa.eu/esco/skill/d39a5880-7d0a-4573-9f70-a75ff875bf83",
+              "title": "provide lesson materials",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/32abc65b-333e-4af8-88df-ae2938018fb9&language=en",
+              "uri": "http://data.europa.eu/esco/skill/32abc65b-333e-4af8-88df-ae2938018fb9",
+              "title": "communicate with construction crews",
+              "skillType": "http://data.europa.eu/esco/skill-type/skill"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/46454506-fb7c-4ad7-84e0-d4a6a5589ea1&language=en",
+              "uri": "http://data.europa.eu/esco/skill/46454506-fb7c-4ad7-84e0-d4a6a5589ea1",
+              "title": "zero-energy building design",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            },
+            {
+              "href": "https://ec.europa.eu/esco/api/resource/skill?uri=http://data.europa.eu/esco/skill/209a5498-3449-4689-8ed9-bd08cab4fd78&language=en",
+              "uri": "http://data.europa.eu/esco/skill/209a5498-3449-4689-8ed9-bd08cab4fd78",
+              "title": "engineering principles",
+              "skillType": "http://data.europa.eu/esco/skill-type/knowledge"
+            }
+          ]
+        },
+        "_embedded": {
+          "ancestors": [
+            {
+              "title": "architect",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/occupation/8c3f536e-ba66-4321-ba40-363dc39f129b&language=en",
+                  "uri": "http://data.europa.eu/esco/occupation/8c3f536e-ba66-4321-ba40-363dc39f129b"
+                }
+              },
+              "parents": [
+                "http://data.europa.eu/esco/isco/C2161"
+              ]
+            },
+            {
+              "title": "Building architects",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/isco/C2161&language=en",
+                  "uri": "http://data.europa.eu/esco/isco/C2161"
+                }
+              },
+              "parents": [
+                "http://data.europa.eu/esco/isco/C216"
+              ]
+            },
+            {
+              "title": "Architects, planners, surveyors and designers",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/isco/C216&language=en",
+                  "uri": "http://data.europa.eu/esco/isco/C216"
+                }
+              },
+              "parents": [
+                "http://data.europa.eu/esco/isco/C21"
+              ]
+            },
+            {
+              "title": "Science and engineering professionals",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/isco/C21&language=en",
+                  "uri": "http://data.europa.eu/esco/isco/C21"
+                }
+              },
+              "parents": [
+                "http://data.europa.eu/esco/isco/C2"
+              ]
+            },
+            {
+              "title": "Professionals",
+              "_links": {
+                "self": {
+                  "href": "https://ec.europa.eu/esco/api/resource/occupation?uri=http://data.europa.eu/esco/isco/C2&language=en",
+                  "uri": "http://data.europa.eu/esco/isco/C2"
+                }
+              },
+              "parents": []
+            }
+          ]
+        }
+      }
+    },
+    "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobs?size=3&was=Architekt": {
+      "status": 200,
+      "body": {
+        "stellenangebote": [
+          {
+            "beruf": "Architekt/in",
+            "titel": "Architekt:in (m/w/d)",
+            "refnr": "10001-1003471744-S",
+            "arbeitsort": {
+              "plz": "40474",
+              "ort": "Düsseldorf",
+              "strasse": "Cecilienallee 68",
+              "region": "Nordrhein-Westfalen",
+              "land": "Deutschland",
+              "koordinaten": {
+                "lat": 51.247935,
+                "lon": 6.7638645
+              }
+            },
+            "arbeitgeber": "Fourmove Architekten PartGmbB",
+            "aktuelleVeroeffentlichungsdatum": "2026-07-30",
+            "modifikationsTimestamp": "2026-07-30T17:07:49.573",
+            "eintrittsdatum": "2026-07-30",
+            "kundennummerHash": "6lBfvkJGxvVKQj2SXADw4JtzRLdiksToPT-6NZfaK7Y="
+          },
+          {
+            "beruf": "Architekt/in",
+            "titel": "Architekt:in  (w/m/d)",
+            "refnr": "10001-1003406983-S",
+            "arbeitsort": {
+              "plz": "76829",
+              "ort": "Landau in der Pfalz",
+              "strasse": "Hans-Stempel-Str. 14",
+              "region": "Rheinland-Pfalz",
+              "land": "Deutschland",
+              "koordinaten": {
+                "lat": 49.188276,
+                "lon": 8.1241335
+              }
+            },
+            "arbeitgeber": "Marc Betz Architekten",
+            "aktuelleVeroeffentlichungsdatum": "2026-07-18",
+            "modifikationsTimestamp": "2026-07-22T09:32:19.67",
+            "eintrittsdatum": "2026-07-22",
+            "kundennummerHash": "jM1I-SKtu2PSus_lMlXQIAiQY6p6cl4Hz2YAGg9TNH4="
+          },
+          {
+            "beruf": "Architekt/in",
+            "titel": "Architekt (m/w/d)",
+            "refnr": "10001-1003153870-S",
+            "arbeitsort": {
+              "plz": "87719",
+              "ort": "Mindelheim",
+              "strasse": "Maximilianstr. 71",
+              "region": "Bayern",
+              "land": "Deutschland",
+              "koordinaten": {
+                "lat": 48.045717,
+                "lon": 10.4851485
+              }
+            },
+            "arbeitgeber": "ehrhard architekten",
+            "aktuelleVeroeffentlichungsdatum": "2026-06-01",
+            "modifikationsTimestamp": "2026-07-16T09:04:21.42",
+            "eintrittsdatum": "2026-07-16",
+            "kundennummerHash": "g-en0rySlchJIGCKvoruvJZIeZG74V6J6fbZR4sW-1k="
+          }
+        ],
+        "maxErgebnisse": 4492,
+        "page": 1,
+        "size": 3,
+        "facetten": {
+          "verguetung": {
+            "counts": {
+              "jahr": 613,
+              "stunde": 47
+            },
+            "maxCount": 4492
+          },
+          "befristung": {
+            "counts": {
+              "1": 101,
+              "2": 3064,
+              "3": 1327
+            },
+            "maxCount": 4492
+          },
+          "externestellenboersen": {
+            "counts": {
+              "false": 3934,
+              "true": 558
+            },
+            "maxCount": 4492
+          },
+          "behinderung": {
+            "counts": {
+              "false": 2192,
+              "true": 13
+            },
+            "maxCount": 4492
+          },
+          "berufsfeld": {
+            "counts": {
+              "Aus- und Trockenbau, Isolierung, Zimmerei, Glaserei": 19,
+              "Bauplanung und -überwachung, Architektur": 2376,
+              "Bodenverlegung": 1,
+              "Büro und Sekretariat": 30,
+              "Chemie": 1,
+              "Einkauf und Vertrieb": 23,
+              "Elektrotechnik": 141,
+              "Energietechnik": 17,
+              "Erziehung, Sozialarbeit, Heilerziehungspflege": 1,
+              "Fahrzeug-, Luft-, Raumfahrt- und Schiffbautechnik": 7,
+              "Forstwirtschaft, Jagdwirtschaft, Landschaftspflege": 4,
+              "Fototechnik und Fotografie": 1,
+              "Gartenbau": 36,
+              "Gebäudetechnik": 44,
+              "Geologie, Geografie und Meteorologie": 5,
+              "Gesellschaftswissenschaften": 1,
+              "Handel": 3,
+              "Hochbau": 348,
+              "Holzbe- und -verarbeitung": 34,
+              "Hotellerie": 1,
+              "IT-Netzwerktechnik, -Administration, -Organisation": 59,
+              "IT-Systemanalyse, -Anwendungsberatung und -Vertrieb": 33,
+              "Immobilienwirtschaft und Facility-Management": 23,
+              "Informatik": 63,
+              "Innenarchitektur, Raumausstattung": 22,
+              "Kaufleute - Verkehr und Logistik": 3,
+              "Klempnerei, Sanitär-, Heizungs- und Klimatechnik": 100,
+              "Kunsthandwerk und bildende Kunst": 1,
+              "Kunsthandwerkliche Metallgestaltung": 1,
+              "Kunststoff- und Kautschukherstellung": 1,
+              "Lagerwirtschaft, Post und Zustellung, Güterumschlag": 2,
+              "Lehr- und Forschungstätigkeit an Hochschulen": 2,
+              "Maler, Stuckateure, Bautenschutz": 19,
+              "Maschinenbau- und Betriebstechnik": 8,
+              "Mechatronik und Automatisierungstechnik": 5,
+              "Medizin-, Orthopädie- und Rehatechnik": 1,
+              "Metallbau und Schweißtechnik": 25,
+              "Museumstechnik und -management": 1,
+              "Naturstein- und Mineralaufbereitung, Baustoffherstellung": 4,
+              "Objekt-, Personen-, Brandschutz, Arbeitssicherheit": 19,
+              "Physik": 1,
+              "Produkt- und Industriedesign": 4,
+              "Rechnungswesen, Controlling und Revision": 23,
+              "Rechtsberatung, -sprechung und -ordnung": 31,
+              "Redaktion und Journalismus": 1,
+              "Reinigung": 1,
+              "Softwareentwicklung und Programmierung": 105,
+              "Speisenzubereitung": 1,
+              "Technische Forschung und Entwicklung": 18,
+              "Technische Mediengestaltung": 5,
+              "Technische Produktionsplanung und -steuerung": 24,
+              "Technisches Zeichnen, Konstruktion und Modellbau": 387,
+              "Textilverarbeitung": 2,
+              "Tiefbau": 44,
+              "Umweltmanagement und -beratung": 3,
+              "Umweltschutztechnik": 4,
+              "Unternehmensorganisation und -strategie": 199,
+              "Ver- und Entsorgung": 106,
+              "Veranstaltungs-, Kamera-, Tontechnik": 2,
+              "Verkauf (ohne Produktspezialisierung)": 1,
+              "Verkauf Bekleidung, Elektro, KFZ, Hartwaren": 16,
+              "Vermessung und Kartografie": 3,
+              "Versicherungs- und Finanzdienstleistungen": 2,
+              "Verwaltung": 11,
+              "Werbung und Marketing": 5,
+              "Öffentlichkeitsarbeit": 1,
+              "Überwachung und Steuerung des Verkehrsbetriebs": 2
+            },
+            "maxCount": 4492
+          },
+          "pav": {
+            "counts": {
+              "false": 3902,
+              "true": 590
+            },
+            "maxCount": 4492
+          },
+          "topberuf": {
+            "counts": {
+              "Architekt/in": 1822,
+              "Ingenieur/in - Architektur": 384,
+              "Hochbauingenieur/in": 721,
+              "Bauzeichner/in - Architektur": 256,
+              "Bautechnische/r Konstrukteur/in - Architektur": 164,
+              "Ingenieur/in - Bau": 968,
+              "Bauzeichner/in": 226,
+              "Bauleiter/in": 416,
+              "Techniker/in - Bautechnik (Hochbau)/Bachelor Professional in Technik": 119,
+              "Fachanwalt/-anwältin - Bau- und Architektenrecht": 23,
+              "Innenarchitekt/in": 53,
+              "Ingenieur/in - Versorgungstechnik": 148,
+              "Projektleiter/in": 253,
+              "Techniker/in - Bautechnik (ohne Schwerpunkt)/Bachelor Professional in Technik": 88,
+              "Ingenieur/in - Bau (Bauinformatik)": 50,
+              "Ingenieur/in - technische Gebäudeausrüstung": 78,
+              "Statiker/in": 54,
+              "Stadt- und Regionalplaner/in": 39,
+              "Techniker/in - Bautechnik (Baubetrieb)": 51,
+              "Software-Architect": 55
+            },
+            "scores": {
+              "Architekt/in": 911619,
+              "Ingenieur/in - Architektur": 193705,
+              "Hochbauingenieur/in": 149262,
+              "Bauzeichner/in - Architektur": 130488,
+              "Bautechnische/r Konstrukteur/in - Architektur": 83594,
+              "Ingenieur/in - Bau": 80382,
+              "Bauzeichner/in": 21922,
+              "Bauleiter/in": 20004,
+              "Techniker/in - Bautechnik (Hochbau)/Bachelor Professional in Technik": 15668,
+              "Fachanwalt/-anwältin - Bau- und Architektenrecht": 11233,
+              "Innenarchitekt/in": 11117,
+              "Ingenieur/in - Versorgungstechnik": 9612,
+              "Projektleiter/in": 7872,
+              "Techniker/in - Bautechnik (ohne Schwerpunkt)/Bachelor Professional in Technik": 6478,
+              "Ingenieur/in - Bau (Bauinformatik)": 5628,
+              "Ingenieur/in - technische Gebäudeausrüstung": 5541,
+              "Statiker/in": 4906,
+              "Stadt- und Regionalplaner/in": 4720,
+              "Techniker/in - Bautechnik (Baubetrieb)": 3437,
+              "Software-Architect": 3421
+            },
+            "maxCount": 4492
+          },
+          "arbeitsort": {
+            "counts": {
+              "Aachen": 36,
+              "Ahaus": 9,
+              "Ansbach, Mittelfranken": 9,
+              "Arnstorf": 10,
+              "Aschaffenburg": 17,
+              "Augsburg, Bayern": 41,
+              "Bamberg": 12,
+              "Bautzen, Sachsen": 9,
+              "Bayreuth": 13,
+              "Bensheim": 9,
+              "Bergisch Gladbach": 8,
+              "Berlin": 372,
+              "Biberach an der Riß": 8,
+              "Bielefeld": 35,
+              "Bochum": 43,
+              "Bonn": 46,
+              "Braunschweig": 27,
+              "Bremen": 52,
+              "Chemnitz, Sachsen": 37,
+              "Cottbus": 13,
+              "Darmstadt": 8,
+              "Dessau-Roßlau": 8,
+              "Donauwörth": 15,
+              "Dortmund": 51,
+              "Dresden": 119,
+              "Duisburg": 24,
+              "Düsseldorf": 92,
+              "Erfurt": 58,
+              "Erlangen": 10,
+              "Essen, Ruhr": 52,
+              "Frankfurt (Oder)": 8,
+              "Frankfurt am Main": 174,
+              "Freiburg im Breisgau": 32,
+              "Fürth, Bayern": 8,
+              "Gelsenkirchen": 9,
+              "Gera": 11,
+              "Gießen, Lahn": 8,
+              "Göttingen": 11,
+              "Gütersloh": 9,
+              "Halberstadt": 8,
+              "Halle (Saale)": 21,
+              "Hamburg": 268,
+              "Hameln": 8,
+              "Hamm, Westfalen": 13,
+              "Hannover": 93,
+              "Heilbronn, Neckar": 10,
+              "Herford": 9,
+              "Hirschberg an der Bergstraße": 9,
+              "Jena": 11,
+              "Kaiserslautern": 12,
+              "Karlsruhe, Baden": 60,
+              "Kassel, Hessen": 45,
+              "Kiel": 39,
+              "Koblenz am Rhein": 13,
+              "Konstanz": 14,
+              "Köln": 113,
+              "Landshut, Isar": 10,
+              "Leinefelde-Worbis": 10,
+              "Leipzig": 131,
+              "Lingen (Ems)": 9,
+              "Ludwigsburg, Württemberg": 9,
+              "Ludwigshafen am Rhein": 12,
+              "Lübeck": 16,
+              "Magdeburg": 51,
+              "Mainz am Rhein": 19,
+              "Mannheim": 35,
+              "Meerbusch": 9,
+              "Mindelheim": 10,
+              "Monheim am Rhein": 9,
+              "Mönchengladbach": 13,
+              "München": 153,
+              "Münster, Westfalen": 67,
+              "Neu-Ulm": 10,
+              "Neubrandenburg, Mecklenburg": 14,
+              "Neuried, Kreis München": 12,
+              "Nürnberg, Mittelfranken": 82,
+              "Offenbach am Main": 12,
+              "Offenburg": 13,
+              "Oldenburg (Oldb)": 29,
+              "Osnabrück": 19,
+              "Paderborn": 15,
+              "Potsdam": 24,
+              "Regensburg": 42,
+              "Rosenheim, Oberbayern": 12,
+              "Rostock": 43,
+              "Saarbrücken": 41,
+              "Schwerin, Mecklenburg": 19,
+              "Schönefeld bei Berlin": 24,
+              "Simmern, Hunsrück": 9,
+              "Stade, Niederelbe": 9,
+              "Stuttgart": 128,
+              "Suhl": 16,
+              "Treuen, Vogtland": 11,
+              "Ulm, Donau": 55,
+              "Weimar, Thüringen": 9,
+              "Weinheim, Bergstraße": 10,
+              "Wiesbaden": 21,
+              "Wolfsburg": 9,
+              "Wuppertal": 16,
+              "Würzburg": 26
+            },
+            "maxCount": 4492
+          },
+          "ausbildungsart": {
+            "counts": {
+              "0": 74,
+              "1": 2,
+              "2": 5
+            },
+            "maxCount": 4492
+          },
+          "veroeffentlichtseit": {
+            "counts": {
+              "0": 10,
+              "1": 87,
+              "7": 487,
+              "14": 890,
+              "28": 1563,
+              "alle": 4492
+            },
+            "maxCount": 4492
+          },
+          "weitereberufe": {
+            "counts": {
+              "Abteilungsleitung TGA": 1,
+              "Abteilungsleitung Technik": 1,
+              "Angebote, Rechnungen, Controlling": 1,
+              "Angebotsbearbeiter/in": 1,
+              "ArbeitsvorbereiterIn Hochbau m-w-d": 1,
+              "Arbeitsvorbereitung": 1,
+              "Architekt": 17,
+              "Architekt (Hochbau)": 1,
+              "Architekt Backoffice": 1,
+              "Architekt Bauplanung": 1,
+              "Architekt Facility Management": 1,
+              "Architekt Hochbau": 1,
+              "Architekt Sanierung": 2,
+              "Architekt Tiefbau": 1,
+              "Architekt/-in": 1,
+              "Architekt/-in (m/w/d)": 1,
+              "Architekt/in": 12,
+              "Architekt/in Hochbau": 1,
+              "Architekt/in Wohnungsbau": 1,
+              "Architekt:in Baubranche": 1,
+              "Architektur": 2,
+              "Aufmaßtechniker": 7,
+              "Ausbildung im Bau-/Baunebengewerbe": 1,
+              "Ausschreibungsmitarbeiter/in": 1,
+              "AutoCAD Anwender für Hochbau": 1,
+              "Automatisierungstechniker/in": 1,
+              "B. Eng. Versorgungs- u. Ausrüstungstechnik (m/w/d) H,L,S": 1,
+              "BIM Manager": 2,
+              "BIM Modellierer": 2,
+              "BIM-Modellierer*in": 1,
+              "Bachelor": 1,
+              "Bachelor Architektur": 4,
+              "Bachelor Bauingenieurswesen": 4,
+              "Bachelor oder Master Sprinklertechnik": 1,
+              "Bachelor of Engineering": 1,
+              "Bachelor of Engineering - Energie-, Gebäude-, Umwelttechnik": 1,
+              "Bauingenieur": 10,
+              "Bauingenieur Sanierung": 2,
+              "Bauingenieur, Architekt": 2,
+              "Bauingenieur/in": 14,
+              "Bauingenieurwesen": 3,
+              "Bauleiter": 2,
+              "Bauleiter Garten- und Landschaftsbau": 2,
+              "Bauleiter Straßenbau": 2,
+              "Bauleiter/in": 3,
+              "BauleiterIn Rohbau m-w-d": 2,
+              "BauleiterIn Schlüsselfertigbau m-w-d": 2,
+              "Bauleitung": 6,
+              "Bauplanung": 2,
+              "Bauprojektleiter/in": 2,
+              "Bautechniker": 8,
+              "Bautechniker/in": 9,
+              "Bauzeichner": 3,
+              "Bauzeichner/-in - Architektur": 2,
+              "Bauzeichner/in": 2,
+              "Bauzeichner/in - CAD": 2,
+              "Fachplaner": 2,
+              "Fachplanung TGA": 2,
+              "Gebäudeautomation": 3,
+              "Gebäudetechnik": 8,
+              "HKLS": 5,
+              "Handwerker mit CAD kenntnissen": 2,
+              "Heizung": 2,
+              "Hochbau": 2,
+              "Hochbautechniker": 4,
+              "IT-Architekt": 4,
+              "IT-Consultant": 2,
+              "Ingenieur": 2,
+              "Ingenieur Bau": 2,
+              "Ingenieur/in Gebäudetechnik": 2,
+              "Konstrukteur/in": 2,
+              "Makler": 4,
+              "Meister Elektrotechnik": 2,
+              "MeisterIn Beton- und Stahlbetonbau m-w-d": 2,
+              "Metallbaumeister": 2,
+              "Obermonteur": 2,
+              "Polier": 2,
+              "Projektingenieur": 2,
+              "Projektleiter": 3,
+              "Projektleiter Hochbau (m/w/d)": 2,
+              "Projektleiter/in": 3,
+              "Projektleitung": 5,
+              "Projektmanager/in Bau": 2,
+              "Projektsteuerer": 3,
+              "Softwareentwickler": 4,
+              "TGA": 6,
+              "Techniker": 10,
+              "Techniker Bautechnik": 2,
+              "Techniker Garten- und Landschaftsbau": 2,
+              "Techniker/in": 2,
+              "Techniker/in - Bautechnik (Hochbau)": 2,
+              "Techniker/in - Heizungs-, Lüftungs-, Klimatechnik/Bachelor P": 2,
+              "TechnikerIn Hochbau m-w-d": 2,
+              "Technische Zeichner/in": 2,
+              "Technischer Zeichner (m/w/d)": 2,
+              "Tragwerksplaner": 2,
+              "Umweltwissenschaften": 2,
+              "Vermessungstechniker/-in": 2,
+              "Versorgungstechnik": 4,
+              "Zimmerermeister": 5
+            },
+            "maxCount": 4492
+          },
+          "schulbildung": {
+            "counts": {
+              "0": 53,
+              "2": 2,
+              "3": 49,
+              "4": 31,
+              "6": 15,
+              "12": 8
+            },
+            "maxCount": 4492
+          },
+          "arbeitsort_plz": {
+            "counts": {
+              "10115": 34,
+              "10117": 13,
+              "10178": 18,
+              "10243": 6,
+              "10247": 12,
+              "10405": 8,
+              "10407": 6,
+              "10557": 10,
+              "10559": 6,
+              "10623": 8,
+              "10625": 6,
+              "10719": 7,
+              "10787": 6,
+              "10789": 7,
+              "12099": 6,
+              "12489": 11,
+              "12529": 24,
+              "12621": 7,
+              "12681": 12,
+              "14473": 7,
+              "14482": 6,
+              "16321": 6,
+              "17033": 12,
+              "17192": 6,
+              "18055": 27,
+              "18057": 9,
+              "19053": 6,
+              "20095": 18,
+              "20097": 24,
+              "20457": 9,
+              "20459": 8,
+              "21079": 9,
+              "22045": 6,
+              "22085": 6,
+              "22297": 12,
+              "22305": 8,
+              "22335": 9,
+              "22587": 14,
+              "22767": 7,
+              "24103": 20,
+              "24837": 6,
+              "25451": 6,
+              "26122": 7,
+              "26125": 7,
+              "28195": 10,
+              "30159": 20,
+              "30173": 12,
+              "30539": 9,
+              "31785": 6,
+              "32052": 7,
+              "33098": 6,
+              "33335": 6,
+              "33602": 11,
+              "33649": 14,
+              "34117": 26,
+              "34127": 6,
+              "35633": 7,
+              "37073": 6,
+              "37327": 8,
+              "38100": 6,
+              "38102": 8,
+              "38820": 7,
+              "39104": 25,
+              "39108": 10,
+              "39114": 6,
+              "39576": 7,
+              "40210": 16,
+              "40212": 8,
+              "40213": 19,
+              "40789": 8,
+              "44135": 7,
+              "44149": 12,
+              "44227": 10,
+              "44787": 17,
+              "44803": 10,
+              "45127": 15,
+              "45131": 7,
+              "48143": 11,
+              "48147": 14,
+              "48149": 7,
+              "48155": 11,
+              "48683": 7,
+              "49078": 6,
+              "49716": 8,
+              "49808": 6,
+              "50667": 18,
+              "50668": 10,
+              "50674": 8,
+              "50679": 14,
+              "51149": 7,
+              "52068": 7,
+              "53117": 10,
+              "53119": 20,
+              "53340": 6,
+              "55469": 9,
+              "56170": 7,
+              "56410": 7,
+              "59077": 6,
+              "59929": 6,
+              "60306": 13,
+              "60311": 14,
+              "60313": 15,
+              "60314": 12,
+              "60322": 9,
+              "60327": 8,
+              "60329": 7,
+              "60486": 29,
+              "60528": 6,
+              "60549": 14,
+              "63065": 8,
+              "63741": 9,
+              "64625": 9,
+              "65760": 7,
+              "66111": 6,
+              "66123": 12,
+              "66386": 7,
+              "67059": 6,
+              "67657": 9,
+              "68159": 8,
+              "68161": 13,
+              "69469": 9,
+              "69493": 9,
+              "70173": 20,
+              "70174": 15,
+              "70178": 10,
+              "70499": 6,
+              "70565": 12,
+              "70567": 17,
+              "70771": 6,
+              "73525": 6,
+              "74736": 6,
+              "76131": 11,
+              "76133": 17,
+              "76135": 9,
+              "76137": 7,
+              "77652": 6,
+              "77656": 7,
+              "77716": 6,
+              "78467": 12,
+              "79098": 7,
+              "79106": 6,
+              "80331": 27,
+              "80333": 6,
+              "80339": 6,
+              "80637": 16,
+              "80807": 10,
+              "80809": 14,
+              "81241": 8,
+              "82061": 12,
+              "83026": 7,
+              "84034": 7,
+              "86150": 12,
+              "86609": 15,
+              "87719": 10,
+              "88400": 7,
+              "89073": 7,
+              "89075": 17,
+              "89077": 19,
+              "89081": 7,
+              "89231": 10,
+              "90402": 24,
+              "90425": 6,
+              "90461": 7,
+              "90489": 14,
+              "91522": 9,
+              "91625": 6,
+              "92224": 7,
+              "93047": 22,
+              "93059": 6,
+              "94424": 10,
+              "95444": 6,
+              "96052": 7,
+              "96450": 7,
+              "97070": 6,
+              "97076": 7,
+              "97424": 7,
+              "98527": 16,
+              "99084": 16,
+              "99091": 9,
+              "99094": 7,
+              "99423": 6,
+              "01067": 34,
+              "01069": 20,
+              "01099": 11,
+              "01109": 7,
+              "01129": 5,
+              "01157": 5,
+              "01187": 6,
+              "02625": 9,
+              "04103": 14,
+              "04107": 6,
+              "04109": 30,
+              "04207": 9,
+              "04275": 7,
+              "04329": 13,
+              "04347": 5,
+              "07743": 7,
+              "08233": 11,
+              "08523": 6,
+              "09111": 9
+            },
+            "maxCount": 4492
+          },
+          "arbeitgeber": {
+            "counts": {
+              "&MICA GmbH": 5,
+              "AECOM Deutschland GmbH": 10,
+              "AWR Abbruch GmbH": 5,
+              "Akkodis Germany Tech Experts GmbH": 7,
+              "Amt für Immobilien- und Baumanagement Magdeburg": 9,
+              "Anonymer Arbeitgeber": 6,
+              "BCM Solutions GmbH": 6,
+              "BELFOR Deutschland GmbH": 11,
+              "BFT Planung GmbH": 6,
+              "BKW Engineering SE": 29,
+              "BWI GmbH": 25,
+              "Bau-und Liegenschaftsbetrieb NRW - Niederlassung Dortmund": 5,
+              "Brandenburgischer Landes- betrieb für Liegenschaften und Bauen": 8,
+              "Bremer Ost GmbH": 6,
+              "Brillux GmbH & Co.KG": 10,
+              "Brunel GmbH NL Dresden": 5,
+              "Bundesanstalt für Immobilienaufgaben": 6,
+              "CRC Clean Room Consulting GmbH": 6,
+              "Cobalt Deutschland": 14,
+              "Commerzbank AG": 5,
+              "D.I.E.Projekt GmbH": 5,
+              "DELTA-PLAN GmbH Planungsbüro Prof. Kühn": 8,
+              "DFH Haus GmbH": 6,
+              "Der Personalberater - Daniel H entschel": 23,
+              "Deutsche Bahn AG": 52,
+              "Deutsche Post AG Zentrale": 5,
+              "Deutsche Rentenversicherung Bund": 5,
+              "Deutsche Telekom MMS GmbH": 5,
+              "Die Autobahn GmbH des Bundes": 6,
+              "Drees & Sommer SE": 15,
+              "Dälken GmbH": 8,
+              "ED. ZÜBLIN AG": 6,
+              "FERCHAU GmbH Niederlassung Berlin Süd": 6,
+              "FERCHAU GmbH Niederlassung Hannover": 5,
+              "FERCHAU GmbH Niederlassung Rosenheim": 8,
+              "FREYLER GmbH & Co. KG": 5,
+              "Finanz Informatik GmbH & Co. KG": 7,
+              "Finsterwalder Bau-Union GmbH": 5,
+              "GA-tec Gebäude- und Anlagentechnik GmbH": 10,
+              "GJL+ Freie Architekten": 6,
+              "GOLDBECK GmbH": 130,
+              "GS-COMPANY GmbH & Co. KG": 26,
+              "Gemeinnützige Wohnungsbaugesellschaft der Stadt Kassel mbH": 5,
+              "Gerber Architekten GmbH": 18,
+              "Grünes Personal Mirko Lettberg": 5,
+              "H.S.P. architekten und ingenieure": 9,
+              "HARING Ausbau + Fassade GmbH": 7,
+              "Hays AG": 19,
+              "Hays Professional Solutions GmbH": 6,
+              "Heinrich Schmid GmbH & Co. KG": 14,
+              "Hirsch Architekten": 7,
+              "Homann GmbH": 8,
+              "INGEROP Deutschland GmbH": 12,
+              "IPROconsult GmbH": 8,
+              "Ivona Koban Personalagentur Ivona Koban M. A.": 12,
+              "Jan Schreiner Private Arbeitsvermittlung Arbitex": 18,
+              "Kontrast Personalberatung GmbH": 6,
+              "Köster GmbH": 28,
+              "Leasotec GmbH": 8,
+              "Leuchtmehr GmbH": 7,
+              "Lindner SE": 21,
+              "MANAGEMENT mobil Personalberatung Heidkamp": 12,
+              "Michael Page GmbH": 18,
+              "Neo Temp GmbH": 11,
+              "Nexa Consulting GbR": 7,
+              "OG Recruitment S.à r.l.": 12,
+              "Penny-Markt GmbH Verwaltung": 6,
+              "PerZukunft Arbeitsvermittlung GmbH&Co.KG": 6,
+              "Personalberatung Becker Personal + Perspektiven Sabine Becker": 20,
+              "Personalberatung Bofinger GmbH": 21,
+              "Peter Gross Hochbau GmbH & Co. KG": 7,
+              "RLE Engineering & Services Gmb H": 21,
+              "ROSA Experts AG & Co KG": 11,
+              "RTW Generalplanungsgesellschaft mbH": 6,
+              "Ratbacher GmbH": 6,
+              "Recrutis Consulting GmbH": 19,
+              "Rheinmetall AG": 8,
+              "Riverstate International Consulting GmbH": 13,
+              "SOMMERKELLER12 - Architekten Dipl.-Ing. Architekt Michael Büchler": 6,
+              "SPIE Germany Switzerland Austria GmbH": 6,
+              "SPP Schüttauf und Persike Planungsges. mbH": 6,
+              "SSP AG": 10,
+              "Scherr+Klimke AG": 7,
+              "Schuver & PTN. GmbH": 7,
+              "Siegfried Scharff - jobs4people.de": 6,
+              "Siemens AG": 7,
+              "Stadt Meerbusch": 6,
+              "Sweco GmbH": 63,
+              "Teampeople": 10,
+              "Thür.LA für Bau und Verkehr TLBV Hauptdienststelle Land Thüringen": 12,
+              "TÜV SÜD AG": 21,
+              "Vonovia SE": 9,
+              "Workwise GmbH": 10,
+              "ZETCON Ingenieure GmbH": 14,
+              "alfatraining Bildungszentrum GmbH": 22,
+              "emproc GmbH / Starnberg": 6,
+              "ibb Burrer & Deuring Ingenieurbüro GmbH": 6,
+              "persoperm GmbH": 8,
+              "schneider-personalberatung-gmb h": 8,
+              "shoob.de": 7
+            },
+            "maxCount": 4492
+          },
+          "beruf": {
+            "counts": {
+              "Anlagenmechaniker/in - Sanitär-, Heizungs- und Klimatechnik": 20,
+              "Architekt/in": 1822,
+              "Außendienstmitarbeiter/in": 10,
+              "BIM-Manager/in": 16,
+              "Bau- und Projektkaufmann/-frau": 26,
+              "Bauabrechner/in": 16,
+              "Baukalkulator/in": 45,
+              "Bauleitende/r Monteur/in": 10,
+              "Bauleiter/in": 416,
+              "Bausachverständige/r": 15,
+              "Bautechnische/r Konstrukteur/in - Architektur": 164,
+              "Bautechnische/r Konstrukteur/in - Ingenieurbau": 19,
+              "Bauzeichner/in": 226,
+              "Bauzeichner/in - Architektur": 256,
+              "Bauzeichner/in - Ingenieurbau": 40,
+              "Bauzeichner/in - Tief-, Straßen- und Landschaftsbau": 15,
+              "Betriebswirt/in (Hochschule) - Immobilien": 13,
+              "Brandschutzfachkraft": 10,
+              "Brandschutzsachverständige/r": 15,
+              "CAD-Fachkraft - Bau": 28,
+              "Cloud-Architect": 25,
+              "ERP-Berater/in - ERP-Consultant": 12,
+              "Elektroniker/in - Energie- und Gebäudetechnik": 9,
+              "Elektrotechnikermeister/in/Bachelor Professional im Elektrotechniker-Handwerk": 43,
+              "Fachanwalt/-anwältin - Bau- und Architektenrecht": 23,
+              "Fachinformatiker/in - Systemintegration": 10,
+              "Fachplaner/in - Energie- und Gebäudetechnik": 48,
+              "Facility-Manager/in": 11,
+              "Gärtnermeister/in - Garten- und Landschaftsbau": 14,
+              "Hochbauingenieur/in": 721,
+              "IT-Berater/in": 17,
+              "IT-Lösungsentwickler/in": 11,
+              "IT-Projektkoordinator/in": 15,
+              "IT-Systemadministrator/in": 14,
+              "Immobiliensachverständige/r": 16,
+              "Informatiker/in": 56,
+              "Ingenieur/in - Architektur": 384,
+              "Ingenieur/in - Automatisierungstechnik": 11,
+              "Ingenieur/in - Bau": 968,
+              "Ingenieur/in - Bau (Bauinformatik)": 50,
+              "Ingenieur/in - Bauphysik": 13,
+              "Ingenieur/in - Elektrotechnik": 133,
+              "Ingenieur/in - Energietechnik": 31,
+              "Ingenieur/in - Gebäudetechnik/Facility-Management": 47,
+              "Ingenieur/in - Holztechnik": 12,
+              "Ingenieur/in - Konstruktiver Ingenieurbau": 25,
+              "Ingenieur/in - Landschaftsarchitektur": 13,
+              "Ingenieur/in - Maschinenbau": 16,
+              "Ingenieur/in - Umweltschutz/Umwelttechnik": 15,
+              "Ingenieur/in - Verkehrswesen": 11,
+              "Ingenieur/in - Versorgungstechnik": 148,
+              "Ingenieur/in - technische Gebäudeausrüstung": 78,
+              "Innenarchitekt/in": 53,
+              "Installateur- und Heizungsbauermeister/in/Bachelor Professional im Installateur- und Heizungsbauer-Handwerk": 37,
+              "Kalkulator/in": 22,
+              "Kaufmann/-frau - Büromanagement": 16,
+              "Kaufmännische Fachkraft": 11,
+              "Konstrukteur/in": 19,
+              "Landschaftsarchitekt/in": 26,
+              "Leiter/in - Projektentwicklung (Immobilien, Bau)": 15,
+              "Maler- und Lackierermeister/in/Bachelor Professional im Maler- und Lackierer-Handwerk": 21,
+              "Maurer- und Betonbauermeister/in/Bachelor Professional im Maurer- und Betonbauer-Handwerk": 20,
+              "Meister/in - Ausbau und Trockenbau": 10,
+              "Metallbauermeister/in/Bachelor Professional im Metallbauer-Handwerk": 17,
+              "Polier/in - Hochbau": 11,
+              "Projektingenieur/in": 32,
+              "Projektleiter/in": 253,
+              "Rechtsanwalt/Rechtsanwältin": 13,
+              "Software-Architect": 55,
+              "Softwareentwickler/in": 25,
+              "Stadt- und Regionalplaner/in": 39,
+              "Stahl- und Metallbauingenieur/in": 19,
+              "Statiker/in": 54,
+              "Straßenbauingenieur/in": 12,
+              "Techniker/in - Bautechnik (Ausbau)/Bachelor Professional in Technik": 27,
+              "Techniker/in - Bautechnik (Baubetrieb)": 51,
+              "Techniker/in - Bautechnik (Bauerneuerung/Bausanierung)/Bachelor Professional in Technik": 10,
+              "Techniker/in - Bautechnik (Betonbau)": 16,
+              "Techniker/in - Bautechnik (Hochbau)/Bachelor Professional in Technik": 119,
+              "Techniker/in - Bautechnik (Tiefbau)/Bachelor Professional in Technik": 18,
+              "Techniker/in - Bautechnik (ohne Schwerpunkt)/Bachelor Professional in Technik": 88,
+              "Techniker/in - Elektrotechnik (ohne Schwerpunkt)/Bachelor Professional in Technik": 45,
+              "Techniker/in - Gartenbau (Garten- und Landschaftsbau)/Bachelor Professional in Technik": 15,
+              "Techniker/in - Gebäudesystemtechnik/Bachelor Professional in Technik": 12,
+              "Techniker/in - Heizungs-, Lüftungs-, Klimatechnik/Bachelor Professional in Technik": 70,
+              "Techniker/in - Holztechnik (Holzbau)": 20,
+              "Techniker/in - Holztechnik (ohne Schwerpunkt)/Bachelor Professional in Technik": 14,
+              "Techniker/in - Metallbautechnik (Stahlbau)/Bachelor Professional in Technik": 14,
+              "Techniker/in - Metallbautechnik (ohne Schwerpunkt)/Bachelor Professional in Technik": 15,
+              "Techniker/in - Sanitärtechnik/Bachelor Professional in Technik": 10,
+              "Techniker/in - Versorgungstechnik": 43,
+              "Technische/r Systemplaner/in - Stahl- und Metallbautechnik": 18,
+              "Technische/r Systemplaner/in - Versorgungs- und Ausrüstungstechnik": 23,
+              "Tiefbauingenieur/in": 63,
+              "Tischler/in": 19,
+              "Tischlermeister/in/Bachelor Professional im Tischler-Handwerk": 26,
+              "Verkehrsbauingenieur/in": 18,
+              "Wirtschaftsinformatiker/in (Hochschule)": 16,
+              "Wirtschaftsingenieur/in": 43,
+              "Zimmerermeister/in/Bachelor Professional im Zimmerer-Handwerk": 13
+            },
+            "maxCount": 4492
+          },
+          "homeoffice": {
+            "counts": {
+              "prozentual": 40,
+              "nv_false": 40,
+              "nv_true": 541
+            },
+            "maxCount": 4492
+          },
+          "ausbildungsverguetung": {
+            "counts": {
+              "monat": 13
+            },
+            "maxCount": 4492
+          },
+          "branche": {
+            "counts": {
+              "1": 1697,
+              "2": 43,
+              "3": 18,
+              "4": 43,
+              "5": 9,
+              "6": 202,
+              "7": 41,
+              "8": 122,
+              "9": 64,
+              "10": 12,
+              "11": 77,
+              "12": 26,
+              "13": 427,
+              "14": 1,
+              "15": 114,
+              "16": 2,
+              "18": 392,
+              "19": 2,
+              "20": 1,
+              "21": 24,
+              "22": 31,
+              "23": 9,
+              "24": 6,
+              "25": 5,
+              "26": 5,
+              "27": 315,
+              "28": 289,
+              "29": 45
+            },
+            "maxCount": 4492
+          },
+          "quereinstieg": {
+            "counts": {
+              "false": 4279,
+              "true": 213
+            },
+            "maxCount": 4492
+          },
+          "arbeitszeit": {
+            "counts": {
+              "ho": 2,
+              "mj": 10,
+              "snw": 15,
+              "tz": 836,
+              "vz": 4102
+            },
+            "maxCount": 4492
+          },
+          "eintrittsdatum": {
+            "counts": {
+              "10_01_01-now": 4163,
+              "26_08_01-26_09_01": 281,
+              "26_09_01-26_10_01": 111,
+              "26_10_01-26_11_01": 53,
+              "26_11_01-26_12_01": 9,
+              "26_12_01-27_01_01": 8,
+              "27_01_01-27_02_01": 17,
+              "27_04_01-27_05_01": 1,
+              "27_05_01-27_06_01": 4,
+              "27_08_01-27_09_01": 16,
+              "27_09_01-27_10_01": 23,
+              "27_10_01-27_11_01": 1
+            },
+            "maxCount": 4492
+          },
+          "zeitarbeit": {
+            "counts": {
+              "false": 4243,
+              "true": 249
+            },
+            "maxCount": 4492
+          },
+          "topberufsfeld": {
+            "counts": {
+              "Bauplanung und -überwachung, Architektur": 2376,
+              "Technisches Zeichnen, Konstruktion und Modellbau": 387,
+              "Hochbau": 348,
+              "Unternehmensorganisation und -strategie": 199,
+              "Softwareentwicklung und Programmierung": 105,
+              "Ver- und Entsorgung": 106,
+              "Innenarchitektur, Raumausstattung": 22,
+              "Elektrotechnik": 141,
+              "Produkt- und Industriedesign": 4,
+              "Gebäudetechnik": 44,
+              "Klempnerei, Sanitär-, Heizungs- und Klimatechnik": 100,
+              "Informatik": 63,
+              "IT-Netzwerktechnik, -Administration, -Organisation": 59,
+              "Technische Forschung und Entwicklung": 18,
+              "Geologie, Geografie und Meteorologie": 5,
+              "Immobilienwirtschaft und Facility-Management": 23,
+              "IT-Systemanalyse, -Anwendungsberatung und -Vertrieb": 33,
+              "Tiefbau": 44,
+              "Rechtsberatung, -sprechung und -ordnung": 31,
+              "Umweltschutztechnik": 4
+            },
+            "scores": {
+              "Bauplanung und -überwachung, Architektur": 239325,
+              "Technisches Zeichnen, Konstruktion und Modellbau": 11068,
+              "Hochbau": 3298,
+              "Unternehmensorganisation und -strategie": 686,
+              "Softwareentwicklung und Programmierung": 625,
+              "Ver- und Entsorgung": 386,
+              "Innenarchitektur, Raumausstattung": 361,
+              "Elektrotechnik": 175,
+              "Produkt- und Industriedesign": 115,
+              "Gebäudetechnik": 93,
+              "Klempnerei, Sanitär-, Heizungs- und Klimatechnik": 58,
+              "Informatik": 50,
+              "IT-Netzwerktechnik, -Administration, -Organisation": 43,
+              "Technische Forschung und Entwicklung": 37,
+              "Geologie, Geografie und Meteorologie": 29,
+              "Immobilienwirtschaft und Facility-Management": 28,
+              "IT-Systemanalyse, -Anwendungsberatung und -Vertrieb": 23,
+              "Tiefbau": 16,
+              "Rechtsberatung, -sprechung und -ordnung": 13,
+              "Umweltschutztechnik": 12
+            },
+            "maxCount": 4492
+          }
+        }
+      }
+    }
+  },
+  "toolCalls": [
+    {
+      "name": "esco_search_occupation",
+      "input": {
+        "query": "architect"
+      }
+    },
+    {
+      "name": "esco_get_occupation",
+      "input": {
+        "uri": "http://data.europa.eu/esco/occupation/8c3f536e-ba66-4321-ba40-363dc39f129b"
+      }
+    }
+  ],
+  "cachedResponse": "{\"escoUri\": \"http://data.europa.eu/esco/occupation/8c3f536e-ba66-4321-ba40-363dc39f129b\", \"escoTitle\": \"architect\", \"category\": \"Architecture and Construction\", \"desc\": \"Architects investigate, design, and oversee the construction and development of buildings, urban spaces, infrastructure projects, and social spaces. They design in accordance with the surroundings and regulations applicable in specific geographic areas, taking into account factors that include function, aesthetics, costs, and public health and safety. They are aware of social contexts and environmental factors, which include the relationships between people and buildings, and buildings and the environment. They engage in multidisciplinary projects aimed at developing the social fabric of a geographic area and advancing in social urbanism projects.\", \"descDe\": null, \"nameDe\": null, \"skills\": [{\"name\": \"architectural design\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"design buildings\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"create architectural sketches\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"develop architectural plans\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"use CAD software\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"draw blueprints\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"meet building regulations\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"building codes\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"zoning codes\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"urban planning\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"design open spaces\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"design spatial layout of outdoor areas\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"integrate engineering principles in architectural design\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"relationship between buildings, people and the environment\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"satisfy aesthetic requirements\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"satisfy technical requirements\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"provide cost benefit analysis reports\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"execute feasibility study\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"advise on building matters\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}, {\"name\": \"negotiate with stakeholders\", \"nameDe\": null, \"provenance\": \"taxonomy\", \"evidence\": null}], \"postings\": null, \"sources\": [{\"type\": \"esco\", \"title\": \"architect\", \"url\": \"https://esco.ec.europa.eu/en/classification/occupation?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Foccupation%2F8c3f536e-ba66-4321-ba40-363dc39f129b\"}]}",
+  "expectations": [
+    {
+      "type": "routeWouldPersist"
+    },
+    {
+      "type": "maxProvenanceCount",
+      "value": {
+        "provenance": "taxonomy",
+        "n": 20
+      }
+    }
+  ]
+}

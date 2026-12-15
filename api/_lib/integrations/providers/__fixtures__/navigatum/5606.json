@@ -1,0 +1,8 @@
+{
+  "_fixture": "NavigaTUM location response for a BUILDING id. Data © NavigaTUM contributors, ODbL 1.0. SYNTHETIC. Proves a non-room answer is skipped, not written.",
+  "_synthetic": true,
+  "id": "5606",
+  "type": "building",
+  "type_common_name": "Gebäude",
+  "name": "5606 (MW Gebäude)"
+}

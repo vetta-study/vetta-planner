@@ -1,0 +1,288 @@
+{
+  "rulesConfig": {
+    "configVersion": 1,
+    "minTotalEC": 120,
+    "maxTotalEC": 120,
+    "maxTotalECHard": 124,
+    "maxTotalECAdvice": 122,
+    "y1Only": false,
+    "quarterLabel": "Sem",
+    "categoryMinimums": [
+      {
+        "category": "mastermodule",
+        "label": "Master's modules",
+        "min": 60
+      },
+      {
+        "category": "ergaenzungen",
+        "label": "Supplementary modules",
+        "min": 9
+      },
+      {
+        "category": "hochschulpraktika",
+        "label": "Lab courses",
+        "min": 8
+      },
+      {
+        "category": "forschungspraxis",
+        "label": "Research practice",
+        "min": 11,
+        "max": 11
+      },
+      {
+        "category": "schluesselkompetenzen",
+        "label": "Key skills",
+        "min": 2
+      },
+      {
+        "category": "thesis",
+        "label": "Thesis",
+        "min": 30,
+        "max": 30
+      }
+    ],
+    "quarterOverloadEC": 35,
+    "quarterUnderloadEC": 25,
+    "aiHeuristics": {
+      "targetPeriod": 3,
+      "targetPeriodFloorEc": 30,
+      "defaultPeriodEc": 12,
+      "ecBandBufferEc": 8
+    },
+    "search": {
+      "enabled": false,
+      "weights": {
+        "tags": 3
+      }
+    },
+    "moduleColumnMinTotal": 60,
+    "moduleColumnDeadlineQuarter": 2,
+    "moduleColumns": [
+      {
+        "key": "GESAMT",
+        "n": 1,
+        "track": "GESAMT",
+        "label": "Overall System",
+        "min": 5,
+        "max": null
+      },
+      {
+        "key": "ANTRIEB",
+        "n": 2,
+        "track": "ANTRIEB",
+        "label": "Propulsion Systems",
+        "min": 5,
+        "max": null
+      },
+      {
+        "key": "FLUID",
+        "n": 3,
+        "track": "FLUID",
+        "label": "Fluid Dynamics & Aerodynamics",
+        "min": 5,
+        "max": null
+      },
+      {
+        "key": "STRUKTUR",
+        "n": 4,
+        "track": "STRUKTUR",
+        "label": "Structure",
+        "min": 5,
+        "max": null
+      },
+      {
+        "key": "DYNAMIK",
+        "n": 5,
+        "track": "DYNAMIK",
+        "label": "Dynamics and Control",
+        "min": 5,
+        "max": null
+      },
+      {
+        "key": "STUDSPEZ",
+        "n": 6,
+        "track": "STUDSPEZ",
+        "label": "Degree Program-specific Selection",
+        "min": 0,
+        "max": 35
+      },
+      {
+        "key": "FLEX",
+        "n": 7,
+        "track": null,
+        "label": "Engineering Flexibilization",
+        "min": 0,
+        "max": 15
+      }
+    ],
+    "i18n": {
+      "de": {
+        "categoryMinimums": [
+          {
+            "category": "mastermodule",
+            "label": "Mastermodule"
+          },
+          {
+            "category": "ergaenzungen",
+            "label": "Ergänzungsmodule"
+          },
+          {
+            "category": "hochschulpraktika",
+            "label": "Laborpraktika"
+          },
+          {
+            "category": "forschungspraxis",
+            "label": "Forschungspraxis"
+          },
+          {
+            "category": "schluesselkompetenzen",
+            "label": "Schlüsselkompetenzen"
+          },
+          {
+            "category": "thesis",
+            "label": "Abschlussarbeit"
+          }
+        ],
+        "moduleColumns": [
+          {
+            "key": "GESAMT",
+            "label": "Gesamtsystem"
+          },
+          {
+            "key": "ANTRIEB",
+            "label": "Antriebssysteme"
+          },
+          {
+            "key": "FLUID",
+            "label": "Fluiddynamik und Aerodynamik"
+          },
+          {
+            "key": "STRUKTUR",
+            "label": "Struktur"
+          },
+          {
+            "key": "DYNAMIK",
+            "label": "Dynamik und Regelung"
+          },
+          {
+            "key": "STUDSPEZ",
+            "label": "Studiengangsspezifische Auswahl"
+          },
+          {
+            "key": "FLEX",
+            "label": "Technische Flexibilisierung"
+          }
+        ]
+      }
+    },
+    "planStructure": {
+      "modes": [
+        "fullTime",
+        "partTime",
+        "custom"
+      ],
+      "baseCount": 4,
+      "partTimeCount": 8,
+      "customMin": 4,
+      "customMax": 12,
+      "splittableCourseCodes": [
+        "THESIS"
+      ]
+    },
+    "advisorRosterMode": "all_plans",
+    "timetable": {
+      "slotsPerYear": 2
+    },
+    "personalCalendar": {
+      "hosts": [
+        "campus.tum.de"
+      ],
+      "maxEvents": 3000
+    }
+  },
+  "featureFlags": {
+    "configVersion": 1,
+    "hideReviewDecisions": true,
+    "hideCoachAI": true,
+    "hideChat": true,
+    "hideInbox": true,
+    "hideSubmit": true,
+    "softTheme": true,
+    "corporateTheme": true,
+    "demo": false,
+    "moduleColumnsPage": true,
+    "bilingualDe": true,
+    "prereqsEnforced": false,
+    "aiInBrowse": true,
+    "multiSemester": true,
+    "advisorRecovery": true,
+    "timetable": true,
+    "timetableCatalogue": false,
+    "calendarFeed": false,
+    "integrations": true,
+    "personalCalendarImport": true,
+    "publicApi": true,
+    "studyguide": true,
+    "archiveOfferings": true,
+    "catalogueDbMaster": false,
+    "studyguideProgrammes": false,
+    "studyguideYears": true,
+    "lti": false
+  },
+  "displayConfig": {
+    "configVersion": 1,
+    "termScheme": {
+      "count": 4,
+      "label": "Sem",
+      "labels": [
+        "WS (Sem 1)",
+        "SS (Sem 2)",
+        "WS (Sem 3)",
+        "SS (Sem 4)"
+      ],
+      "y1y2Split": true
+    },
+    "categoryLabels": {
+      "mastermodule": "Master's modules",
+      "ergaenzungen": "Supplementary modules",
+      "hochschulpraktika": "Lab courses",
+      "forschungspraxis": "Research practice",
+      "schluesselkompetenzen": "Key skills",
+      "thesis": "Thesis"
+    },
+    "categoryColors": {
+      "mastermodule": "cyan",
+      "ergaenzungen": "purple",
+      "hochschulpraktika": "warn",
+      "forschungspraxis": "me",
+      "schluesselkompetenzen": "custom",
+      "thesis": "ppd"
+    },
+    "thesisName": "Masterarbeit",
+    "aiPromptVocab": {
+      "termWord": "semester",
+      "trackWord": "pillar"
+    },
+    "i18n": {
+      "de": {
+        "categoryLabels": {
+          "mastermodule": "Mastermodule",
+          "ergaenzungen": "Ergänzungsmodule",
+          "hochschulpraktika": "Laborpraktika",
+          "forschungspraxis": "Forschungspraxis",
+          "schluesselkompetenzen": "Schlüsselkompetenzen",
+          "thesis": "Abschlussarbeit"
+        },
+        "termScheme": {
+          "labels": [
+            "WS (1. Semester)",
+            "SS (2. Semester)",
+            "WS (3. Semester)",
+            "SS (4. Semester)"
+          ]
+        },
+        "thesisName": "Masterarbeit"
+      }
+    }
+  }
+}

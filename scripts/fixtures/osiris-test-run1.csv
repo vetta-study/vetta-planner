@@ -1,0 +1,5 @@
+Code	Name	Credits	Period	Type	Track	Profile	Description	StudyGuide
+AETEST1001	Test Aerodynamics Fundamentals	3	1	core	AWE		Introductory coverage of lift, drag, and boundary layer theory for fixed-wing aircraft.	https://studyguide.tudelft.nl/AETEST1001
+AETEST1002	Test Flight Dynamics	4	2	core	CO		Classical flight mechanics: equations of motion, stability derivatives, and trim analysis.	https://studyguide.tudelft.nl/AETEST1002
+AETEST1003	Test Propulsion Systems	3	1	profile	FPP	SP	Gas turbine cycles, thrust generation, and propulsion system integration for aerospace vehicles.	https://studyguide.tudelft.nl/AETEST1003
+AETEST1004	Test Structures Lab	4	3	elective			Hands-on composite layup and structural testing lab covering strain gauges and failure modes.	https://studyguide.tudelft.nl/AETEST1004

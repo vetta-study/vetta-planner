@@ -1,0 +1,193 @@
+{
+  "id": "tud-13-coach-mode-overload-fix",
+  "description": "TU Delft ASM/CFD student, coach mode (\"Ask AI to fix this\") instead of the auto-suggest path. Regression guard for 'coach mode is never exercised by the harness' — eval-suggestions.mjs previously hardcoded mode:\"suggest\" for every live call, so a coach-only regression (COACH_TOOL_NAMES, coach's system-prompt persona block, its higher maxHops) reached CI as an unexercised gap. MODE_CONFIG.coach is verify:true with the same {courses,remove,move} output shape as suggest, so the SAME grader (verifySuggestions) applies unchanged; the only harness change needed was the mode/modeConfig passthrough in getResponseText.",
+  "tenant": "tudelft",
+  "tenantId": null,
+  "mode": "coach",
+  "request": "Q1 is light on EC, can you fix that for me?",
+  "plan": [
+    {
+      "course": {
+        "code": "AE0001",
+        "name": "AE Core",
+        "ec": 6,
+        "quarters": [1],
+        "span": 1,
+        "type": "core",
+        "category": "core",
+        "prereqs": [],
+        "tags": [],
+        "tracks": ["ASM"]
+      },
+      "assignedQ": 1,
+      "displayType": "core"
+    },
+    {
+      "course": {
+        "code": "AEPPD1",
+        "name": "PPD 1",
+        "ec": 4,
+        "quarters": [1],
+        "span": 1,
+        "type": "elective",
+        "category": "ppd",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL1",
+        "name": "FILL1",
+        "ec": 10,
+        "quarters": [3],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL2",
+        "name": "FILL2",
+        "ec": 10,
+        "quarters": [3],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL3",
+        "name": "FILL3",
+        "ec": 10,
+        "quarters": [3],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL4",
+        "name": "FILL4",
+        "ec": 10,
+        "quarters": [3],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "FILL5",
+        "name": "FILL5",
+        "ec": 4,
+        "quarters": [3],
+        "span": 1,
+        "type": "elective",
+        "category": "elective",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    }
+  ],
+  "rulesConfig": {
+    "minTotalEC": 60,
+    "maxTotalEC": 65,
+    "ppdMin": 4,
+    "ppdMax": 12,
+    "quarterLabel": "Q"
+  },
+  "allCourses": [
+    {
+      "code": "AE0001",
+      "name": "AE Core",
+      "ec": 6,
+      "quarters": [1],
+      "span": 1,
+      "type": "core",
+      "category": "core",
+      "prereqs": [],
+      "tags": [],
+      "tracks": ["ASM"]
+    },
+    {
+      "code": "AEPPD1",
+      "name": "PPD 1",
+      "ec": 4,
+      "quarters": [1],
+      "span": 1,
+      "type": "elective",
+      "category": "ppd",
+      "prereqs": [],
+      "tags": []
+    },
+    {
+      "code": "AE1101",
+      "name": "Aerodynamics I",
+      "ec": 6,
+      "quarters": [1],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": ["aerodynamics", "cfd"]
+    },
+    {
+      "code": "AE1109",
+      "name": "Autonomous Systems",
+      "ec": 5,
+      "quarters": [1],
+      "span": 1,
+      "type": "elective",
+      "category": "elective",
+      "prereqs": [],
+      "tags": ["ML", "controls"]
+    }
+  ],
+  "intent": {
+    "trackCode": "ASM",
+    "profileCode": "MM",
+    "interests": "aerodynamics, CFD",
+    "ambitions": "Become an aerodynamics engineer",
+    "skills": "Python, CFD basics",
+    "trackName": "Aerospace Structures & Materials",
+    "profileName": "Multidisciplinary"
+  },
+  "track": "ASM",
+  "profile": "MM",
+  "promptOpts": {
+    "tenantName": "TU Delft",
+    "trackName": "Aerospace Structures & Materials",
+    "profileName": "Multidisciplinary"
+  },
+  "cachedResponse": "{\"reasoning\":\"AE1101 fills Q1's shortfall and matches your aerodynamics/CFD interest.\",\"courses\":[{\"code\":\"AE1101\",\"reason\":\"Fixes Q1 underload, matches aerodynamics/CFD interest\"}],\"remove\":[]}",
+  "expectations": [
+    { "type": "verifierOk" },
+    { "type": "noUnknownCodes" },
+    { "type": "mustIncludeCode", "value": "AE1101" },
+    { "type": "maxEC", "value": 65 }
+  ]
+}

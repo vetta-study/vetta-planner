@@ -1,0 +1,11 @@
+{
+  "_fixture": "NavigaTUM location response. Data © NavigaTUM contributors, ODbL 1.0. SYNTHETIC sparse answer (no coordinates, no computed props): a room NavigaTUM knows by name only.",
+  "_synthetic": true,
+  "id": "0101.01.100",
+  "type": "room",
+  "type_common_name": "Seminarraum",
+  "name": "0101.01.100 (Seminarraum 100)",
+  "parents": ["root", "stammgelaende", "0101"],
+  "parent_names": ["Standorte", "Stammgelände", "Hauptgebäude"],
+  "props": { "computed": [] }
+}

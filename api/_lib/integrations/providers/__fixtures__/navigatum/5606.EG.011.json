@@ -1,0 +1,19 @@
+{
+  "_fixture": "NavigaTUM location response, shape per https://nav.tum.de/api (v2 /api/locations/<id>). Data © NavigaTUM contributors, ODbL 1.0 — https://github.com/TUM-Dev/NavigaTUM. SYNTHETIC: composed from the documented shape, not recorded (no network in the build sandbox); replace with a recording per docs/integrations/03-spec.md §I2b.",
+  "_synthetic": true,
+  "id": "5606.EG.011",
+  "type": "room",
+  "type_common_name": "Hörsaal",
+  "name": "5606.EG.011 (MW 0001, Rudolf-Diesel-Hörsaal)",
+  "parents": ["root", "garching", "mw", "5606"],
+  "parent_names": ["Standorte", "Garching Forschungszentrum", "Fakultät für Maschinenwesen", "MW Gebäude (Maschinenwesen)"],
+  "props": {
+    "computed": [
+      { "name": "Raumkennung", "text": "5606.EG.011" },
+      { "name": "Architekten-Name", "text": "0001@5606" },
+      { "name": "Sitzplätze", "text": "340 Sitzplätze" },
+      { "name": "Adresse", "text": "Boltzmannstr. 15, 85748 Garching b. München" }
+    ]
+  },
+  "coords": { "lat": 48.2662513, "lon": 11.6680147, "source": "navigatum" }
+}

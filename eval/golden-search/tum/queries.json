@@ -1,0 +1,899 @@
+[
+  {
+    "id": "tum-sota-01-stromungsmechanik-umlaut",
+    "query": "Strömungsmechanik",
+    "lang": "de",
+    "type": "compound",
+    "judgements": {
+      "MW0305": 3, "MW0685": 3, "MW1846": 3, "IN2186": 3, "MW1628": 3, "MW2452": 3, "BGU41021": 3,
+      "MW0147": 2, "MW2134": 2, "MW0376": 2, "ED140002": 2, "MW0696": 2, "MW0416": 2, "MW0357": 2,
+      "MW0798": 2, "MW0595": 2, "MW0210": 2, "ED140016": 2, "MW0470": 2,
+      "MW0007": 1, "MW0143": 1, "MW0050": 1, "MW2453": 1, "LRG2700": 1, "MW2123": 1, "MW2048": 1
+    },
+    "notes": "07 §2.4 row 1 (fluid mechanics). 3 = Strömungsmechanik/fluid mechanics is the course's subject. BGU41021 (Advanced Fluid Mechanics, column 7) judged 2026-10-09; #245 missed it."
+  },
+  {
+    "id": "tum-sota-02-stromungsmechanik-no-umlaut",
+    "query": "Stromungsmechanik",
+    "lang": "de",
+    "type": "typo",
+    "judgements": {
+      "MW0305": 3, "MW0685": 3, "MW1846": 3, "IN2186": 3,
+      "MW1628": 2, "MW2452": 2, "MW0147": 2, "MW2134": 2, "MW0376": 2, "ED140002": 2, "MW0696": 2
+    },
+    "notes": "07 §2.4 row 2: the umlaut typed as plain o. Targets are the four courses whose German title says Strömungsmechanik."
+  },
+  {
+    "id": "tum-sota-03-stroemung-ascii",
+    "query": "stroemung",
+    "lang": "de",
+    "type": "typo",
+    "judgements": {
+      "MW0595": 3, "MW2366": 3, "MW0050": 3, "ED140027": 3, "ED140026": 3, "ED140016": 3, "MW0305": 3,
+      "MW1846": 3, "MW2048": 3, "ED140018": 3, "MW0470": 3, "MW0685": 3, "IN2186": 3, "MW2078": 3,
+      "MW0416": 3, "MW0147": 3,
+      "MW0288": 2, "MW0357": 2, "MW0183": 2, "MW0174": 2, "MW1277": 2
+    },
+    "notes": "07 §2.4 row 3: German ASCII transliteration oe for ö. Targets = German title contains Strömung(en)."
+  },
+  {
+    "id": "tum-sota-04-uebung",
+    "query": "übung",
+    "lang": "de",
+    "type": "topic",
+    "judgements": {},
+    "notes": "07 §2.4 tokenizer probe. No course is about the word 'Übung' (exercise session); scored only for zero-result rate — nDCG/recall skip a query with no relevant course."
+  },
+  {
+    "id": "tum-sota-05-grosse-fur",
+    "query": "Größe für",
+    "lang": "de",
+    "type": "topic",
+    "judgements": {},
+    "notes": "07 §2.4 tokenizer probe (ß plus the stopword für). No topical intent; scored only for zero-result rate."
+  },
+  {
+    "id": "tum-sota-06-kunstliche-intelligenz",
+    "query": "künstliche Intelligenz",
+    "lang": "de",
+    "type": "topic",
+    "judgements": {
+      "ED150049": 3, "ED110071": 3, "MW2455": 3, "ED140005": 3,
+      "MW1339": 2, "ED160024": 2, "MW2450": 2, "ED160003": 2, "LRG1500": 2, "MW2435": 2, "MW2451": 2, "EI7383": 2,
+      "MW2133": 1, "ED110177": 1,
+      "IN2406": 3, "IN3150": 3, "ED110156": 3, "EI04016": 2, "IN2346": 2, "IN2298": 2, "CIT433037": 2, "SOT86081": 2, "EI71107": 1
+    },
+    "notes": "07 §2.4 row. 3 = AI named in the title; 2 = machine-learning course. Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-sota-07-strukturmechanik",
+    "query": "Strukturmechanik",
+    "lang": "de",
+    "type": "compound",
+    "judgements": {
+      "ED140020": 3, "ED160053": 3,
+      "MW0063": 2, "MW1268": 2, "MW0612": 2, "MW2121": 2, "MW0850": 2, "MW2368": 2, "MW1393": 2, "MW0620": 2,
+      "ED110174": 2, "MW0283": 2,
+      "MW2335": 1, "MW2326": 1, "MW2324": 1, "ED110173": 1, "MW1995": 1,
+      "BV010010": 2, "BV010023": 1
+    },
+    "notes": "07 §2.4 row (structural mechanics). No TUM title says Strukturmechanik; beam theory and structural dynamics are the closest, FE/structures courses are strongly related. Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-sota-08-leichtbau",
+    "query": "Leichtbau",
+    "lang": "de",
+    "type": "crosslingual",
+    "judgements": {
+      "MW0283": 3,
+      "MW0063": 2, "MW1268": 2, "MW1393": 2, "ED110173": 2, "MW2471": 2, "MW1394": 2,
+      "IN2373": 1, "ED160058": 1, "ED170021": 1, "ED170020": 1, "MW1384": 1
+    },
+    "notes": "07 §2.4 row (lightweight design). MW0283 is 'Light Weight Structures' in English; aerospace structures and composites are lightweight construction."
+  },
+  {
+    "id": "tum-sota-09-lightweight-design",
+    "query": "lightweight design",
+    "lang": "en",
+    "type": "crosslingual",
+    "judgements": {
+      "MW0283": 3,
+      "MW0063": 2, "MW1268": 2, "MW1393": 2, "ED110173": 2, "MW2471": 2, "MW1394": 2,
+      "IN2373": 1, "ED160058": 1, "ED170021": 1, "ED170020": 1, "MW1384": 1
+    },
+    "notes": "07 §2.4 row: the English query misses 'Light Weight Structures' because the title splits 'light weight'."
+  },
+  {
+    "id": "tum-sota-10-courses-about-sustainability",
+    "query": "courses about sustainability",
+    "lang": "en",
+    "type": "nl",
+    "judgements": {
+      "LRG6002": 3, "ED150024": 3, "ED170020": 3, "ED150013": 3, "ED160064": 3,
+      "CLA31900": 2,
+      "ED150021": 1, "ED110097": 1, "LRG6003": 1, "ED150025": 1, "MW1977": 1, "ED140009": 1,
+      "MGT001348": 1, "WIB04004": 1, "SOT86081": 1
+    },
+    "notes": "07 §2.4 row: strict AND demanded 'course' and 'about'. 3 = sustainability/nachhaltig in the title. Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-sota-11-machine-learning-for-aircraft",
+    "query": "machine learning for aircraft",
+    "lang": "en",
+    "type": "nl",
+    "judgements": {
+      "ED110177": 2,
+      "MW2435": 1, "MW2450": 1, "ED170001": 1, "ED110067": 1, "MW2451": 1, "ED160003": 1, "ED140005": 1,
+      "EI04016": 1, "IN2346": 1, "IN2298": 1, "ED130013": 1
+    },
+    "notes": "07 §2.4 row. No TUM course combines both; Aircraft Design Advanced covers AI models in aircraft design. Automotive Air Conditioning (MW0187) is 0. Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-sota-12-how-do-rockets-work",
+    "query": "how do rockets work",
+    "lang": "en",
+    "type": "nl",
+    "judgements": {
+      "ED110113": 3, "ED110095": 3, "ED110115": 3,
+      "ED110094": 2, "ED110093": 2, "ED110162": 2, "ED110129": 2, "ED110092": 2, "MW2293": 2, "ED110171": 2,
+      "MW2311": 2, "ED110098": 2,
+      "ED110185": 1, "LRG2700": 1
+    },
+    "notes": "07 §2.4 row. Sociology of Work (POL70041) and Politics for Rocket Scientists (POL00011) are 0."
+  },
+  {
+    "id": "tum-sota-13-mw-0007-split-code",
+    "query": "MW 0007",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "MW0007": 3 },
+    "notes": "07 §2.4 row: a code typed with a space returned the wrong course (MW2315) through fuzzy digits."
+  },
+  {
+    "id": "tum-sota-14-ki",
+    "query": "KI",
+    "lang": "de",
+    "type": "topic",
+    "judgements": {
+      "ED150049": 3, "ED110071": 3, "MW2455": 3, "ED140005": 3,
+      "MW1339": 2, "ED160024": 2, "MW2450": 2, "ED160003": 2, "LRG1500": 2, "MW2435": 2, "MW2451": 2, "EI7383": 2,
+      "MW2133": 1, "ED110177": 1,
+      "IN2406": 3, "IN3150": 3, "ED110156": 3, "EI04016": 2, "IN2346": 2, "IN2298": 2, "CIT433037": 2, "SOT86081": 2, "EI71107": 1
+    },
+    "notes": "07 §2.4 row: KI = Künstliche Intelligenz. Kinematics / Kinetic Theory are 0. Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-sota-15-dynamics",
+    "query": "dynamics",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "MW2098": 3, "MA3080": 3, "ED150046": 3, "MW2252": 3, "ED110069": 3, "MW2373": 3, "LRG1001": 3,
+      "MW0833": 3, "MW0867": 3, "ED160053": 3, "MW1402": 3, "MW1860": 3,
+      "MW2395": 2, "ED110187": 2, "ED110193": 2, "MW0357": 2, "MW2134": 2, "ED110189": 2, "ED110185": 2,
+      "MW1628": 1, "MW0210": 1, "MW0690": 1, "ED110162": 1,
+      "EI70120": 3
+    },
+    "notes": "07 §2.4 row: Applied CFD ranked first only through the cfd -> computational fluid dynamics expansion. Dynamics-titled courses are 3; CFD courses 1. Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-sota-16-cfd",
+    "query": "CFD",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "MW1628": 3, "MW0210": 3, "MW0690": 3, "ED110162": 3, "IN2186": 3, "MW1846": 3, "MW2134": 3,
+      "MW1277": 2, "MW2048": 2, "MW0470": 2, "MW2453": 2, "MW0696": 2, "MW2133": 2, "ED140016": 2, "MW2452": 2,
+      "MW0147": 2,
+      "MW0357": 1, "MW2123": 1
+    },
+    "notes": "07 §2.4 row (scores in the thousands). 3 = CFD or computational fluid dynamics in the title."
+  },
+  {
+    "id": "tum-sota-17-ai",
+    "query": "AI",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "ED150049": 3, "ED110071": 3, "MW2455": 3, "ED140005": 3,
+      "MW1339": 2, "ED160024": 2, "MW2450": 2, "ED160003": 2, "LRG1500": 2, "MW2435": 2, "MW2451": 2, "EI7383": 2,
+      "MW2133": 1, "ED110177": 1,
+      "IN2406": 3, "IN3150": 3, "ED110156": 3, "EI04016": 2, "IN2346": 2, "IN2298": 2, "CIT433037": 2, "SOT86081": 2, "EI71107": 1
+    },
+    "notes": "07 §2.4 row. Media production (MW2146) and Technology and Society are 0. Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-sota-18-aerodynamcis",
+    "query": "aerodynamcis",
+    "lang": "en",
+    "type": "typo",
+    "judgements": {
+      "MW0877": 3, "MW0143": 3, "MW0183": 3, "MW0415": 3, "MW0142": 3, "MW0007": 3, "MW2290": 3, "MW0174": 3,
+      "MW0258": 3,
+      "MW2123": 2, "MW1692": 2, "MW2228": 2, "MW1628": 2, "MW0357": 2, "MW0798": 2, "MW0595": 2
+    },
+    "notes": "07 §2.4 row (typo works today). Targets = aerodynamics in the title."
+  },
+  {
+    "id": "tum-sota-19-reinforcment-learning",
+    "query": "reinforcment learning",
+    "lang": "en",
+    "type": "typo",
+    "judgements": { "ED160003": 2, "MW2450": 1, "MW2455": 1 },
+    "notes": "07 §2.4 row. No TUM course is about RL; ED160003 teaches it 'specifically', two others list it. Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-sota-20-controll",
+    "query": "controll",
+    "lang": "en",
+    "type": "typo",
+    "judgements": {
+      "MW1420": 3, "MW0538": 3, "MW0573": 3, "MW0541": 3, "MW0539": 3, "MW1808": 3, "MW0838": 3, "MW0837": 3,
+      "MW2322": 3, "MW2288": 3, "EI7391": 3, "ED110136": 3,
+      "MW1340": 2, "LRG1001": 2, "MW0833": 2, "ED110069": 2, "ED110187": 2, "MW2084": 2, "LRG1366": 2, "LRG1000": 2,
+      "MW1402": 2, "MW2152": 2,
+      "EI70140": 2, "CIT433037": 2
+    },
+    "notes": "07 §2.4 row. Targets = control theory / controller courses."
+  },
+  {
+    "id": "tum-sota-21-flugregelung",
+    "query": "Flugregelung",
+    "lang": "de",
+    "type": "compound",
+    "judgements": {
+      "MW2084": 3, "MW0838": 3, "MW1402": 3, "MW0837": 3, "MW2322": 3, "LRG1366": 3,
+      "MW2282": 2, "LRG1000": 2, "ED110069": 2, "MW0833": 2, "LRG1001": 2,
+      "MW0538": 1, "MW2314": 1, "MW2406": 1
+    },
+    "notes": "07 §2.4 row (works today). Flight control."
+  },
+  {
+    "id": "tum-sota-22-satellit",
+    "query": "Satellit",
+    "lang": "de",
+    "type": "topic",
+    "judgements": {
+      "MW0229": 3, "LRG2400": 3, "ED110050": 3, "EI5028": 3, "BV450005": 3, "EI0432": 3, "EI71015": 3, "ED110131": 3,
+      "ED110105": 2, "ED110165": 2, "MW2261": 2, "ED110185": 2, "ED110186": 2,
+      "ED110178": 1,
+      "EI7342": 1
+    },
+    "notes": "07 §2.4 row (works today). 3 = satellite in the title. Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-sota-23-raumfahrt",
+    "query": "Raumfahrt",
+    "lang": "de",
+    "type": "topic",
+    "judgements": {
+      "ED110168": 3, "ED110190": 3, "ED110094": 3, "ED110171": 3, "MW2079": 3, "MW2293": 3, "ED110162": 3,
+      "ED110092": 3, "ED110093": 3, "MW2261": 3, "ED110105": 3, "ED110132": 3, "MW2311": 3, "ED110157": 3,
+      "ED110165": 3, "ED110108": 3, "ED110086": 3, "ED110158": 3, "MW2381": 3, "ED110072": 3, "ED110154": 3,
+      "MW0143": 2,
+      "MW0063": 1, "MW1268": 1, "LRG2700": 1, "ED110174": 1, "ED110184": 1, "ED110173": 1, "MW1385": 1
+    },
+    "notes": "07 §2.4 row. 3 = spaceflight-specific course; 1 = 'Luft- und Raumfahrt' (aerospace in general)."
+  },
+  {
+    "id": "tum-sota-24-verbundwerkstoffe",
+    "query": "Verbundwerkstoffe",
+    "lang": "de",
+    "type": "compound",
+    "judgements": {
+      "MW2471": 3, "MW1394": 3, "MW2075": 3, "ED110112": 3, "MW1412": 3, "MW1382": 3, "MW1392": 3, "MW1068": 3,
+      "MW1381": 3, "MW1393": 3, "MW1383": 3,
+      "MW1385": 1, "BV640007": 1, "MW2463": 1, "MW1384": 1
+    },
+    "notes": "07 §2.4 row (works today). Composite materials."
+  },
+  {
+    "id": "tum-sota-25-mw0007",
+    "query": "MW0007",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "MW0007": 3 },
+    "notes": "07 §2.4 row: exact code is pinned."
+  },
+  {
+    "id": "tum-sota-26-mw000-family",
+    "query": "MW000",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "MW0003": 3, "MW0004": 3, "MW0006": 3, "MW0007": 3 },
+    "notes": "07 §2.4 row: a code prefix lists that code family. Any MW000x course is a correct first answer."
+  },
+  {
+    "id": "tum-code-01-mw1846-lowercase",
+    "query": "mw1846",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "MW1846": 3 },
+    "notes": "Lower-case module code."
+  },
+  {
+    "id": "tum-code-02-lrg0100",
+    "query": "LRG0100",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "LRG0100": 3 },
+    "notes": "Exact module code."
+  },
+  {
+    "id": "tum-code-03-lrg-0100-split",
+    "query": "LRG 0100",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "LRG0100": 3 },
+    "notes": "Code typed with a space, as printed in some TUM PDFs."
+  },
+  {
+    "id": "tum-code-04-ed110113",
+    "query": "ED110113",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "ED110113": 3 },
+    "notes": "Exact module code (Rocket Propulsion 1)."
+  },
+  {
+    "id": "tum-code-05-in2186",
+    "query": "IN2186",
+    "lang": "en",
+    "type": "exact",
+    "judgements": { "IN2186": 3 },
+    "notes": "Exact module code from the informatics faculty."
+  },
+  {
+    "id": "tum-title-01-gas-dynamics",
+    "query": "Gas Dynamics",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "MW0357": 3 },
+    "notes": "Exact English title."
+  },
+  {
+    "id": "tum-title-02-turbulent-flows",
+    "query": "Turbulent Flows",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "MW0595": 3, "MW0470": 1, "MW2048": 1 },
+    "notes": "Exact English title."
+  },
+  {
+    "id": "tum-title-03-aircraft-design-basics",
+    "query": "Aircraft Design Basics",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "LRG0100": 3, "ED110177": 1 },
+    "notes": "Exact English title."
+  },
+  {
+    "id": "tum-title-04-applied-cfd",
+    "query": "Applied CFD",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "MW1628": 3 },
+    "notes": "Exact English title containing an acronym."
+  },
+  {
+    "id": "tum-title-05-boundary-layer-theory",
+    "query": "Boundary-Layer Theory",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "MW0798": 3 },
+    "notes": "Exact English title with a hyphen."
+  },
+  {
+    "id": "tum-title-06-rocket-propulsion-1",
+    "query": "Rocket Propulsion 1",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "ED110113": 3, "ED110095": 1 },
+    "notes": "Exact English title with a number."
+  },
+  {
+    "id": "tum-title-07-human-factors-in-aviation",
+    "query": "Human Factors in Aviation",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "MW2128": 3 },
+    "notes": "Exact English title."
+  },
+  {
+    "id": "tum-title-08-topology-optimization",
+    "query": "Topology Optimization",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "ED160015": 3 },
+    "notes": "Exact English title."
+  },
+  {
+    "id": "tum-title-09-flugzeugaerodynamik-1",
+    "query": "Flugzeugaerodynamik 1",
+    "lang": "de",
+    "type": "title",
+    "judgements": { "MW0007": 3, "MW0258": 1 },
+    "notes": "Exact German title."
+  },
+  {
+    "id": "tum-title-10-gasdynamik",
+    "query": "Gasdynamik",
+    "lang": "de",
+    "type": "title",
+    "judgements": { "MW0357": 3 },
+    "notes": "Exact German title (one compound word)."
+  },
+  {
+    "id": "tum-title-11-grenzschichttheorie",
+    "query": "Grenzschichttheorie",
+    "lang": "de",
+    "type": "title",
+    "judgements": { "MW0798": 3 },
+    "notes": "Exact German title (compound)."
+  },
+  {
+    "id": "tum-title-12-numerische-stromungsmechanik",
+    "query": "Numerische Strömungsmechanik",
+    "lang": "de",
+    "type": "title",
+    "judgements": { "MW1846": 3, "IN2186": 3, "MW1628": 1 },
+    "notes": "German title fragment shared by two CFD practicals."
+  },
+  {
+    "id": "tum-title-13-satellite-navigation",
+    "query": "Satellite Navigation",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "EI0432": 3, "EI5028": 2 },
+    "notes": "Exact English title; the Laboratory is a near-duplicate title."
+  },
+  {
+    "id": "tum-title-14-spacecraft-operations",
+    "query": "Spacecraft Operations",
+    "lang": "en",
+    "type": "title",
+    "judgements": { "ED110165": 3, "MW2261": 1 },
+    "notes": "Exact English title."
+  },
+  {
+    "id": "tum-typo-01-turbulant-flows",
+    "query": "turbulant flows",
+    "lang": "en",
+    "type": "typo",
+    "judgements": { "MW0595": 3, "MW0470": 1, "MW2048": 1 },
+    "notes": "One-letter typo in a title."
+  },
+  {
+    "id": "tum-typo-02-aeroacustics",
+    "query": "aeroacustics",
+    "lang": "en",
+    "type": "typo",
+    "judgements": { "MW1692": 3, "MW2268": 2 },
+    "notes": "Dropped letter."
+  },
+  {
+    "id": "tum-typo-03-grenzschichtheorie",
+    "query": "Grenzschichtheorie",
+    "lang": "de",
+    "type": "typo",
+    "judgements": { "MW0798": 3 },
+    "notes": "German compound with a dropped letter (tt)."
+  },
+  {
+    "id": "tum-typo-04-satelite-navigation",
+    "query": "satelite navigation",
+    "lang": "en",
+    "type": "typo",
+    "judgements": { "EI0432": 3, "EI5028": 2 },
+    "notes": "Common misspelling of satellite."
+  },
+  {
+    "id": "tum-typo-05-spacecraft-operatons",
+    "query": "spacecraft operatons",
+    "lang": "en",
+    "type": "typo",
+    "judgements": { "ED110165": 3, "MW2261": 1 },
+    "notes": "Dropped letter in the last (prefix) word."
+  },
+  {
+    "id": "tum-typo-06-aeroelastizitat",
+    "query": "Aeroelastizitat",
+    "lang": "de",
+    "type": "typo",
+    "judgements": { "MW2228": 3 },
+    "notes": "German title typed without the umlaut."
+  },
+  {
+    "id": "tum-typo-07-flugfuhrung",
+    "query": "Flugfuhrung",
+    "lang": "de",
+    "type": "typo",
+    "judgements": { "MW2237": 3 },
+    "notes": "German title (Flugführung) typed without the umlaut."
+  },
+  {
+    "id": "tum-typo-08-stromungsphysik",
+    "query": "Stromungsphysik",
+    "lang": "de",
+    "type": "typo",
+    "judgements": { "MW0416": 3 },
+    "notes": "German title word (Strömungsphysik) typed without the umlaut."
+  },
+  {
+    "id": "tum-compound-01-flugsystemdynamik",
+    "query": "Flugsystemdynamik",
+    "lang": "de",
+    "type": "compound",
+    "judgements": {
+      "MW0833": 3, "MW2252": 3,
+      "MW0837": 2, "MW0838": 2, "MW0832": 2, "MW0276": 2, "MW2237": 2, "LRG1366": 2, "MW2084": 2, "MW2322": 2,
+      "LRG1001": 2,
+      "MW1669": 1, "ED110069": 1, "MW1402": 1
+    },
+    "notes": "Flight system dynamics (the TUM chair's name): flight dynamics 3, flight control/performance/guidance 2."
+  },
+  {
+    "id": "tum-compound-02-leichtbaustrukturen",
+    "query": "Leichtbaustrukturen",
+    "lang": "de",
+    "type": "compound",
+    "judgements": {
+      "MW0283": 3,
+      "MW0063": 2, "MW1268": 2, "MW1393": 2, "ED110173": 2,
+      "MW2471": 1, "MW1394": 1
+    },
+    "notes": "Lightweight structures."
+  },
+  {
+    "id": "tum-compound-03-raumfahrtantriebe",
+    "query": "Raumfahrtantriebe",
+    "lang": "de",
+    "type": "compound",
+    "judgements": {
+      "ED110094": 3, "MW2293": 3, "ED110171": 3, "ED110092": 3, "ED110093": 3, "ED110113": 3, "ED110095": 3,
+      "ED110162": 2, "ED110115": 2,
+      "LRG2700": 1, "LRG2701": 1
+    },
+    "notes": "Space propulsion; rocket propulsion counts."
+  },
+  {
+    "id": "tum-compound-04-faserverbundwerkstoffe",
+    "query": "Faserverbundwerkstoffe",
+    "lang": "de",
+    "type": "compound",
+    "judgements": {
+      "MW1393": 3, "MW1392": 3, "MW1383": 3, "MW1068": 3, "MW2471": 3, "MW1394": 3, "MW1412": 3, "MW1382": 3,
+      "ED110112": 3, "MW1381": 3, "MW2075": 3,
+      "MW1619": 1
+    },
+    "notes": "Fibre composites: every composites course is a target."
+  },
+  {
+    "id": "tum-compound-05-satellitennavigation",
+    "query": "Satellitennavigation",
+    "lang": "de",
+    "type": "compound",
+    "judgements": { "EI0432": 3, "EI5028": 3, "ED110050": 2, "MW0836": 2, "ED110234": 1, "LRG1001": 1, "EI7342": 2 },
+    "notes": "Satellite navigation / GNSS. Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-topic-01-helicopter",
+    "query": "helicopter",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "ED110099": 3, "MW2252": 3, "ED110069": 3, "MW1402": 3, "MW2290": 3, "MW2234": 3, "MW2406": 3, "MW1397": 3,
+      "MW1450": 3,
+      "MW2128": 1
+    },
+    "notes": "Helicopter and rotorcraft courses."
+  },
+  {
+    "id": "tum-topic-02-hubschrauber",
+    "query": "Hubschrauber",
+    "lang": "de",
+    "type": "topic",
+    "judgements": {
+      "ED110099": 3, "MW2252": 3, "ED110069": 3, "MW1402": 3, "MW2290": 3, "MW2234": 3, "MW2406": 3, "MW1397": 3,
+      "MW1450": 3,
+      "MW2128": 1
+    },
+    "notes": "German twin of tum-topic-01."
+  },
+  {
+    "id": "tum-topic-03-combustion",
+    "query": "combustion",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "LRG2701": 3, "LRG2700": 3, "MW0136": 3, "ED110097": 3, "MW2138": 3,
+      "MW1182": 2, "ED110162": 2,
+      "MW0510": 1, "MW0066": 1, "ED150021": 1
+    },
+    "notes": "Combustion."
+  },
+  {
+    "id": "tum-topic-04-vibration",
+    "query": "vibration",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "MW1995": 3, "ED160053": 3, "MW2396": 3, "MW2324": 3, "MW2326": 3, "MW2327": 3,
+      "MW2325": 2, "MW0285": 2, "MW0986": 2, "MW2228": 2,
+      "MW0066": 1, "MW0010": 1,
+      "ED130006": 3
+    },
+    "notes": "Vibration / structural dynamics / vibroacoustics. Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-topic-05-schwingungen",
+    "query": "Schwingungen",
+    "lang": "de",
+    "type": "topic",
+    "judgements": {
+      "MW1995": 3, "ED160053": 3, "MW2396": 3, "MW2324": 3, "MW2326": 3, "MW2327": 3,
+      "MW2325": 2, "MW0285": 2, "MW0986": 2, "MW2228": 2,
+      "MW0066": 1, "MW0010": 1,
+      "ED130006": 3
+    },
+    "notes": "German twin of tum-topic-04 (plural, so the singular Schwingung in titles must still match). Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-topic-06-hypersonic",
+    "query": "hypersonic",
+    "lang": "en",
+    "type": "topic",
+    "judgements": { "ED140018": 3, "MW0143": 2, "MW0357": 1, "MW0415": 1, "MW2422": 1 },
+    "notes": "Hypersonic / re-entry flow."
+  },
+  {
+    "id": "tum-topic-07-wind-energy",
+    "query": "wind energy",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "MW2152": 3, "ED180012": 3, "MW2285": 3, "MW2181": 3,
+      "MW1476": 2, "MW1475": 2,
+      "MW0628": 1,
+      "EI0709": 1
+    },
+    "notes": "Wind energy. Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-topic-08-flugzeugentwurf",
+    "query": "Flugzeugentwurf",
+    "lang": "de",
+    "type": "topic",
+    "judgements": {
+      "ED110177": 3, "LRG0100": 3, "MW0265": 3,
+      "ED110169": 2, "MW2422": 2, "MW2314": 2, "MW0832": 2,
+      "ED110052": 1, "MW2221": 1
+    },
+    "notes": "Aircraft design."
+  },
+  {
+    "id": "tum-topic-09-nachhaltigkeit",
+    "query": "Nachhaltigkeit",
+    "lang": "de",
+    "type": "topic",
+    "judgements": {
+      "LRG6002": 3, "ED150024": 3, "ED170020": 3, "ED150013": 3, "ED160064": 3,
+      "CLA31900": 2,
+      "ED150021": 1, "ED110097": 1, "LRG6003": 1, "ED150025": 1, "MW1977": 1, "ED140009": 1,
+      "MGT001348": 1, "WIB04004": 1, "SOT86081": 1
+    },
+    "notes": "German twin of tum-sota-10: 07 §2.1 reports 33 hits for this word vs 1 for the English sentence. Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-topic-10-robotics",
+    "query": "robotics",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "MW2438": 3, "MW0068": 3, "ED110071": 3, "MW1860": 3, "MW2386": 3, "IN2068": 3, "LRG6600": 3, "ED110193": 3,
+      "MW2388": 3, "MW0867": 3, "MW0817": 3, "MW1022": 3, "ED160048": 3, "ED110194": 3, "LRG6301": 3, "IN2308": 3,
+      "IN2373": 3,
+      "IN2067": 3, "EI7210": 3, "IN3150": 3, "CIT433037": 3, "EI71026": 3, "IN2138": 3
+    },
+    "notes": "Robot/robotics in the title. Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-topic-11-finite-element-method",
+    "query": "finite element method",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "MW1268": 3, "MW2121": 3, "MW0620": 3, "MW2324": 3, "ED110174": 3, "MW0612": 3, "MW0682": 3, "MW2452": 3,
+      "MW1978": 3, "MW0286": 3,
+      "MW2326": 2,
+      "BV010010": 3
+    },
+    "notes": "FEM courses. Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-topic-12-optimization",
+    "query": "optimization",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "MW0085": 3, "ED160015": 3, "ED110173": 3, "MW1669": 3, "MW2249": 3, "MW0164": 3,
+      "MW2325": 2,
+      "BV010023": 3, "EI70140": 2
+    },
+    "notes": "Optimisation in the title (UK/US spelling both count). Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-topic-13-propulsion",
+    "query": "propulsion",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "MW0043": 3, "ED110113": 3, "MW0510": 3, "ED110094": 3, "ED110095": 3, "ED110093": 3, "ED110092": 3,
+      "ED110171": 3, "MW2293": 3, "MW0288": 3, "ED150014": 3, "MW0254": 3, "MW0887": 3,
+      "ED110162": 2, "ED110115": 2,
+      "MW0066": 1, "ED150013": 1
+    },
+    "notes": "Aerospace propulsion."
+  },
+  {
+    "id": "tum-cross-01-triebwerk",
+    "query": "Triebwerk",
+    "lang": "de",
+    "type": "crosslingual",
+    "judgements": {
+      "MW0887": 3, "MW0254": 3, "MW0510": 3, "MW0043": 3, "ED110231": 3, "MW0147": 3,
+      "ED110115": 2, "ED110113": 2, "ED110095": 2,
+      "LRG2700": 1, "LRG0100": 1
+    },
+    "notes": "German 'engine': English titles say propulsion / gas turbine / aero engines."
+  },
+  {
+    "id": "tum-cross-02-windkanal",
+    "query": "Windkanal",
+    "lang": "de",
+    "type": "crosslingual",
+    "judgements": { "MW2285": 3, "MW0258": 2, "MW0142": 1, "MW0174": 1, "MW0187": 1 },
+    "notes": "German 'wind tunnel'."
+  },
+  {
+    "id": "tum-cross-03-brennstoffzelle",
+    "query": "Brennstoffzelle",
+    "lang": "de",
+    "type": "crosslingual",
+    "judgements": {
+      "ED150025": 3, "ED110074": 3,
+      "ED170022": 2,
+      "ED150013": 1, "ED150042": 1, "MW0212": 1, "MW2238": 1
+    },
+    "notes": "German 'fuel cell' (singular; the titles use the plural or a compound)."
+  },
+  {
+    "id": "tum-nl-01-learn-about-satellites",
+    "query": "I want to learn about satellites",
+    "lang": "en",
+    "type": "nl",
+    "judgements": {
+      "MW0229": 3, "LRG2400": 3, "ED110050": 3, "EI5028": 3, "BV450005": 3, "EI0432": 3, "EI71015": 3, "ED110131": 3,
+      "ED110105": 2, "ED110165": 2, "MW2261": 2, "ED110185": 2, "ED110186": 2,
+      "ED110178": 1,
+      "EI7342": 1
+    },
+    "notes": "Sentence-shaped query; same relevance as tum-sota-22. Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-nl-02-what-is-aeroelasticity",
+    "query": "what is aeroelasticity",
+    "lang": "en",
+    "type": "nl",
+    "judgements": { "MW2228": 3, "MW2181": 1, "MW0183": 1 },
+    "notes": "Question-shaped query."
+  },
+  {
+    "id": "tum-nl-03-introduction-to-control-theory",
+    "query": "introduction to control theory",
+    "lang": "en",
+    "type": "nl",
+    "judgements": {
+      "MW0538": 3, "MW0573": 3,
+      "MW0837": 2, "MW1420": 2, "MW0541": 2, "MW1808": 2, "MW0539": 2,
+      "LRG1001": 1, "MW2084": 1, "ED110187": 1,
+      "EI70120": 2, "EI70140": 2
+    },
+    "notes": "Introductory control courses (Modern Control 1 / Modern Control) are the best answer. Column-7 interdisciplinary modules (#243) judged 2026-10-09."
+  },
+  {
+    "id": "tum-nl-04-kurs-uber-raumfahrtantriebe",
+    "query": "Kurs über Raumfahrtantriebe",
+    "lang": "de",
+    "type": "nl",
+    "judgements": {
+      "ED110094": 3, "MW2293": 3, "ED110171": 3, "ED110092": 3, "ED110093": 3, "ED110113": 3, "ED110095": 3,
+      "ED110162": 2, "ED110115": 2,
+      "LRG2700": 1, "LRG2701": 1
+    },
+    "notes": "German sentence with the filler word Kurs; same relevance as tum-compound-03."
+  },
+  {
+    "id": "tum-topic-14-entrepreneurship",
+    "query": "entrepreneurship",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "WI000813": 3, "ED110184": 3, "WI000285": 3, "MGT001410": 3, "MGT001348": 2, "MW2245": 2, "CIT4310006": 2, "WI001180": 1, "EI04004": 1, "MW0004": 1
+    },
+    "notes": "Column-7 coverage (2026-10-09). 3 = entrepreneur(ship) in the title; 2 = founding/business-building is the course's method (Innovation Sprint, Think.Make.Start., 6G Business Modeling); 1 = mentioned (business plans, industrial management)."
+  },
+  {
+    "id": "tum-topic-15-finance",
+    "query": "finance",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "WI000091": 3, "WI000219_E": 3, "WIB04004": 3, "WI000231": 2, "WI001083": 1, "ED110181": 1, "MW0004": 1, "WI000285": 1
+    },
+    "notes": "Column-7 coverage (2026-10-09). 3 = finance in the title; 2 = Asset Management (portfolio theory, asset pricing); 1 = finance a minor topic."
+  },
+  {
+    "id": "tum-topic-16-deep-learning",
+    "query": "deep learning",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "IN2346": 3, "IN2298": 3, "MW2451": 3, "ED140023": 3, "MW2133": 3, "EI7383": 2, "MW2435": 2, "ED160024": 1, "MW2450": 1, "ED140005": 1, "ED130013": 1, "CIT433037": 1, "EI70140": 1
+    },
+    "notes": "Column-7 coverage (2026-10-09). 3 = deep learning in the title; 2 = neural networks a main subject; 1 = neural networks one topic among several."
+  },
+  {
+    "id": "tum-topic-17-astrophysics",
+    "query": "astrophysics",
+    "lang": "en",
+    "type": "topic",
+    "judgements": {
+      "PH2058": 3, "PH2080": 3, "PH2073": 2, "PH2074": 2, "MW0403": 2, "BV610016": 1
+    },
+    "notes": "Column-7 coverage (2026-10-09). 3 = astrophysics in the title; 2 = astroparticle physics, Stars and Cosmos; 1 = geodetic astronomy."
+  },
+  {
+    "id": "tum-cross-04-fernerkundung",
+    "query": "Fernerkundung",
+    "lang": "de",
+    "type": "crosslingual",
+    "judgements": {
+      "BGU31006": 3, "BGU48036": 3, "ED110167": 3, "ED110172": 3, "ED110170": 2, "ED110183": 2, "ED110156": 2, "BV450005": 2, "SOT86081": 1, "ED110178": 1, "ED110014": 1
+    },
+    "notes": "Column-7 coverage (2026-10-09). German for remote sensing. 3 = remote sensing in the title; 2 = SAR / Earth-observation analysis / altimetry; 1 = uses EO data."
+  },
+  {
+    "id": "tum-cross-05-batterie",
+    "query": "Batterie",
+    "lang": "de",
+    "type": "crosslingual",
+    "judgements": {
+      "EI7310": 3, "EI7442": 3, "EI0611": 2, "EI73631": 2, "EI74491": 2, "MW2430": 2, "EI71107": 2, "ED150044": 1, "ED170022": 1, "MW1633": 1, "MW2392": 1, "MW2425": 1
+    },
+    "notes": "Column-7 coverage (2026-10-09). 3 = battery systems in the title; 2 = batteries / Li-ion cells a main subject; 1 = batteries mentioned (EV design, electrochemistry, storage)."
+  },
+  {
+    "id": "tum-constraint-01-cfd-praktikum",
+    "query": "CFD Praktikum",
+    "lang": "de",
+    "type": "constraint",
+    "judgements": {
+      "IN2186": 3, "MW1846": 3, "ED110162": 3,
+      "MW1277": 2, "MW2133": 2,
+      "MW2268": 1, "MW1628": 1, "MW0210": 1
+    },
+    "notes": "Topic + course format (lab course). Not gated (S4a territory); reported for information."
+  },
+  {
+    "id": "tum-constraint-02-propulsion-5-ec",
+    "query": "propulsion 5 EC",
+    "lang": "en",
+    "type": "constraint",
+    "judgements": {
+      "MW0043": 3, "ED110113": 3, "MW0510": 3, "ED110094": 3, "ED110095": 3,
+      "ED110093": 1, "ED110092": 1, "ED110171": 1, "MW2293": 1, "MW0288": 1, "ED150014": 1, "MW0887": 1, "MW0254": 1
+    },
+    "notes": "Topic + credit constraint: 5-EC propulsion courses are 3, other propulsion courses 1. Not gated."
+  }
+]

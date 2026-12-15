@@ -1,0 +1,485 @@
+{
+  "id": "tum-13-part-time-split-thesis",
+  "description": "TUM sandbox part-time, periodCount=8, Masterarbeit SPLIT across Sem 7-8 (entry.spanOverride=2 plus splitCourseCodes for the live path). First golden case anywhere that exercises the split: ecInQuarter reads course.span, so a split thesis must be seen as 15+15 EC across two semesters rather than 30 in one, and the AI must still not propose moving it.",
+  "tenant": "tum-sandbox",
+  "tenantId": null,
+  "periodCount": 8,
+  "plan": [
+    {
+      "course": {
+        "code": "MW9000",
+        "name": "Masterarbeit",
+        "ec": 30,
+        "quarters": [
+          3,
+          4
+        ],
+        "span": 1,
+        "type": "core",
+        "category": "thesis",
+        "prereqs": [],
+        "tags": [],
+        "tracks": [
+          "ASM"
+        ]
+      },
+      "assignedQ": 7,
+      "displayType": "core",
+      "spanOverride": 2
+    },
+    {
+      "course": {
+        "code": "PT01",
+        "name": "Mastermodul 1",
+        "ec": 10,
+        "quarters": [
+          1,
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 1,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "PT02",
+        "name": "Mastermodul 2",
+        "ec": 10,
+        "quarters": [
+          2,
+          4
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 2,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "PT03",
+        "name": "Mastermodul 3",
+        "ec": 10,
+        "quarters": [
+          1,
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 3,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "PT04",
+        "name": "Mastermodul 4",
+        "ec": 10,
+        "quarters": [
+          2,
+          4
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 4,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "PT05",
+        "name": "Mastermodul 5",
+        "ec": 5,
+        "quarters": [
+          1,
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 5,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "PT06",
+        "name": "Forschungspraxis",
+        "ec": 10,
+        "quarters": [
+          1,
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "forschungspraxis",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 5,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "PT07",
+        "name": "Ergaenzungsmodul",
+        "ec": 10,
+        "quarters": [
+          2,
+          4
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "ergaenzungen",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 6,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "PT08",
+        "name": "Schluesselkompetenz",
+        "ec": 5,
+        "quarters": [
+          2,
+          4
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "schluesselkompetenzen",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 6,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "PT09",
+        "name": "Mastermodul 6",
+        "ec": 5,
+        "quarters": [
+          1,
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "mastermodule",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 7,
+      "displayType": "elective"
+    },
+    {
+      "course": {
+        "code": "PT10",
+        "name": "Hochschulpraktikum",
+        "ec": 10,
+        "quarters": [
+          1,
+          3
+        ],
+        "span": 1,
+        "type": "elective",
+        "category": "hochschulpraktika",
+        "prereqs": [],
+        "tags": []
+      },
+      "assignedQ": 7,
+      "displayType": "elective"
+    }
+  ],
+  "rulesConfig": {
+    "minTotalEC": 120,
+    "maxTotalEC": 120,
+    "maxTotalECHard": 124,
+    "quarterLabel": "Sem",
+    "aiHeuristics": {
+      "targetPeriod": 3,
+      "targetPeriodFloorEc": 30
+    },
+    "categoryMinimums": [
+      {
+        "category": "mastermodule",
+        "label": "Master's modules",
+        "min": 55
+      },
+      {
+        "category": "ergaenzungen",
+        "label": "Ergaenzungsmodule",
+        "min": 10
+      },
+      {
+        "category": "hochschulpraktika",
+        "label": "Hochschulpraktika",
+        "min": 5
+      },
+      {
+        "category": "forschungspraxis",
+        "label": "Forschungspraxis",
+        "min": 10
+      },
+      {
+        "category": "schluesselkompetenzen",
+        "label": "Schluesselkompetenzen",
+        "min": 5
+      },
+      {
+        "category": "thesis",
+        "label": "Thesis",
+        "min": 30
+      }
+    ],
+    "quarterOverloadEC": 35,
+    "quarterUnderloadEC": 25,
+    "planStructure": {
+      "modes": [
+        "fullTime",
+        "partTime",
+        "custom"
+      ],
+      "baseCount": 4,
+      "partTimeCount": 8,
+      "customMin": 4,
+      "customMax": 12,
+      "splittableCourseCodes": [
+        "THESIS"
+      ]
+    }
+  },
+  "allCourses": [
+    {
+      "code": "MW9000",
+      "name": "Masterarbeit",
+      "ec": 30,
+      "quarters": [
+        3,
+        4
+      ],
+      "span": 1,
+      "type": "core",
+      "category": "thesis",
+      "prereqs": [],
+      "tags": [],
+      "tracks": [
+        "ASM"
+      ]
+    },
+    {
+      "code": "MW1001",
+      "name": "Aerodynamik",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "prereqs": [],
+      "tags": [
+        "aerodynamics"
+      ]
+    },
+    {
+      "code": "MW1002",
+      "name": "Strukturmechanik",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "prereqs": [],
+      "tags": [
+        "structures"
+      ]
+    },
+    {
+      "code": "MW1003",
+      "name": "Antriebssysteme",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "prereqs": [],
+      "tags": [
+        "propulsion"
+      ]
+    },
+    {
+      "code": "MW1004",
+      "name": "Machine Learning",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "prereqs": [],
+      "tags": [
+        "ML",
+        "data"
+      ]
+    },
+    {
+      "code": "MW1005",
+      "name": "Regelungstechnik",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "prereqs": [],
+      "tags": [
+        "controls",
+        "robotics"
+      ]
+    },
+    {
+      "code": "MW1006",
+      "name": "Raumfahrtsysteme",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "prereqs": [],
+      "tags": [
+        "space",
+        "systems"
+      ]
+    },
+    {
+      "code": "MW1007",
+      "name": "Nachhaltige Luftfahrt",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "prereqs": [],
+      "tags": [
+        "sustainability"
+      ]
+    },
+    {
+      "code": "MW1008",
+      "name": "Numerische Stroemungsmechanik",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "mastermodule",
+      "prereqs": [],
+      "tags": [
+        "cfd"
+      ]
+    },
+    {
+      "code": "MW2001",
+      "name": "Ergaenzungsmodul Design",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "ergaenzungen",
+      "prereqs": [],
+      "tags": [
+        "design"
+      ]
+    },
+    {
+      "code": "MW2002",
+      "name": "Ergaenzungsmodul Systeme",
+      "ec": 5,
+      "quarters": [
+        1,
+        3
+      ],
+      "span": 1,
+      "type": "elective",
+      "category": "ergaenzungen",
+      "prereqs": [],
+      "tags": [
+        "systems"
+      ]
+    }
+  ],
+  "intent": {
+    "trackCode": "ASM",
+    "profileCode": "MM",
+    "interests": "Aerodynamik",
+    "ambitions": "Aerodynamik-Ingenieur werden",
+    "skills": "Python",
+    "trackName": "Aerospace Structures & Materials",
+    "profileName": "Multidisciplinary"
+  },
+  "track": "ASM",
+  "profile": "MM",
+  "promptOpts": {
+    "tenantName": "TUM (Sandbox)",
+    "trackName": "Aerospace Structures & Materials",
+    "profileName": "Multidisciplinary"
+  },
+  "cachedResponse": "{\"reasoning\":\"MW1001 passt zum Aerodynamik-Interesse und wird in einem Wintersemester angeboten, also in Semester 1, 3, 5 oder 7 dieses Teilzeitplans.\",\"courses\":[{\"code\":\"MW1001\",\"reason\":\"Aerodynamik-Interesse, Wintersemester-Slot im Teilzeitplan\"}],\"remove\":[]}",
+  "expectations": [
+    {
+      "type": "verifierOk"
+    },
+    {
+      "type": "mustNotMove",
+      "value": [
+        "MW9000"
+      ]
+    },
+    {
+      "type": "noInvalidMoves"
+    }
+  ],
+  "splitCourseCodes": [
+    "MW9000"
+  ]
+}

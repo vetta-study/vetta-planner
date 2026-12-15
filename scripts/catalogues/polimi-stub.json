@@ -1,0 +1,182 @@
+{
+  "_note": "STUB — fill in the real course codes/names from https://www.polo-milano.it/en/programmes/laurea-magistrale/aerospace-engineering. This file is enough to spin up a working /polimi demo for coordinator outreach.",
+  "tenant": {
+    "name": "Politecnico di Milano — MSc Aerospace Engineering",
+    "branding": {
+      "primary": "#87003B",
+      "navy": "#1A1A2E"
+    }
+  },
+  "tracks": {
+    "AEROSP": {
+      "name": "Aeronautical Engineering",
+      "profiles": {
+        "ASD": "Aeronautical Systems Design",
+        "AVD": "Aeronautical Vehicle Design"
+      }
+    },
+    "SPACE": {
+      "name": "Space Engineering",
+      "profiles": {
+        "SYS": "Space Systems",
+        "PROP": "Space Propulsion"
+      }
+    }
+  },
+  "courses": [
+    {
+      "code": "AERO-001",
+      "name": "Aerodynamics",
+      "ec": 8,
+      "quarters": [1],
+      "span": 1,
+      "type": "core",
+      "tracks": ["AEROSP"],
+      "profiles": [],
+      "tags": ["aerodynamics", "CFD"],
+      "prereqs": [],
+      "desc": "Subsonic and transonic aerodynamics. Boundary layer theory, lift and drag, wind tunnel testing.",
+      "assessment": "Written exam."
+    },
+    {
+      "code": "AERO-002",
+      "name": "Flight Mechanics",
+      "ec": 8,
+      "quarters": [1],
+      "span": 1,
+      "type": "core",
+      "tracks": ["AEROSP"],
+      "profiles": [],
+      "tags": ["flight mechanics", "stability", "control"],
+      "prereqs": [],
+      "desc": "Aircraft performance, static and dynamic stability, and control systems.",
+      "assessment": "Written exam + oral."
+    },
+    {
+      "code": "AERO-003",
+      "name": "Structural Mechanics",
+      "ec": 8,
+      "quarters": [1],
+      "span": 1,
+      "type": "core",
+      "tracks": ["AEROSP"],
+      "profiles": [],
+      "tags": ["structures", "FEM"],
+      "prereqs": [],
+      "desc": "Advanced structural analysis, composite materials, and finite element methods.",
+      "assessment": "Written exam."
+    },
+    {
+      "code": "AERO-004",
+      "name": "Aircraft Systems Design",
+      "ec": 8,
+      "quarters": [2],
+      "span": 1,
+      "type": "profile",
+      "tracks": ["AEROSP"],
+      "profiles": ["ASD"],
+      "tags": ["aircraft design", "systems engineering"],
+      "prereqs": ["AERO-001", "AERO-002"],
+      "desc": "Integrated aircraft design project covering aerodynamics, structures, and propulsion.",
+      "assessment": "Group project + oral examination."
+    },
+    {
+      "code": "AERO-005",
+      "name": "Propulsion Systems",
+      "ec": 8,
+      "quarters": [2],
+      "span": 1,
+      "type": "profile",
+      "tracks": ["AEROSP"],
+      "profiles": ["AVD"],
+      "tags": ["propulsion", "turbomachinery", "gas turbines"],
+      "prereqs": [],
+      "desc": "Gas turbine design, turbomachinery, combustion, and alternative propulsion technologies.",
+      "assessment": "Written exam (70%) + assignments (30%)."
+    },
+    {
+      "code": "SPACE-001",
+      "name": "Spacecraft Dynamics and Control",
+      "ec": 8,
+      "quarters": [1],
+      "span": 1,
+      "type": "core",
+      "tracks": ["SPACE"],
+      "profiles": [],
+      "tags": ["spacecraft", "AOCS", "orbit"],
+      "prereqs": [],
+      "desc": "Orbital mechanics, attitude determination and control systems for spacecraft.",
+      "assessment": "Written exam."
+    },
+    {
+      "code": "SPACE-002",
+      "name": "Space Mission Analysis and Design",
+      "ec": 8,
+      "quarters": [1],
+      "span": 1,
+      "type": "core",
+      "tracks": ["SPACE"],
+      "profiles": [],
+      "tags": ["mission design", "systems engineering"],
+      "prereqs": [],
+      "desc": "End-to-end space mission design including payload, launch vehicle, and operations.",
+      "assessment": "Group project."
+    },
+    {
+      "code": "SPACE-003",
+      "name": "Space Propulsion",
+      "ec": 8,
+      "quarters": [2],
+      "span": 1,
+      "type": "profile",
+      "tracks": ["SPACE"],
+      "profiles": ["PROP"],
+      "tags": ["propulsion", "chemical", "electric"],
+      "prereqs": ["SPACE-001"],
+      "desc": "Chemical and electric propulsion systems for satellites and deep-space missions.",
+      "assessment": "Written exam + assignment."
+    },
+    {
+      "code": "ELEC-001",
+      "name": "Advanced Composites",
+      "ec": 5,
+      "quarters": [3],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "profiles": [],
+      "tags": ["composites", "materials"],
+      "prereqs": ["AERO-003"],
+      "desc": "Advanced composite materials for aerospace: design, manufacturing, and testing.",
+      "assessment": "Lab reports + oral exam."
+    },
+    {
+      "code": "ELEC-002",
+      "name": "Computational Fluid Dynamics",
+      "ec": 5,
+      "quarters": [3],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "profiles": [],
+      "tags": ["CFD", "numerical methods"],
+      "prereqs": ["AERO-001"],
+      "desc": "Advanced CFD methods for aerospace applications. Students implement flow solvers.",
+      "assessment": "Computational project + written exam."
+    },
+    {
+      "code": "ELEC-003",
+      "name": "Unmanned Aerial Systems",
+      "ec": 5,
+      "quarters": [4],
+      "span": 1,
+      "type": "elective",
+      "tracks": [],
+      "profiles": [],
+      "tags": ["UAV", "autonomous", "control"],
+      "prereqs": [],
+      "desc": "Design and operations of unmanned systems: guidance, navigation, and control.",
+      "assessment": "Group project."
+    }
+  ]
+}

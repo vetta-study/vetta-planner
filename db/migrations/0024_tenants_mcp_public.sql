@@ -1,0 +1,32 @@
+-- 0024: tenants.mcp_public — per-tenant gate for agent-facing (MCP) exposure.
+--
+-- Two jobs, one column (docs/mcp-server-plan.md §3.1 and §6.7 Change 3):
+--
+--   1. Tenant directory gate. No endpoint today enumerates tenants — getTenant
+--      requires a slug — so enumeration is limited to guessing against a
+--      404/200 oracle. An MCP `list_institutions` tool would turn that guessing
+--      game into a PUBLISHED DIRECTORY of every university being onboarded,
+--      readable by competitors and by those universities' own communications
+--      offices before a pilot has been announced. This is a commercial
+--      confidentiality question, not a privacy one, and it was missing from the
+--      first threat model.
+--
+--   2. Controller kill switch. §6.7 needs the university to be able to switch
+--      agent access off for its own tenant — governance it controls rather than
+--      something it must accept. That turns the DPA conversation from a risk
+--      review into a control review.
+--
+-- DEFAULT FALSE, NOT NULL. Every existing tenant — tudelft, tum, polimi — is
+-- opted out by this migration and stays opted out until someone deliberately
+-- flips it. Per §11, TU Delft remains false until the SSA catalogue licence is
+-- EXECUTED, not merely drafted: nothing signed today grants the right to
+-- republish a university's catalogue through a public machine-readable API.
+--
+-- Idempotent: IF NOT EXISTS.
+-- Down: ALTER TABLE tenants DROP COLUMN IF EXISTS mcp_public;
+
+ALTER TABLE tenants ADD COLUMN IF NOT EXISTS mcp_public boolean NOT NULL DEFAULT false;
+
+-- Deliberately no index. This is read per-tenant on an already-cached row
+-- (api/_lib/tenant.js caches the whole tenant for 300s), and the only scan
+-- would be a `list_institutions` over a handful of rows.

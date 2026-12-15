@@ -1,0 +1,11 @@
+{
+  "serverRulesConfig": {
+    "minTotalEC": 60,
+    "maxTotalEC": 65,
+    "quarterLabel": "Q"
+  },
+  "atRiskRules": {
+    "minTotalEC": 60,
+    "maxTotalEC": 65
+  }
+}

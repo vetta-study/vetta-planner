@@ -1,0 +1,3 @@
+﻿{"type":"user","timestamp":"2026-06-04T08:00:00.000Z","cwd":"/Users/founder/repo1","gitBranch":"main","sessionId":"session-bom-005","message":{"role":"user","content":"Session file that begins with a UTF-8 BOM"}}
+{"type":"assistant","timestamp":"2026-06-04T08:00:04.000Z","sessionId":"session-bom-005","message":{"role":"assistant","model":"claude-sonnet-5","usage":{"input_tokens":15,"output_tokens":8,"cache_read_input_tokens":0},"content":[{"type":"text","text":"Handled."}]}}
+{"type":"ai-title","timestamp":"2026-06-04T08:00:05.000Z","sessionId":"session-bom-005","aiTitle":"BOM handling smoke test"}

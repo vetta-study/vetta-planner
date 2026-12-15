@@ -1,0 +1,87 @@
+{
+  "rulesConfig": {
+    "configVersion": 1,
+    "minTotalEC": 60,
+    "maxTotalEC": 65,
+    "ppdMin": 4,
+    "ppdMax": 12,
+    "quarterLabel": "Q",
+    "intake": {
+      "springOffset": 2
+    },
+    "aiHeuristics": {
+      "targetPeriod": null,
+      "targetPeriodFloorEc": null,
+      "defaultPeriodEc": 12,
+      "ecBandBufferEc": 8
+    },
+    "search": {
+      "enabled": true,
+      "weights": {
+        "tags": 6
+      }
+    },
+    "timetable": {
+      "slotsPerYear": 4
+    }
+  },
+  "featureFlags": {
+    "configVersion": 1,
+    "hideReviewDecisions": false,
+    "hideCoachAI": false,
+    "hideChat": false,
+    "hideInbox": true,
+    "hideSubmit": true,
+    "corporateTheme": true,
+    "softTheme": true,
+    "demo": false,
+    "intakeChoice": true,
+    "borrowedElectives": true,
+    "prereqsEnforced": false,
+    "exportAdvisoryOnly": true,
+    "hidePlanB": true,
+    "hidePrereqStrip": true,
+    "guideAutoOpen": false,
+    "hideProfileFilter": true,
+    "browseDefaultOpen": true,
+    "browseAlwaysOpen": false,
+    "aiInBrowse": true,
+    "resumeAtPlanner": false,
+    "hideFeedback": true,
+    "timetable": false,
+    "timetableCatalogue": false,
+    "calendarFeed": false,
+    "integrations": false,
+    "personalCalendarImport": false,
+    "publicApi": false,
+    "studyguide": true,
+    "archiveOfferings": false,
+    "catalogueDbMaster": false,
+    "studyguideProgrammes": false,
+    "studyguideYears": false,
+    "lti": false
+  },
+  "displayConfig": {
+    "configVersion": 1,
+    "termScheme": {
+      "count": 4,
+      "label": "Q",
+      "labels": [
+        "Sep-Nov",
+        "Nov-Jan",
+        "Feb-Apr",
+        "Apr-Jun"
+      ],
+      "y1y2Split": false
+    },
+    "aiPromptVocab": {
+      "termWord": "quarter",
+      "trackWord": "specialisation"
+    },
+    "feedbackUrl": "https://docs.google.com/forms/d/e/1FAIpQLSey0MIOA0TfHeoPTHwQCz60j7mjOO1aT_-sR6R5WFLvKzk2xQ/viewform",
+    "officialCourseUrl": "https://studyguide.tudelft.nl/courses/study-guide/educations/{externalId}",
+    "studyguide": {
+      "academicYear": "2026-27"
+    }
+  }
+}

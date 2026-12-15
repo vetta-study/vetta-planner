@@ -1,0 +1,278 @@
+{
+  "_synthetic": true,
+  "_sources": {
+    "rooms": "room_code, seats_sitting, floor, address, usage, arch_name: research notes 00-api-landscape-research.md section 1 (NavigaTUM scraper of Connectum, [D])",
+    "everything else": "CAMPUSonline community naming, a guess [U]: field names live in oauthFields.js and change with the first real recording"
+  },
+  "items": [
+    {
+      "start": "2026-10-12T09:45:00+02:00",
+      "end": "2026-10-12T11:15:00+02:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "moduleCode": "MW1420",
+      "courseId": 11
+    },
+    {
+      "start": "2026-10-19T09:45:00+02:00",
+      "end": "2026-10-19T11:15:00+02:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "moduleCode": "MW1420",
+      "courseId": 11
+    },
+    {
+      "start": "2026-10-26T09:45:00+01:00",
+      "end": "2026-10-26T11:15:00+01:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "moduleCode": "MW1420",
+      "courseId": 11
+    },
+    {
+      "start": "2026-11-02T09:45:00+01:00",
+      "end": "2026-11-02T11:15:00+01:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "moduleCode": "MW1420",
+      "courseId": 11
+    },
+    {
+      "start": "2026-11-09T09:45:00+01:00",
+      "end": "2026-11-09T11:15:00+01:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "moduleCode": "MW1420",
+      "courseId": 11
+    },
+    {
+      "start": "2026-11-16T09:45:00+01:00",
+      "end": "2026-11-16T11:15:00+01:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "moduleCode": "MW1420",
+      "courseId": 11
+    },
+    {
+      "start": "2026-11-23T09:45:00+01:00",
+      "end": "2026-11-23T11:15:00+01:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "moduleCode": "MW1420",
+      "courseId": 11
+    },
+    {
+      "start": "2026-11-30T09:45:00+01:00",
+      "end": "2026-11-30T11:15:00+01:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "moduleCode": "MW1420",
+      "courseId": 11
+    },
+    {
+      "start": "2026-12-07T09:45:00+01:00",
+      "end": "2026-12-07T11:15:00+01:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "moduleCode": "MW1420",
+      "courseId": 11
+    },
+    {
+      "start": "2026-12-14T09:45:00+01:00",
+      "end": "2026-12-14T11:15:00+01:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "moduleCode": "MW1420",
+      "courseId": 11
+    },
+    {
+      "start": "2026-12-21T09:45:00+01:00",
+      "end": "2026-12-21T11:15:00+01:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "moduleCode": "MW1420",
+      "courseId": 11
+    },
+    {
+      "start": "2027-01-11T09:45:00+01:00",
+      "end": "2027-01-11T11:15:00+01:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "moduleCode": "MW1420",
+      "courseId": 11
+    },
+    {
+      "start": "2027-01-18T09:45:00+01:00",
+      "end": "2027-01-18T11:15:00+01:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "moduleCode": "MW1420",
+      "courseId": 11
+    },
+    {
+      "start": "2027-01-25T09:45:00+01:00",
+      "end": "2027-01-25T11:15:00+01:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "moduleCode": "MW1420",
+      "courseId": 11
+    },
+    {
+      "start": "2027-02-01T09:45:00+01:00",
+      "end": "2027-02-01T11:15:00+01:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "moduleCode": "MW1420",
+      "courseId": 11
+    },
+    {
+      "start": "2026-10-13T14:00:00+02:00",
+      "end": "2026-10-13T17:00:00+02:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "PR",
+      "group": "Gruppe 1",
+      "roomCode": "Lab A",
+      "courseId": 12
+    },
+    {
+      "start": "2026-10-27T14:00:00+01:00",
+      "end": "2026-10-27T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "PR",
+      "group": "Gruppe 1",
+      "roomCode": "Lab A",
+      "courseId": 12
+    },
+    {
+      "start": "2026-11-10T14:00:00+01:00",
+      "end": "2026-11-10T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "PR",
+      "group": "Gruppe 1",
+      "roomCode": "Lab A",
+      "courseId": 12
+    },
+    {
+      "start": "2026-10-20T14:00:00+02:00",
+      "end": "2026-10-20T17:00:00+02:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "PR",
+      "group": "Gruppe 2",
+      "roomCode": "Lab B",
+      "courseId": 12
+    },
+    {
+      "start": "2026-11-03T14:00:00+01:00",
+      "end": "2026-11-03T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "PR",
+      "group": "Gruppe 2",
+      "roomCode": "Lab B",
+      "courseId": 12
+    },
+    {
+      "start": "2026-11-17T14:00:00+01:00",
+      "end": "2026-11-17T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "PR",
+      "group": "Gruppe 2",
+      "roomCode": "Lab B",
+      "courseId": 12
+    },
+    {
+      "start": "2026-10-15T10:00:00+02:00",
+      "end": "2026-10-15T11:00:00+02:00",
+      "status": "CANCELLED",
+      "type": "A",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "moduleCode": "MW1420",
+      "courseId": 11
+    },
+    {
+      "start": "2026-10-16T10:00:00+02:00",
+      "end": "2026-10-16T11:00:00+02:00",
+      "status": "CONFIRMED",
+      "type": "B",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "moduleCode": "MW1420",
+      "courseId": 11
+    },
+    {
+      "start": "2026-10-14T10:00:00+02:00",
+      "end": "2026-10-14T11:00:00+02:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "moduleCode": "XX0001",
+      "courseId": 13
+    },
+    {
+      "start": "2026-10-14T12:00:00+02:00",
+      "end": "2026-10-14T13:00:00+02:00",
+      "status": "CONFIRMED",
+      "type": "A",
+      "courseType": "VO",
+      "group": "Standardgruppe",
+      "roomCode": "5606.EG.011",
+      "courseId": 99
+    }
+  ],
+  "total": 25
+}

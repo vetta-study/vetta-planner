@@ -1,0 +1,54 @@
+/* TUM Corporate Design — TUM ONLY, and only where TUM is NOT wearing mist.
+   Scoped via [data-tenant="tum"]:not([data-theme="mist"]) on <html>
+   (data-tenant set in main.jsx, where tum-sandbox maps to "tum";
+   data-theme set by setThemeVariantAttribute in src/lib/tenant.js). Every
+   selector here must carry BOTH: src/styles/tokens.dom.test.jsx fails if a
+   "tudelft" selector, an unscoped rule, or a missing :not() guard reappears.
+
+   The :not() is load-bearing, not defensive. Every rule below wins with
+   !important, so without the guard they would cancel Cool mist outright the
+   moment TUM joined MIST_SLUGS — Helvetica over DM Sans, radius 0 over every
+   soft corner, and shadow:none over the whole elevation scale. The student
+   surface would have looked untouched while every test still passed, because
+   nothing in jsdom resolves !important across two stylesheets. This mirrors
+   exactly what legacy-flat.css already does for TU Delft's frozen pages.
+
+   So: TUM's student routes and admin console render mist; its coordinator
+   workspace, /owner and legal pages keep this flat treatment. Source of truth:
+   DESIGN.md -> "TUM Corporate Design". */
+
+/* Typography — Helvetica-family grotesque. Arimo is the license-free,
+   metric-compatible webfont fallback, loaded on demand in main.jsx only for
+   these tenants. !important overrides the pervasive inline `fontFamily: Inter`
+   styles across the app. */
+/* `*` (not just body/button/input) so components that hardcode
+   fontFamily:"Inter,..." inline (e.g. main.jsx's ErrorBoundary/loading
+   screens, which render before the tenant is known) still get corrected —
+   inline non-important declarations lose to an author stylesheet's
+   !important rule. */
+html[data-tenant="tum"]:not([data-theme="mist"]),
+html[data-tenant="tum"]:not([data-theme="mist"]) * {
+  font-family: "Helvetica Neue", Arimo, Helvetica, Arial, sans-serif !important;
+}
+
+/* Flat + sharp: zero border-radius, no shadows. This is the single biggest
+   "institutional, not startup" signal and the heart of the flat corporate
+   design. Pseudo-elements included so decorative bits flatten too. !important
+   is still required here because most components set borderRadius/boxShadow
+   as inline styles, which an author stylesheet can only beat with !important
+   — the --r-* tokens in tokens.css (all 0px for TUM) are what token-aware
+   components read instead of hardcoding 0. */
+html[data-tenant="tum"]:not([data-theme="mist"]) *,
+html[data-tenant="tum"]:not([data-theme="mist"]) *::before,
+html[data-tenant="tum"]:not([data-theme="mist"]) *::after {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Opt-in mono figures for ECTS credits / module codes / totals. Components
+   can add class="tum-num" (or data-num) to numeric spans to pick this up. */
+html[data-tenant="tum"]:not([data-theme="mist"]) .tum-num,
+html[data-tenant="tum"]:not([data-theme="mist"]) [data-num] {
+  font-family: "IBM Plex Mono", "SF Mono", ui-monospace, monospace !important;
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,10 @@
+{
+  "_synthetic": true,
+  "_sources": {
+    "rooms": "room_code, seats_sitting, floor, address, usage, arch_name: research notes 00-api-landscape-research.md section 1 (NavigaTUM scraper of Connectum, [D])",
+    "everything else": "CAMPUSonline community naming, a guess [U]: field names live in oauthFields.js and change with the first real recording"
+  },
+  "access_token": "synthetic-access-token",
+  "token_type": "Bearer",
+  "expires_in": 300
+}
